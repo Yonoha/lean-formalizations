@@ -170,6 +170,22 @@ example (X : SSet.{0}) [IsFibrant X] :
   exact ⟨S', hf, hi, fun f =>
     simplexEZ.isIso_of_homotopy_from_id_of_minimal f I (fun h => mono_cof h) hmin⟩
 
+
+/-- Any weak equivalence between the actual Kan–Quillen minimal models is an
+isomorphism. Both models use the same interval and representable boundaries. -/
+example (X Y : SSet.{0}) [IsFibrant X] [IsFibrant Y] :
+    ∃ (S : Subfunctor X) (T : Subfunctor Y),
+      trivialCofibrations SSet S.ι ∧ trivialCofibrations SSet T.ι ∧
+      ∀ f : S.toFunctor ⟶ T.toFunctor, WeakEquivalence f → IsIso f := by
+  have : PreservesColimitsOfSize.{0, 0} I.cylinder := preserves.{0}.1
+  obtain ⟨S, hfS, hS, hminS⟩ := simplexEZ.exists_minimalModel I (F := X) (fun hf => mono_cof hf)
+  obtain ⟨T, hfT, hT, hminT⟩ := simplexEZ.exists_minimalModel I (F := Y) (fun hf => mono_cof hf)
+  let : IsFibrant S.toFunctor := hfS
+  let : IsFibrant T.toFunctor := hfT
+  exact ⟨S, T, hS, hT, fun f hf =>
+    let : WeakEquivalence f := hf
+    simplexEZ.isIso_of_weakEquivalence_between_minimal I (fun hg => mono_cof hg) hminS hminT f⟩
+
 private abbrev j := vertex.{0} false
 
 private instance : Mono j := by
