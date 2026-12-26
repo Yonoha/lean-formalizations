@@ -186,6 +186,19 @@ example (X Y : SSet.{0}) [IsFibrant X] [IsFibrant Y] :
     let : WeakEquivalence f := hf
     simplexEZ.isIso_of_weakEquivalence_between_minimal I (fun hg => mono_cof hg) hminS hminT f⟩
 
+/-- All five numbered criteria use the Kan–Quillen model and its actual cylinder. -/
+example (X : SSet.{0}) [IsFibrant X] :
+    List.TFAE
+      [IsFibrant X ∧ ∀ (a : SimplexCategory) (x y : uliftYoneda.{0}.obj a ⟶ X),
+         I.BoundaryHomotopic (simplexEZ.boundary a).uliftFunctorInclusion x y → x = y,
+       ∀ (S : SSet.{0}) (p : X ⟶ S), trivialFibrations SSet p → IsIso p,
+       ∀ (S : SSet.{0}) (i : S ⟶ X), IsFibrant S → trivialCofibrations SSet i → IsIso i,
+       ∀ (S : SSet.{0}) (p : X ⟶ S), simplexEZ.IsMinimalComplex I S → WeakEquivalence p → IsIso p,
+       ∀ (S : SSet.{0}) (i : S ⟶ X), simplexEZ.IsMinimalComplex I S → WeakEquivalence i → IsIso i] := by
+  have : PreservesColimitsOfSize.{0, 0} I.cylinder := preserves.{0}.1
+  exact simplexEZ.minimality_tfae I (fun f => cofibration_iff f) X
+
+
 private abbrev j := vertex.{0} false
 
 private instance : Mono j := by
