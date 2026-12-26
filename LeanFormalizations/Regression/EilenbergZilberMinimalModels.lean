@@ -155,6 +155,21 @@ example {U V X Y : SSet.{0}} (p : X ⟶ Y)
     (i : U ⟶ V) [Mono i] : HasLiftingProperty i p :=
   simplexEZ.hasLiftingProperty_mono_of_boundary p h i
 
+
+/-- A Kan–Quillen minimal model has only invertible endomorphisms homotopic
+to the identity for the actual interval cylinder. -/
+example (X : SSet.{0}) [IsFibrant X] :
+    ∃ S' : Subfunctor X, IsFibrant S'.toFunctor ∧
+      trivialCofibrations SSet S'.ι ∧
+      ∀ (f : S'.toFunctor ⟶ S'.toFunctor) (H : I.cylinder.obj S'.toFunctor ⟶ S'.toFunctor),
+        I.endpoint₀.app S'.toFunctor ≫ H = 𝟙 S'.toFunctor →
+        I.endpoint₁.app S'.toFunctor ≫ H = f → IsIso f := by
+  have : PreservesColimitsOfSize.{0, 0} I.cylinder := preserves.{0}.1
+  obtain ⟨S', hf, hi, hmin⟩ := simplexEZ.exists_minimalModel I (F := X) (fun h => mono_cof h)
+  let : IsFibrant S'.toFunctor := hf
+  exact ⟨S', hf, hi, fun f =>
+    simplexEZ.isIso_of_homotopy_from_id_of_minimal f I (fun h => mono_cof h) hmin⟩
+
 private abbrev j := vertex.{0} false
 
 private instance : Mono j := by
@@ -191,6 +206,13 @@ example :
       I.endpoint₁.app coherentIso ≫ L = I.endpoint₁.app coherentIso ≫ K ∧ I.cylinder.map j ≫ L = ell := by
   have : PreservesColimitsOfSize.{0, 0} I.cylinder := preserves.{0}.1
   exact I.exists_append_homotopy_with_moving_boundary (fun h => mono_cof h) j H K ell rfl finalFace K_fixed
+
+
+example :
+    ∃ L : I.cylinder.obj coherentIso ⟶ coherentIso,
+      I.endpoint₁.app coherentIso ≫ L = SSet.const coherentIso.x₁ ∧ I.cylinder.map j ≫ L = ell := by
+  apply I.exists_homotopy_from_terminal_endpoint (fun h => mono_cof h)
+  simp [I, endpoint, H, ell, cylinder, SSet.comp_const]
 
 example : I.endpoint₀.app (Δ[0] : SSet) ≫ ell ≠ I.endpoint₁.app (Δ[0] : SSet) ≫ ell := by
   have hl : I.endpoint₀.app (Δ[0] : SSet) ≫ ell = vertex false := by
