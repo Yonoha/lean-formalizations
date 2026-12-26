@@ -25,20 +25,21 @@ variable {C : Type u} [Category.{v} C] [ModelCategory C] [Adhesive C]
   (mono_cof : ∀ {U V : C} {f : U ⟶ V}, Mono f → Cofibration f)
 
 include mono_cof in
-/-- Extend a specified homotopy on a monomorphism from a compatible initial endpoint. -/
-theorem exists_homotopy_from_initial_endpoint {A B X : C} [IsFibrant X] (j : A ⟶ B) [Mono j]
-    (onBoundary : I.cylinder.obj A ⟶ X) (atStart : B ⟶ X)
-    (compat : I.endpoint₀.app A ≫ onBoundary = j ≫ atStart) :
+private theorem exists_homotopy_from_endpoint {A B X : C} [IsFibrant X]
+    (j : A ⟶ B) [Mono j] (e : 𝟭 C ⟶ I.cylinder)
+    (h : IsPullback (e.app A) j (I.cylinder.map j) (e.app B))
+    (hA : e.app A ≫ I.projection.app A = 𝟙 A)
+    (hB : e.app B ≫ I.projection.app B = 𝟙 B)
+    (onBoundary : I.cylinder.obj A ⟶ X) (atEndpoint : B ⟶ X)
+    (compat : e.app A ≫ onBoundary = j ≫ atEndpoint) :
     ∃ L : I.cylinder.obj B ⟶ X,
-      I.endpoint₀.app B ≫ L = atStart ∧ I.cylinder.map j ≫ L = onBoundary := by
-  let h := I.pullback₀ j
-  let k := pushout.desc (I.cylinder.map j) (I.endpoint₀.app B) h.w
-  let q := pushout.desc onBoundary atStart compat
+      e.app B ≫ L = atEndpoint ∧ I.cylinder.map j ≫ L = onBoundary := by
+  let k := pushout.desc (I.cylinder.map j) (e.app B) h.w
+  let q := pushout.desc onBoundary atEndpoint compat
   let : Mono (I.cylinder.map j) := I.mono_map j
   let : WeakEquivalence (I.projection.app A) := I.weakEquivalence_projection A
   let : WeakEquivalence (I.projection.app B) := I.weakEquivalence_projection B
-  have hk := endpointUnion_trivialCofibration mono_cof h
-    (I.endpoint₀_projection A) (I.endpoint₀_projection B)
+  have hk := endpointUnion_trivialCofibration mono_cof h hA hB
   have : HasLiftingProperty k (terminal.from X) :=
     MorphismProperty.hasLiftingProperty_of_wfs _ _ hk (mem_fibrations _)
   let sq : CommSq q k (terminal.from X) (terminal.from _) :=
@@ -48,6 +49,26 @@ theorem exists_homotopy_from_initial_endpoint {A B X : C} [IsFibrant X] (j : A �
       ((pushout.inr _ _) ≫= sq.fac_left),
     by simpa only [k, q, pushout.inl_desc, pushout.inl_desc_assoc] using
       ((pushout.inl _ _) ≫= sq.fac_left)⟩
+
+include mono_cof in
+/-- Extend a specified homotopy on a monomorphism from a compatible initial endpoint. -/
+theorem exists_homotopy_from_initial_endpoint {A B X : C} [IsFibrant X] (j : A ⟶ B) [Mono j]
+    (onBoundary : I.cylinder.obj A ⟶ X) (atStart : B ⟶ X)
+    (compat : I.endpoint₀.app A ≫ onBoundary = j ≫ atStart) :
+    ∃ L : I.cylinder.obj B ⟶ X,
+      I.endpoint₀.app B ≫ L = atStart ∧ I.cylinder.map j ≫ L = onBoundary :=
+  I.exists_homotopy_from_endpoint mono_cof j I.endpoint₀ (I.pullback₀ j)
+    (I.endpoint₀_projection A) (I.endpoint₀_projection B) onBoundary atStart compat
+
+include mono_cof in
+/-- Extend a specified homotopy on a monomorphism from a compatible terminal endpoint. -/
+theorem exists_homotopy_from_terminal_endpoint {A B X : C} [IsFibrant X] (j : A ⟶ B) [Mono j]
+    (onBoundary : I.cylinder.obj A ⟶ X) (atEnd : B ⟶ X)
+    (compat : I.endpoint₁.app A ≫ onBoundary = j ≫ atEnd) :
+    ∃ L : I.cylinder.obj B ⟶ X,
+      I.endpoint₁.app B ≫ L = atEnd ∧ I.cylinder.map j ≫ L = onBoundary :=
+  I.exists_homotopy_from_endpoint mono_cof j I.endpoint₁ (I.pullback₁ j)
+    (I.endpoint₁_projection A) (I.endpoint₁_projection B) onBoundary atEnd compat
 
 set_option backward.isDefEq.respectTransparency false in
 include mono_cof in
