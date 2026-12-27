@@ -256,3 +256,4 @@ import RiehlVerity.InfinityCosmos.UnderlyingQuasicategory
 import RiehlVerity.InfinityCosmos.TransposeMateSquare
 import RiehlVerity.Quasicategories.StrictConeFiber
 import RiehlVerity.InfinityCosmos.TransposePullback
+import RiehlVerity.InfinityCosmos.CommaReflection
