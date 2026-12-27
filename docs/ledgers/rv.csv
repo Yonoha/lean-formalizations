@@ -264,7 +264,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 4.3.iii,Exercise,4.3,131,117,planned,,
 4.3.iv,Exercise,4.3,131,117,planned,,
 4.3.v,Exercise,4.3,131,117,planned,,
-4.3.vi,Exercise,4.3,132,118,planned,,
+4.3.vi,Exercise,4.3,132,118,proved,LeanFormalizations.InfinityCosmos.TransposePullback.cospan | LeanFormalizations.InfinityCosmos.TransposePullback.row | LeanFormalizations.InfinityCosmos.TransposePullback.column | LeanFormalizations.InfinityCosmos.TransposePullback.mono | LeanFormalizations.InfinityCosmos.TransposePullback.IsPullbackFamily | LeanFormalizations.InfinityCosmos.TransposePullback.twice | LeanFormalizations.InfinityCosmos.TransposePullback.transpose,"Transpose of the actual product square interchanges the bottom and right edges. Absolute right lifting with identity cell along the cospan restriction is preserved and reflected for every parameter."
 4.3.vii,Exercise,4.3,132,118,planned,,
 4.4.1,Definition,4.4,132,118,planned,,
 4.4.2,Lemma,4.4,132,118,planned,,
