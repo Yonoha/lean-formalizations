@@ -30,6 +30,7 @@ import RiehlVerity.InfinityCosmos.LeftLiftingCommaCriterion
 import RiehlVerity.InfinityCosmos.RightLiftingCommaMap
 import RiehlVerity.InfinityCosmos.RightLiftingCommaEquivalence
 import RiehlVerity.InfinityCosmos.RightLiftingCommaCriterion
+import RiehlVerity.InfinityCosmos.RightCommaClassification
 import RiehlVerity.InfinityCosmos.OplaxCommaMap
 import RiehlVerity.InfinityCosmos.OplaxCommaChange
 import RiehlVerity.InfinityCosmos.OplaxCommaFunctoriality
