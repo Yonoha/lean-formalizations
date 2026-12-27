@@ -123,6 +123,12 @@ example {a b : SimplexCategory × SimplexCategory} (f : a ⟶ b) :
   ⟨simplexEZ.product_degree simplexEZ b, simplexEZ.product_positive_iff simplexEZ f,
     simplexEZ.product_negative_iff simplexEZ f, simplexEZ.mem_boundary_product_iff simplexEZ f⟩
 
+/-- The general skeletal induction principle uses the original object-class
+closure properties on the presheaves of the simplex category. -/
+example (P : SSet.{0} → Prop) (h : EilenbergZilber.SaturatedByMonomorphisms P)
+    (hΔ : ∀ a : SimplexCategory, P (uliftYoneda.{0}.obj a)) (X : SSet.{0}) : P X :=
+  simplexEZ.skeletalInduction h hΔ X
+
 local instance : ModelCategory SSet.{0} := KanQuillen.model
 
 private theorem mono_cof {X Y : SSet.{0}} {f : X ⟶ Y} (h : Mono f) : Cofibration f :=
