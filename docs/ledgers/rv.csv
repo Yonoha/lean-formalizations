@@ -245,7 +245,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 4.2.i,Exercise,4.2,122,108,planned,,
 4.2.ii,Exercise,4.2,122,108,planned,,
 4.2.iii,Exercise,4.2,122,108,planned,,
-4.3.1,Proposition,4.3,123,109,planned,,
+4.3.1,Proposition,4.3,123,109,planned,LeanFormalizations.InfinityCosmos.leftCommaClassification | LeanFormalizations.InfinityCosmos.leftCommaClassification_apply | LeanFormalizations.InfinityCosmos.leftCommaClassification_symm_mk | LeanFormalizations.InfinityCosmos.leftCommaClassification_eq_mk_iff | LeanFormalizations.InfinityCosmos.isAbsKan_iff_leftCommaEquivalence | LeanFormalizations.InfinityCosmos.commaLeftRepresentedBy_iff_exists_isAbsKan | LeanFormalizations.InfinityCosmos.DiagramLimits.colimit_iff_leftRepresentedBy | LeanFormalizations.InfinityCosmos.DiagramLimits.hasColimit_iff_leftRepresentable | LeanFormalizations.InfinityCosmos.InternalConeRestriction.colimit_iff_leftRepresentedBy | LeanFormalizations.InfinityCosmos.InternalConeRestriction.hasColimit_iff_leftRepresentable,"Partial. Colimit clause for arbitrary families of externally and internally indexed diagrams, both existence and fixed representing functor. Uses the left classification of p.89 over the ordered product. The limit clause remains open here."
 4.3.2,Proposition,4.3,123,109,planned,,
 4.3.3,Remark,4.3,123,109,planned,,
 4.3.4,Proposition,4.3,123,109,planned,,
