@@ -283,7 +283,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 3.7.4,Proposition,3.7,134,118,planned,,
 3.7.5,Lemma,3.7,134,118,planned,,
 3.7.6,Corollary,3.7,135,119,planned,,
-3.7.7,Paragraph,3.7,136,120,planned,,
+3.7.7,Paragraph,3.7,136,120,planned,LeanFormalizations.Quasicategories.SimplexCoordinate.spinePathEquiv,Partial: gluing on the actual finite spine by consecutive edges. The fixed-vertex mapping spaces and their composition comparison remain open.
 3.8.1,Paragraph,3.8,137,121,planned,,
 3.8.2,Proposition,3.8,137,121,planned,,
 3.8.3,Proposition,3.8,138,122,planned,,
