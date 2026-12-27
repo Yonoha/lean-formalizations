@@ -36,6 +36,7 @@ import RiehlVerity.InfinityCosmos.MappingSpace
 import RiehlVerity.InfinityCosmos.ArrowPastingFactorization
 import RiehlVerity.InfinityCosmos.UnitSectionComponents
 import RiehlVerity.InfinityCosmos.VaryingCounitProjection
+import RiehlVerity.InfinityCosmos.CounitComma
 import RiehlVerity.InfinityCosmos.UnitCounitGraph
 import RiehlVerity.InfinityCosmos.SelectedCounitPaths
 import RiehlVerity.InfinityCosmos.EligibleRepresentativePaths
