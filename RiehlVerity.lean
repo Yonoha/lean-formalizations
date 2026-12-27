@@ -84,6 +84,7 @@ import RiehlVerity.InfinityCosmos.QuasicategoryPullbackInvariance
 import RiehlVerity.InfinityCosmos.PullbackInvariance
 import RiehlVerity.InfinityCosmos.HomotopyTwoCategoryTransposition
 import RiehlVerity.InfinityCosmos.InternalDiagramRestriction
+import RiehlVerity.InfinityCosmos.FamilyConeCategories
 import RiehlVerity.InfinityCosmos.HomotopyTwoCategoryIsofibration
 import RiehlVerity.InfinityCosmos.CosmologicalGenericArrow
 import RiehlVerity.InfinityCosmos.CosmologicalComma
