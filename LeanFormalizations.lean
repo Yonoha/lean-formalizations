@@ -820,3 +820,4 @@ import LeanFormalizations.Topology.RelativeHurewiczDetectionProof
 import LeanFormalizations.Topology.PathCoverCompression
 import LeanFormalizations.Topology.DiskAttachmentConnectivity
 import LeanFormalizations.Quasicategories.SectionSpaceFunctorOver
+import LeanFormalizations.Quasicategories.FixedVertexCorePullbacks
