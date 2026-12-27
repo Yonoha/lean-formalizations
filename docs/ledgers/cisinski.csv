@@ -137,8 +137,8 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 2.4.11,Definition,2.4,69,53,planned,LeanFormalizations.Quasicategories.RightAnodyneInterval.IsIntervalAnodyne | LeanFormalizations.Quasicategories.RightAnodyneInterval.intervalAnodyne,Specialized An0–2 for the J′ cylinder on simplicial sets. Not the general presheaf definition.
 2.4.12,Example,2.4,70,54,planned,,
 2.4.13,Example,2.4,70,54,planned,,
-2.4.14,Definition,2.4,71,55,planned,,
-2.4.15,Proposition,2.4,71,55,planned,,
+2.4.14,Definition,2.4,71,55,proved,LeanFormalizations.PresheafCylinder.homotopyRelation | LeanFormalizations.PresheafCylinder.CylinderHomotopic | LeanFormalizations.PresheafCylinder.cylinderHomotopyFunctor_map_eq_iff | LeanFormalizations.PresheafCylinder.cylinderHomotopyFunctor_map_eq_iff_zigzag | LeanFormalizations.PresheafCylinder.IsCylinderHomotopyEquivalence,"The functorial two-endpoint cylinder defines elementary homotopies. Equality in the quotient is their equivalence closure and admits the finite zigzag description. Cylinder homotopy equivalences are the maps with invertible class."
+2.4.15,Proposition,2.4,71,55,proved,LeanFormalizations.PresheafCylinder.isCylinderHomotopyEquivalence_iff_has_inverse | LeanFormalizations.PresheafCylinder.isCylinderHomotopyEquivalence_iff_postcomp_bijective | LeanFormalizations.PresheafCylinder.isCylinderHomotopyEquivalence_iff_precomp_bijective,"An invertible class is equivalent to having a representative homotopy inverse and to each of the two Hom-set bijectivity tests on the actual quotient."
 2.4.16,Definition,2.4,72,56,planned,,
 2.4.17,Proposition,2.4,72,56,planned,,
 2.4.18,Definition,2.4,72,56,planned,,
