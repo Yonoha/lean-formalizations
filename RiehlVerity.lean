@@ -8,6 +8,7 @@ import RiehlVerity.InfinityCosmos.RepresentableEquivalenceOfInverse
 import RiehlVerity.InfinityCosmos.HomotopyTwoCategoryProducts
 import RiehlVerity.InfinityCosmos.ArrowEndpointPair
 import RiehlVerity.InfinityCosmos.CoherentEndpointPair
+import RiehlVerity.InfinityCosmos.RepresentableEquivalenceClosure
 import RiehlVerity.InfinityCosmos.BrownFactorization
 import RiehlVerity.InfinityCosmos.CommaConstruction
 import RiehlVerity.InfinityCosmos.RightKanCounitComparison
