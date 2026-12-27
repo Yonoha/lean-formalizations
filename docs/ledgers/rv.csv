@@ -87,7 +87,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 1.4.8,Corollary,1.4,50,36,planned,,
 1.4.9,Proposition,1.4,50,36,proved,LeanFormalizations.InfinityCosmos.HomotopyTwoCategory.exists_liftIso_of_isofibration,"Lifts a specified invertible cell, including transport of the target."
 1.4.10,Convention,1.4,51,37,planned,,
-1.4.11,Definition,1.4,51,37,planned,,
+1.4.11,Definition,1.4,51,37,proved,LeanFormalizations.InfinityCosmos.HomotopyTwoCategory.underlyingHomotopyCategory,Homotopy category of the actual simplicial hom out of the conical terminal object of the cosmos.
 1.4.i,Exercise,1.4,51,37,planned,,
 1.4.ii,Exercise,1.4,51,37,planned,,
 1.4.iii,Exercise,1.4,52,38,planned,,
@@ -101,7 +101,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 2.1.4,Example,2.1,55,41,planned,,
 2.1.5,Example,2.1,55,41,planned,,
 2.1.6,Example,2.1,55,41,planned,,
-2.1.7,Proposition,2.1,55,41,planned,,"Partial. Cotensor action only, both representable actions not checked."
+2.1.7,Proposition,2.1,55,41,planned,,"Partial. HomotopyTwoCategory.homotopyCategoryAdjunction proves (ii) on hFun for every probe and SimplicialCotensor.adjunction gives (iii). The quasicategorical action (i) and cartesian closed action (iv) remain."
 2.1.8,Remark,2.1,56,42,planned,,
 2.1.9,Proposition,2.1,56,42,reused,CategoryTheory.Bicategory.Adjunction.compUnit | CategoryTheory.Bicategory.Adjunction.compCounit | CategoryTheory.Bicategory.Adjunction.comp,Composite adjunction with both triangles.
 2.1.10,Proposition,2.1,57,43,reused,CategoryTheory.Bicategory.conjugateIsoEquiv | LeanFormalizations.InfinityCosmos.HomotopyTwoCategory.transportLeftAdjoint,Conjugation carries the identity of the common right adjoint to the desired isomorphism. Transport across the isomorphism supplies the converse.
@@ -112,7 +112,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 2.1.i,Exercise,2.1,60,46,planned,,
 2.1.ii,Exercise,2.1,61,47,reused,LeanFormalizations.InfinityCosmos.HomotopyTwoCategory.transportLeftAdjoint,Direct transport along an invertible 2-cell on the left adjoint.
 2.1.iii,Exercise,2.1,61,47,proved,LeanFormalizations.InfinityCosmos.MinimalAdjunction.exists_adjunction_with_counit_iff | LeanFormalizations.InfinityCosmos.MinimalAdjunction.adjointEquivalenceWithCounit | LeanFormalizations.InfinityCosmos.MinimalAdjunction.adjointEquivalenceWithCounit_counit,Dual zigzag correction changes only the unit and promotes any pair of inverse equivalences with their prescribed counit.
-2.1.iv,Exercise,2.1,61,47,planned,,
+2.1.iv,Exercise,2.1,61,47,proved,LeanFormalizations.InfinityCosmos.HomotopyTwoCategory.descendAdjointEquivalence | LeanFormalizations.InfinityCosmos.HomotopyTwoCategory.descendAdjointEquivalence_toAdjunction | LeanFormalizations.InfinityCosmos.HomotopyTwoCategory.homotopyCategoryAdjunction_unit | LeanFormalizations.InfinityCosmos.HomotopyTwoCategory.homotopyCategoryAdjunction_counit,Adjoint equivalences descend with the two induced functors and both transported cells at the terminal probe.
 2.2.1,Definition,2.2,61,47,planned,,
 2.2.2,Lemma,2.2,61,47,planned,,
 2.2.3,Lemma,2.2,62,48,planned,,
