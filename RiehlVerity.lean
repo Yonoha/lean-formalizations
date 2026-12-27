@@ -241,3 +241,5 @@ import RiehlVerity.InfinityCosmos.RepresentableInitial
 import RiehlVerity.InfinityCosmos.CommaPointCriterion
 import RiehlVerity.InfinityCosmos.CommaCodomainPreservation
 import RiehlVerity.InfinityCosmos.PointwiseDiagramLimits
+import RiehlVerity.InfinityCosmos.BasedElements
+import RiehlVerity.InfinityCosmos.SpanGluing

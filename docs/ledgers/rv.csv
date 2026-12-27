@@ -251,7 +251,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 4.3.4,Proposition,4.3,123,109,planned,,
 4.3.5,Corollary,4.3,124,110,planned,,
 4.3.6,Definition,4.3,124,110,planned,,
-4.3.7,Definition,4.3,125,111,planned,,
+4.3.7,Definition,4.3,125,111,proved,LeanFormalizations.InfinityCosmos.SpanGluing.pullback | LeanFormalizations.InfinityCosmos.SpanGluing.span | LeanFormalizations.InfinityCosmos.SpanGluing.cospan,"Actual restrictions from the two outer horn cotensors form pullbacks at domain and codomain respectively."
 4.3.8,Definition,4.3,125,111,planned,,
 4.3.9,Lemma,4.3,126,112,planned,,
 4.3.10,Lemma,4.3,127,113,planned,,
@@ -266,8 +266,8 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 4.3.v,Exercise,4.3,131,117,planned,,
 4.3.vi,Exercise,4.3,132,118,planned,,
 4.3.vii,Exercise,4.3,132,118,planned,,
-4.4.1,Definition,4.4,132,118,planned,,
-4.4.2,Lemma,4.4,132,118,planned,,
+4.4.1,Definition,4.4,132,118,proved,LeanFormalizations.InfinityCosmos.BasedElements.IsZeroElement | LeanFormalizations.InfinityCosmos.BasedElements.IsPointed | LeanFormalizations.InfinityCosmos.BasedElements.zero_iff | LeanFormalizations.InfinityCosmos.BasedElements.families,"Both adjunctions at the same point. Invertible component criterion and representatives of the specified point and copoint families."
+4.4.2,Lemma,4.4,132,118,proved,LeanFormalizations.InfinityCosmos.BasedElements.identity | LeanFormalizations.InfinityCosmos.BasedElements.zero | LeanFormalizations.InfinityCosmos.BasedElements.based | LeanFormalizations.InfinityCosmos.BasedElements.pointed | LeanFormalizations.InfinityCosmos.BasedElements.presentation,"The based identity is zero at a terminal element. At a zero element the actual codomain projection is a trivial fibration carrying this zero to the original one."
 4.4.3,Definition,4.4,133,119,planned,,
 4.4.4,Proposition,4.4,133,119,planned,,
 4.4.5,Definition,4.4,136,122,planned,,
