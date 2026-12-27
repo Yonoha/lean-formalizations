@@ -101,7 +101,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 2.1.4,Example,2.1,55,41,planned,,
 2.1.5,Example,2.1,55,41,planned,,
 2.1.6,Example,2.1,55,41,planned,,
-2.1.7,Proposition,2.1,55,41,planned,,"Partial. HomotopyTwoCategory.homotopyCategoryAdjunction proves (ii) on hFun for every probe and SimplicialCotensor.adjunction gives (iii). The quasicategorical action (i) and cartesian closed action (iv) remain."
+2.1.7,Proposition,2.1,55,41,planned,,"Partial. HomotopyTwoCategory.homotopyCategoryAdjunction proves (ii), SimplicialCotensor.adjunction (iii) and InternalDiagramRestriction.powerAdjunction (iv). The quasicategory action (i) remains."
 2.1.8,Remark,2.1,56,42,planned,,
 2.1.9,Proposition,2.1,56,42,reused,CategoryTheory.Bicategory.Adjunction.compUnit | CategoryTheory.Bicategory.Adjunction.compCounit | CategoryTheory.Bicategory.Adjunction.comp,Composite adjunction with both triangles.
 2.1.10,Proposition,2.1,57,43,reused,CategoryTheory.Bicategory.conjugateIsoEquiv | LeanFormalizations.InfinityCosmos.HomotopyTwoCategory.transportLeftAdjoint,Conjugation carries the identity of the common right adjoint to the desired isomorphism. Transport across the isomorphism supplies the converse.
@@ -146,7 +146,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 2.4.5,Definition,2.4,74,60,proved,LeanFormalizations.InfinityCosmos.DiagramLimits.IsInitial | LeanFormalizations.InfinityCosmos.InternalConeRestriction.IsInitial | LeanFormalizations.InfinityCosmos.DiagramLimits.IsFinal | LeanFormalizations.InfinityCosmos.InternalConeRestriction.IsFinal,Both tests on specified restricted cones and cocones.
 2.4.6,Proposition,2.4,74,60,proved,LeanFormalizations.InfinityCosmos.DiagramLimits.isInitial_of_leftAdjoint | LeanFormalizations.InfinityCosmos.InternalAdjunctionInitialFinal.isInitial_of_leftAdjoint | LeanFormalizations.InfinityCosmos.DiagramLimits.isFinal_of_rightAdjoint | LeanFormalizations.InfinityCosmos.InternalAdjunctionInitialFinal.isFinal_of_rightAdjoint,External and internal indexing.
 2.4.7,Proposition,2.4,75,61,planned,,"Partial. Internal indexing established, external comparison not verified."
-2.4.i,Exercise,2.4,76,62,planned,,Partial. Individual cocones preserved. Natural comparison of the colimit functors not checked.
+2.4.i,Exercise,2.4,76,62,proved,LeanFormalizations.InfinityCosmos.DiagramLimits.colimitComparison | LeanFormalizations.InfinityCosmos.DiagramLimits.colimitComparison_conjugate | LeanFormalizations.InfinityCosmos.InternalDiagramRestriction.colimitComparison | LeanFormalizations.InfinityCosmos.InternalDiagramRestriction.colimitComparison_conjugate,A natural isomorphism of the two colimit composites for both indexing conventions obtained by conjugating the right adjoint diagonal square.
 2.4.ii,Exercise,2.4,76,62,reused,LeanFormalizations.InfinityCosmos.AbsoluteLifting.isAbsKan_iff_pasteRight,Same result as Lemma 2.4.1 in separately numbered exercise.
 2.4.iii,Exercise,2.4,76,62,planned,,Partial. Existing proof uses the pasting lemma excluded by the exercise.
 2.4.iv,Exercise,2.4,76,62,planned,,"Partial. Composite adjunction available, but does not establish the requested proof via pasting."
