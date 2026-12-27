@@ -45,6 +45,12 @@ theorem reflect (c : Bicategory.Equivalence B A) (d : Bicategory.Equivalence B' 
   have : IsIso d.adj.counit := Iso.isIso_hom d.counit
   exact (vertical c.adj d.adj α).mp H
 
+theorem sameCounit {r : A ⟶ B} (a : Bicategory.Adjunction f r) :
+    Bicategory.mateEquiv (g := r) (h := 𝟙 A) (Bicategory.Adjunction.id A) a
+      (Bicategory.mateEquiv (g := f) (h := 𝟙 A) a (Bicategory.Adjunction.id A)
+        (𝟙 (f ≫ 𝟙 A))) = 𝟙 (𝟙 A ≫ r) := by
+  rw [counit_of_identity, identity_of_counit]
+
 theorem failure :
     ∃ (I : Cat.{0,0}) (F G : I ⟶ I) (b : Bicategory.Adjunction F G)
       (φ : 𝟙 I ≫ F ⟶ 𝟙 I ≫ F),

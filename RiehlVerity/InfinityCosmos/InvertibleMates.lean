@@ -49,6 +49,24 @@ theorem vertical [IsIso a.unit] [IsIso a.counit] [IsIso b.unit] [IsIso b.counit]
       Bicategory.Adjunction.homEquiv₂_apply]
     infer_instance
 
+/-- The counit is the mate of the identity of the left adjoint,
+with unitors retained on the two boundaries. -/
+theorem counit_of_identity :
+    Bicategory.mateEquiv (g := f) (h := 𝟙 A) a (Bicategory.Adjunction.id A)
+      (𝟙 (f ≫ 𝟙 A)) = a.counit ≫ (λ_ (𝟙 A)).inv := by
+  rw [Bicategory.mateEquiv_apply']
+  dsimp only [Bicategory.Adjunction.id]
+  bicategory
+
+/-- The same counit has the identity of the right adjoint as its mate
+when the two vertical adjunctions are exchanged. -/
+theorem identity_of_counit :
+    Bicategory.mateEquiv (g := g) (h := 𝟙 A) (Bicategory.Adjunction.id A) a
+      (a.counit ≫ (λ_ (𝟙 A)).inv) = 𝟙 (𝟙 A ≫ g) := by
+  rw [← Equiv.eq_symm_apply, Bicategory.mateEquiv_symm_apply']
+  dsimp only [Bicategory.Adjunction.id]
+  bicategory
+
 variable {l : B' ⟶ B} {j : A' ⟶ A}
   (η : 𝟙 B ≅ k ≫ l) (ε : l ≫ k ≅ 𝟙 B')
   (η' : 𝟙 A ≅ h ≫ j) (ε' : j ≫ h ≅ 𝟙 A')
