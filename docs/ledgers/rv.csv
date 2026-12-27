@@ -38,7 +38,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 1.2.1,Definition,1.2,29,15,proved,LeanFormalizations.InfinityCosmos,Enriched limits and all isofibration stability fields including countable towers.
 1.2.2,Definition,1.2,29,15,proved,LeanFormalizations.InfinityCosmos.IsRepresentableEquivalence | LeanFormalizations.InfinityCosmos.representable_rlp_monomorphisms_of_trivialFibration,"Equivalence tested by all representables, trivial fibration represented as paired hypotheses."
 1.2.3,Convention,1.2,29,15,planned,,
-1.2.4,Digression,1.2,30,16,planned,,Partial. Related result in the separate HTT library. No shared Lean bridge checked.
+1.2.4,Digression,1.2,30,16,proved,LeanFormalizations.SimplicialPresentations.Diagram | LeanFormalizations.SimplicialPresentations.diagram | LeanFormalizations.SimplicialPresentations.realize | LeanFormalizations.SimplicialPresentations.degrees | LeanFormalizations.SimplicialPresentations.arrows | LeanFormalizations.SimplicialPresentations.identity | LeanFormalizations.SimplicialPresentations.zeroIso | LeanFormalizations.SimplicialPresentations.equivalence,"Strict common object type in all degrees. The identity is a degeneracy and the given underlying category is isomorphic to degree zero."
 1.2.6,Digression,1.2,30,16,planned,,"Partial. Cotensor model only, full digression is broader."
 1.2.9,Preview,1.2,31,17,planned,,
 1.2.10,Proposition,1.2,31,17,proved,LeanFormalizations.quasicategoryInfinityCosmos | SSet.QCat.hasCoherentHomotopyInverse_iff_representable | SSet.categoricalFibrations_iff_quasicategoryIsofibrations | SSet.categoricalFibrations_inf_categoricalEquivalences,Native cosmos with equivalence and trivial fibration comparisons.
@@ -57,7 +57,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 1.2.25,Definition,1.2,40,26,planned,,
 1.2.26,Definition,1.2,40,26,proved,LeanFormalizations.InfinityCosmos.IsDiscrete,All representable functor spaces tested for Kan.
 1.2.27,Lemma,1.2,40,26,planned,,
-1.2.i,Exercise,1.2,41,27,planned,,Partial. Related result in the separate HTT library. No shared Lean bridge checked.
+1.2.i,Exercise,1.2,41,27,proved,LeanFormalizations.SimplicialPresentations.Diagram | LeanFormalizations.SimplicialPresentations.Map | LeanFormalizations.SimplicialPresentations.pack | LeanFormalizations.SimplicialPresentations.unpack | LeanFormalizations.SimplicialPresentations.equivalence | LeanFormalizations.SimplicialPresentations.realize,"Equivalence on arbitrary object functions and all degrees. The hom universe need not equal the object universe."
 1.2.ii,Exercise,1.2,41,27,planned,,Partial. Conical products available. All explicit explanatory comparisons of the exercise were not found.
 1.2.iii,Exercise,1.2,41,27,planned,,Partial. Both endpoint equalities and the fibration. No standalone proof of representable equivalence of the diagonal verified.
 1.2.iv,Exercise,1.2,41,27,planned,,

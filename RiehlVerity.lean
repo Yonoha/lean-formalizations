@@ -163,3 +163,4 @@ import RiehlVerity.InfinityCosmos.FixedCounitFiber
 import RiehlVerity.InfinityCosmos.StrictImageTetrahedra
 import RiehlVerity.InfinityCosmos.RowZeroAdjunctionCells
 import RiehlVerity.InfinityCosmos.PrescribedImageFibration
+import RiehlVerity.InfinityCosmos.SimplicialPresentations
