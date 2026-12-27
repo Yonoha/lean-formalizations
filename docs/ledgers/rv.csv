@@ -211,7 +211,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 3.6.3,Lemma,3.6,108,94,proved,LeanFormalizations.InfinityCosmos.IsSmotheringTwoFunctor.reflectsEquivalence | LeanFormalizations.InfinityCosmos.IsSmotheringTwoFunctor.createsEquivalence,Reflection and creation.
 3.6.4,Proposition,3.6,108,94,proved,LeanFormalizations.InfinityCosmos.Slice.createsFiberedEquivalence | LeanFormalizations.InfinityCosmos.IsSmotheringTwoFunctor.reflectsEquivalence | LeanFormalizations.InfinityCosmos.Slice.reflectsEquivalence,Strict slice lifting and ambient reflection.
 3.6.5,Definition,3.6,108,94,reused,LeanFormalizations.InfinityCosmos.Slice.exists_fiberedAdjunction,Reuse bicategorical adjunction in homotopy 2-category of enriched slice.
-3.6.6,Lemma,3.6,108,94,planned,,
+3.6.6,Lemma,3.6,108,94,proved,LeanFormalizations.InfinityCosmos.Slice.reindex_isPullback | LeanFormalizations.InfinityCosmos.Slice.reindex_left | LeanFormalizations.InfinityCosmos.Slice.reindexAdjunction | LeanFormalizations.InfinityCosmos.Slice.project_projection | LeanFormalizations.InfinityCosmos.Slice.project_left | LeanFormalizations.InfinityCosmos.Slice.projectAdjunction,Pullback along any map and projection along an isofibration in the homotopy 2-category of the enriched slice.
 3.6.7,Lemma,3.6,109,95,proved,LeanFormalizations.InfinityCosmos.IsSmotheringTwoFunctor.createsAdjunction | LeanFormalizations.InfinityCosmos.Slice.exists_fiberedAdjunction,General and fibered variants.
 3.6.8,Definition,3.6,109,95,planned,,Partial. Only terminal direction implemented.
 3.6.9,Lemma,3.6,109,95,proved,LeanFormalizations.InfinityCosmos.Slice.exists_fiberedTerminal | LeanFormalizations.InfinityCosmos.Slice.hasFiberedTerminal_iff,Strictification with fibered adjunction.

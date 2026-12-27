@@ -98,6 +98,7 @@ import RiehlVerity.InfinityCosmos.StrictRightAdjointRightInverse
 import RiehlVerity.InfinityCosmos.StrictSlice
 import RiehlVerity.InfinityCosmos.StrictSliceAdjunction
 import RiehlVerity.InfinityCosmos.SliceFunctorSpaces
+import RiehlVerity.InfinityCosmos.FiberedBaseChange
 import RiehlVerity.InfinityCosmos.SliceComparison
 import RiehlVerity.InfinityCosmos.SmotheringEquivalences
 import RiehlVerity.InfinityCosmos.FiberedEquivalence
