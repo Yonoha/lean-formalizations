@@ -842,11 +842,11 @@ B.5.3,Example,B.5,449,435,planned,,
 B.5.i,Exercise,B.5,449,435,planned,,
 B.6.1,Proposition,B.6,449,435,planned,,
 B.6.2,Proposition,B.6,450,436,proved,LeanFormalizations.InfinityCosmos.RepresentableAdjointCriterion.identity_square | LeanFormalizations.InfinityCosmos.RepresentableAdjointCriterion.recover | LeanFormalizations.InfinityCosmos.RepresentableAdjointCriterion.counit_formula | LeanFormalizations.InfinityCosmos.RepresentableAdjointCriterion.exists_leftAdjoint_iff | LeanFormalizations.InfinityCosmos.RepresentableAdjointCriterion.strict_iff,"All changes of probe with invertible mates of identity squares characterize left adjoints. Reconstruction uses only components at the identity of the codomain and identifies both cells. Also bicategorical with associators."
-B.6.3,Definition,B.6,451,437,planned,,
-B.6.5,Lemma,B.6,452,438,planned,,
+B.6.3,Definition,B.6,451,437,proved,LeanFormalizations.InfinityCosmos.RightExactLifts.image | LeanFormalizations.InfinityCosmos.RightExactLifts.comparison | LeanFormalizations.InfinityCosmos.RightExactLifts.IsRightExact | LeanFormalizations.InfinityCosmos.RightExactLifts.comparison_eq_iff | LeanFormalizations.InfinityCosmos.RightExactLifts.exact_iff_preserves,"Invertibility of the induced comparison is equivalent to preservation of the absolute right lifting for the pasted cell of B.6.4."
+B.6.5,Lemma,B.6,452,438,proved,LeanFormalizations.InfinityCosmos.RightExactLifts.mate_iff_exact | LeanFormalizations.InfinityCosmos.RightExactLifts.commuting_square,"For commuting squares of left adjoints the mate is invertible iff the transformation between the two counit lifts is right exact."
 B.6.6,Proposition,B.6,452,438,planned,,
 B.6.7,Remark,B.6,454,440,planned,,
-B.6.i,Exercise,B.6,454,440,planned,,
+B.6.i,Exercise,B.6,454,440,proved,LeanFormalizations.InfinityCosmos.RightExactLifts.comparison_counit,"The comparison induced by the universal property of the target counit lift equals the actual mate."
 B.6.ii,Exercise,B.6,454,440,planned,,
 C.1.1,Definition,C.1,455,441,planned,,
 C.1.2,Remark,C.1,456,442,planned,,
