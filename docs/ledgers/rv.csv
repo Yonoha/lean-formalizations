@@ -47,7 +47,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 1.2.13,Digression,1.2,33,19,planned,,
 1.2.14,Lemma,1.2,34,20,planned,,"Partial. Pullbacks only, remaining product and tower closure not established by this module."
 1.2.15,Lemma,1.2,34,20,planned,,
-1.2.17,Lemma,1.2,35,21,planned,,Partial. Retracts and two-of-three for the test class. Did not locate closure on arbitrary cosmos maps.
+1.2.17,Lemma,1.2,35,21,proved,LeanFormalizations.InfinityCosmos.representableEquivalences_retracts | LeanFormalizations.InfinityCosmos.representableEquivalences_twoOutOfThree,"Arrow retracts, composition and cancellation on either side for the original representable equivalences on ambient maps."
 1.2.18,Lemma,1.2,36,22,planned,,
 1.2.19,Lemma,1.2,37,23,proved,LeanFormalizations.InfinityCosmos.brownSection_projection | LeanFormalizations.InfinityCosmos.brownSection_retraction | LeanFormalizations.InfinityCosmos.trivialFibration_brownRetraction | LeanFormalizations.InfinityCosmos.isofibration_brownProjection | LeanFormalizations.InfinityCosmos.representableEquivalence_brownSection | LeanFormalizations.InfinityCosmos.representableEquivalence_iff_trivialFibration_brownProjection,Includes final equivalence criterion.
 1.2.21,Remark,1.2,37,23,planned,,
