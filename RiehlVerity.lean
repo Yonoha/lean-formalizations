@@ -102,6 +102,7 @@ import RiehlVerity.InfinityCosmos.SliceComparison
 import RiehlVerity.InfinityCosmos.SmotheringEquivalences
 import RiehlVerity.InfinityCosmos.FiberedEquivalence
 import RiehlVerity.InfinityCosmos.MinimalAdjunction
+import RiehlVerity.InfinityCosmos.FixedCounitEquivalence
 import RiehlVerity.InfinityCosmos.SmotheringAdjunctions
 import RiehlVerity.InfinityCosmos.FiberedTerminal
 import RiehlVerity.InfinityCosmos.AbsoluteLiftingAdjunction
