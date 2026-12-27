@@ -823,8 +823,8 @@ B.2.iii,Exercise,B.2,440,426,planned,,
 B.3.3,Definition,B.3,441,427,reused,CategoryTheory.Bicategory.mateEquiv,Adjunction mates correspondence for arbitrary bicategories.
 B.3.5,Example,B.3,442,428,planned,,
 B.3.6,Theorem,B.3,442,428,planned,,"Partial. Both pastings checked, packaged double-category isomorphism not located."
-B.3.7,Warning,B.3,442,428,planned,,
-B.3.8,Proposition,B.3,443,429,planned,,
+B.3.7,Warning,B.3,442,428,proved,LeanFormalizations.InfinityCosmos.InvertibleMates.identity_counterexample | LeanFormalizations.InfinityCosmos.InvertibleMates.vertical | LeanFormalizations.InfinityCosmos.InvertibleMates.horizontal,"An identity can have a noninvertible mate. Invertibility agrees if the horizontals are equivalences or the vertical adjunctions are adjoint equivalences."
+B.3.8,Proposition,B.3,443,429,proved,LeanFormalizations.InfinityCosmos.InvertibleMates.invariant,"For the given invertible comparison and horizontal equivalences both verticals have right adjoints simultaneously and the mate is invertible for every choice of right adjoints."
 B.3.9,Lemma,B.3,443,429,planned,,
 B.3.i,Exercise,B.3,444,430,planned,,
 B.3.ii,Exercise,B.3,444,430,planned,,
