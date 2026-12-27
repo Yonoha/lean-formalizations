@@ -240,3 +240,4 @@ import RiehlVerity.InfinityCosmos.GeneralizedAdjunction
 import RiehlVerity.InfinityCosmos.RepresentableInitial
 import RiehlVerity.InfinityCosmos.CommaPointCriterion
 import RiehlVerity.InfinityCosmos.CommaCodomainPreservation
+import RiehlVerity.InfinityCosmos.PointwiseDiagramLimits
