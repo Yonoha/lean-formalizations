@@ -153,6 +153,7 @@ import RiehlVerity.InfinityCosmos.WalkingVertexCrossings
 import RiehlVerity.InfinityCosmos.WalkingSubintervalRuns
 import RiehlVerity.InfinityCosmos.EnrichedWalkingAdjunction
 import RiehlVerity.InfinityCosmos.WalkingComputad
+import RiehlVerity.InfinityCosmos.WalkingPlusParent
 import RiehlVerity.InfinityCosmos.WalkingAdjunctionRestriction
 import RiehlVerity.InfinityCosmos.WalkingAdjunctionTriangles
 import RiehlVerity.InfinityCosmos.WalkingAdjunctionTetrahedra
