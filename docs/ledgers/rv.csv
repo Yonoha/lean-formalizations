@@ -178,7 +178,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 3.3.3,Proposition,3.3,88,74,proved,LeanFormalizations.InfinityCosmos.isRepresentableEquivalence_of_isPullback,Equivalence base change along isofibration.
 3.3.4,Proposition,3.3,89,75,proved,LeanFormalizations.InfinityCosmos.isRepresentableEquivalence_of_pullbackMap,Pullback invariance in arbitrary cosmos.
 3.3.i,Exercise,3.3,90,76,proved,LeanFormalizations.InfinityCosmos.exists_fiberedEquivalence_of_isomorphicBaseChange,Equivalence over A in the homotopy 2-category of the enriched slice retaining a comparison that realizes the prescribed invertible cell.
-3.3.ii,Exercise,3.3,90,76,planned,,"Partial. Tower limits for quasicategories, missing general homotopy 2-categorical universal property."
+3.3.ii,Exercise,3.3,90,76,proved,LeanFormalizations.InfinityCosmos.TowerWeakUniversalProperty.oneCellInduction | LeanFormalizations.InfinityCosmos.TowerWeakUniversalProperty.twoCellInduction | LeanFormalizations.InfinityCosmos.TowerWeakUniversalProperty.twoCellConservativity,"In any infinity-cosmos the projections of a tower limit of isofibrations give unique 1-cell induction and 2-cell induction with prescribed endpoints and jointly detect invertibility."
 3.3.iii,Exercise,3.3,90,76,planned,,
 3.4.1,Definition,3.4,90,76,proved,LeanFormalizations.InfinityCosmos.comma | LeanFormalizations.InfinityCosmos.comma_isPullback | LeanFormalizations.InfinityCosmos.isofibration_commaProjection,Endpoint pullback with isofibration projection.
 3.4.4,Example,3.4,91,77,proved,LeanFormalizations.InfinityCosmos.commaIdentityIso | LeanFormalizations.InfinityCosmos.commaIdentityIso_cell,Identity span including generic cell.
