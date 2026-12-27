@@ -279,7 +279,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 3.6.9,Theorem,3.6,132,116,planned,,
 3.7.1,Paragraph,3.7,132,116,planned,,
 3.7.2,Proposition,3.7,133,117,planned,,
-3.7.3,Paragraph,3.7,134,118,planned,,
+3.7.3,Paragraph,3.7,134,118,proved,LeanFormalizations.Quasicategories.SimplexCoordinate.spine_succ_eq_iSup_edge_ranges | LeanFormalizations.Quasicategories.SimplexCoordinate.spine_succ_eq,"The actual finite spine is the union of the images of the ordinal maps selecting consecutive vertices. The same union consists of the corresponding closed two-vertex faces."
 3.7.4,Proposition,3.7,134,118,planned,,
 3.7.5,Lemma,3.7,134,118,planned,,
 3.7.6,Corollary,3.7,135,119,planned,,
