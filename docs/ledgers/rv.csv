@@ -250,7 +250,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 4.3.3,Remark,4.3,123,109,proved,LeanFormalizations.InfinityCosmos.DiagramLimits.hasLimit_iff_fiberedTerminal | LeanFormalizations.InfinityCosmos.DiagramLimits.hasColimit_iff_fiberedInitial | LeanFormalizations.InfinityCosmos.InternalConeRestriction.hasLimit_iff_fiberedTerminal | LeanFormalizations.InfinityCosmos.InternalConeRestriction.hasColimit_iff_fiberedInitial,"Arbitrary families with simplicial or internal shape. Limits and colimits correspond respectively to terminal cones and initial cocones in the enriched slice over the parameter."
 4.3.4,Proposition,4.3,123,109,planned,,
 4.3.5,Corollary,4.3,124,110,planned,,
-4.3.6,Definition,4.3,124,110,planned,,
+4.3.6,Definition,4.3,124,110,proved,LeanFormalizations.InfinityCosmos.TensorCotensorAdjunction.comparisons | LeanFormalizations.InfinityCosmos.TensorCotensorAdjunction.adjunction | LeanFormalizations.InfinityCosmos.TensorCotensorAdjunction.tensor | LeanFormalizations.InfinityCosmos.TensorCotensorAdjunction.cotensor | LeanFormalizations.InfinityCosmos.TensorCotensorAdjunction.power | LeanFormalizations.InfinityCosmos.TensorCotensorAdjunction.tensorMapping | LeanFormalizations.InfinityCosmos.TensorCotensorAdjunction.cotensorMapping,"Tensor and cotensor as colimit and limit of the constant family. Compose the specified comparisons in the slice to obtain the adjunction. Pull each back independently and identify the mapping object between constants with the actual power by a strict isomorphism."
 4.3.7,Definition,4.3,125,111,proved,LeanFormalizations.InfinityCosmos.SpanGluing.pullback | LeanFormalizations.InfinityCosmos.SpanGluing.span | LeanFormalizations.InfinityCosmos.SpanGluing.cospan,"Actual restrictions from the two outer horn cotensors form pullbacks at domain and codomain respectively."
 4.3.8,Definition,4.3,125,111,planned,,
 4.3.9,Lemma,4.3,126,112,planned,,
@@ -261,7 +261,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 4.3.14,Digression,4.3,131,117,planned,,
 4.3.i,Exercise,4.3,131,117,proved,LeanFormalizations.InfinityCosmos.PointwiseDiagramLimits.cotensor | LeanFormalizations.InfinityCosmos.PointwiseDiagramLimits.exponential | LeanFormalizations.InfinityCosmos.PointwiseDiagramLimits.internalCotensor | LeanFormalizations.InfinityCosmos.PointwiseDiagramLimits.internalExponential,"Pointwise limits for arbitrary families with simplicial or internal shape and simplicial or internal power. Includes the interchanges and comparison to other limiting cones."
 4.3.ii,Exercise,4.3,131,117,planned,,
-4.3.iii,Exercise,4.3,131,117,planned,,
+4.3.iii,Exercise,4.3,131,117,proved,LeanFormalizations.InfinityCosmos.AssociativePowers.flatten | LeanFormalizations.InfinityCosmos.AssociativePowers.tensorProduct | LeanFormalizations.InfinityCosmos.AssociativePowers.cotensorProduct | LeanFormalizations.InfinityCosmos.AssociativePowers.tensors | LeanFormalizations.InfinityCosmos.AssociativePowers.cotensors,"Either order of iteration has the constant-diagram universal property at the same product weight, for arbitrary parameter. Compare both vertices with any chosen product-weight tensor or cotensor by uniqueness."
 4.3.iv,Exercise,4.3,131,117,planned,,
 4.3.v,Exercise,4.3,131,117,planned,,
 4.3.vi,Exercise,4.3,132,118,planned,,
