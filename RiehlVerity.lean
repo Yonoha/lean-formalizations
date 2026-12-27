@@ -141,6 +141,7 @@ import RiehlVerity.InfinityCosmos.AdjunctionInitialFinal
 import RiehlVerity.InfinityCosmos.InternalAdjunctionInitialFinal
 import RiehlVerity.InfinityCosmos.EquivalenceCreatesLimits
 import RiehlVerity.Quasicategories.HomotopyCategoryProducts
+import RiehlVerity.Quasicategories.CellularLeibniz
 import RiehlVerity.InfinityCosmos.WalkingSquiggleCategory
 import RiehlVerity.InfinityCosmos.WalkingAtomicCuts
 import RiehlVerity.InfinityCosmos.WalkingSquiggleAction

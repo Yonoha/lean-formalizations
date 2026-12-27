@@ -23,7 +23,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 1.1.25,Definition,1.1,25,11,reused,SSet.modelCategoryQuillen.I | SSet.modelCategoryQuillen.boundary_ι_mem_I | SSet.rlp_monomorphisms,Boundary right-lifting class I.rlp equals lifting against all monomorphisms.
 1.1.27,Remark,1.1,25,11,reused,SSet.rlp_monomorphisms | SSet.exists_coherentSection_of_rlp_monomorphisms | SSet.categoricalFibrations_iff_quasicategoryIsofibrations | SSet.categoricalFibrations_inf_categoricalEquivalences,The RLP proof uses the cellular decomposition. A section and the characterization between quasicategories are available.
 1.1.28,Proposition,1.1,25,11,planned,,Partial. No full three-way comparison verified including the converse from the specified split homotopy.
-1.1.29,Proposition,1.1,25,11,planned,,Partial. Trivial fibration branch only checked.
+1.1.29,Proposition,1.1,25,11,proved,SSet.rlp_monomorphisms_leibnizCotensor_of_trivial_or_cells,Either triviality of the isofibration or a cellular weight gives lifting against all monomorphisms.
 1.1.30,Lemma,1.1,26,12,proved,LeanFormalizations.InfinityCosmos.kanComplex_iff_coherentRestriction,Kan iff restriction to the forward edge of the walking isomorphism lifts against all simplicial monomorphisms.
 1.1.31,Digression,1.1,26,12,planned,,"Partial. Lifting classes and their intersection, not all the stated model category properties."
 1.1.i,Exercise,1.1,26,12,planned,,
@@ -1030,7 +1030,7 @@ D.4.i,Exercise,D.4,532,518,planned,,
 D.4.ii,Exercise,D.4,532,518,planned,,
 D.4.iii,Exercise,D.4,532,518,planned,,
 D.5.1,Theorem,D.5,532,518,planned,,Partial. Core Kan lifting alone does not verify both directions for complicial fibrations.
-D.5.2,Proposition,D.5,534,520,planned,,"Partial. Partial Leibniz lifting results, all clauses not established."
+D.5.2,Proposition,D.5,534,520,proved,SSet.hasLiftingProperty_pushoutProduct_coherentSource | LeanFormalizations.Quasicategories.quasicategoryIsofibrations_leibnizCotensor | SSet.rlp_monomorphisms_leibnizCotensor | SSet.rlp_monomorphisms_leibnizCotensor_of_cells,All four clauses for isofibrations between quasicategories. The cellular branch starts from transfinite composites of pushouts of coproducts of the two generating families.
 D.5.3,Lemma,D.5,535,521,planned,,Reference. Endpoint pushout product does not establish the Reedy assertion.
 D.5.4,Proposition,D.5,536,522,planned,,
 D.5.5,Example,D.5,536,522,planned,,
