@@ -235,3 +235,4 @@ import RiehlVerity.InfinityCosmos.RightRepresentationFiber
 import RiehlVerity.InfinityCosmos.RepresentationMaps
 import RiehlVerity.InfinityCosmos.IdentityPullbacks
 import RiehlVerity.InfinityCosmos.CommaCodomainLifting
+import RiehlVerity.InfinityCosmos.FiberedAdjointCriterion
