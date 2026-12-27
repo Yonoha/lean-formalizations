@@ -132,6 +132,7 @@ import RiehlVerity.InfinityCosmos.DiagramRestrictionAdjunction
 import RiehlVerity.InfinityCosmos.AdjunctionInitialFinal
 import RiehlVerity.InfinityCosmos.InternalAdjunctionInitialFinal
 import RiehlVerity.InfinityCosmos.EquivalenceCreatesLimits
+import RiehlVerity.Quasicategories.SimplicialSplitFibration
 import RiehlVerity.Quasicategories.HomotopyCategoryProducts
 import RiehlVerity.InfinityCosmos.WalkingSquiggleCategory
 import RiehlVerity.InfinityCosmos.WalkingAtomicCuts
