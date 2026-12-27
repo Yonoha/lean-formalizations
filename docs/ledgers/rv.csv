@@ -73,7 +73,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 1.3.9,Example,1.3,44,30,planned,,Partial. CSS and QCat comparison but not all models in the example.
 1.3.10,Definition,1.3,44,30,planned,,
 1.3.11,Remark,1.3,44,30,planned,,
-1.3.12,Lemma,1.3,44,30,planned,,Partial. Reflection on individual maps under local equivalence only.
+1.3.12,Lemma,1.3,44,30,proved,LeanFormalizations.CosmologicalFunctor.IsBiequivalence.adjointEquivalenceEquiv | LeanFormalizations.CosmologicalFunctor.IsBiequivalence.exists_adjointEquivalence_lift | LeanFormalizations.CosmologicalFunctor.IsBiequivalence.representableEquivalence_iff | LeanFormalizations.CosmologicalFunctor.IsBiequivalence.createRepresentableEquivalence | LeanFormalizations.CosmologicalFunctor.IsBiequivalence.equivalentObjects_iff,"Fixed arrow and object pair. Creates adjoint equivalences up to invertible comparisons on both arrows with both cells recovered."
 1.3.i,Exercise,1.3,46,32,planned,,
 1.3.ii,Exercise,1.3,46,32,planned,,
 1.3.iii,Exercise,1.3,46,32,planned,,
@@ -93,7 +93,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 1.4.iii,Exercise,1.4,52,38,planned,,
 1.4.iv,Exercise,1.4,52,38,planned,,
 1.4.v,Exercise,1.4,52,38,reused,LeanFormalizations.CosmologicalFunctor.IsBiequivalence.toHomotopyTwoCategory,Essential surjectivity up to equivalence and local categorical equivalences for arbitrary cosmological biequivalences.
-1.4.vi,Exercise,1.4,52,38,planned,,
+1.4.vi,Exercise,1.4,52,38,proved,LeanFormalizations.CosmologicalFunctor.IsBiequivalence.createRepresentableEquivalence | LeanFormalizations.CosmologicalFunctor.IsBiequivalence.equivalentObjects_iff,"The reverse implication lifts equivalence data through the local homotopy categories."
 1.4.vii,Exercise,1.4,52,38,reused,LeanFormalizations.InfinityCosmos.Slice.comparisonTwoFunctor | LeanFormalizations.InfinityCosmos.Slice.comparisonTwoFunctor_isSmothering,Identity on objects and 1-cells with locally smothering comparison on 2-cells.
 2.1.1,Definition,2.1,54,40,reused,CategoryTheory.Bicategory.Adjunction,Bicategorical unit and counit with both triangle identities.
 2.1.2,Digression,2.1,54,40,planned,,
