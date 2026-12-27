@@ -113,6 +113,12 @@ example (Y : SSet.{0}) {a b : CostructuredArrow yoneda Y} (f : a ⟶ b) :
   ⟨simplexEZ.costructuredArrow_degree b, simplexEZ.costructuredArrow_positive_iff f,
     simplexEZ.costructuredArrow_negative_iff f, simplexEZ.mem_boundary_costructuredArrow_iff f⟩
 
+/-- The general skeletal induction principle uses the original object-class
+closure properties on the presheaves of the simplex category. -/
+example (P : SSet.{0} → Prop) (h : EilenbergZilber.SaturatedByMonomorphisms P)
+    (hΔ : ∀ a : SimplexCategory, P (uliftYoneda.{0}.obj a)) (X : SSet.{0}) : P X :=
+  simplexEZ.skeletalInduction h hΔ X
+
 local instance : ModelCategory SSet.{0} := KanQuillen.model
 
 private theorem mono_cof {X Y : SSet.{0}} {f : X ⟶ Y} (h : Mono f) : Cofibration f :=
