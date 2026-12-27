@@ -249,3 +249,4 @@ import RiehlVerity.InfinityCosmos.LoopsSuspension
 import RiehlVerity.InfinityCosmos.TensorCotensorAdjunction
 import RiehlVerity.InfinityCosmos.AssociativePowers
 import RiehlVerity.InfinityCosmos.PostcompositionSpan
+import RiehlVerity.InfinityCosmos.TowerWeakUniversalProperty
