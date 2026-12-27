@@ -70,6 +70,26 @@ theorem inverse :
   let := both.2
   exact congrArg Iso.inv (conjugate_iso terminal initial initial terminal square both.2)
 
+open InfinityCosmos HomotopyTwoCategory
+
+universe u v
+
+variable {D : Type u} [Category.{v} D] [SimplicialCategory D] {X Y Z B B' A' : D}
+    (K : InfinityCosmos D) (s : X ⟶ Z) (t : Y ⟶ Z)
+variable {f : of B ⟶ of (comma K s t)} {g : of (comma K s t) ⟶ of B}
+    {f' : of B' ⟶ of A'} {g' : of A' ⟶ of B'}
+    {l : of B' ⟶ of B} {r : of B ⟶ of B'}
+    {l' : of A' ⟶ of (comma K s t)} {r' : of (comma K s t) ⟶ of A'}
+    (a : Bicategory.Adjunction f g) (b : Bicategory.Adjunction f' g')
+    (c : Bicategory.Adjunction l r) (d : Bicategory.Adjunction l' r') (α : r ≫ f' ⟶ f ≫ r')
+
+theorem fromLegs
+    (h₀ : IsIso ((Bicategory.mateEquiv c d).symm α ▷ ofHom (commaP0 K s t)))
+    (h₁ : IsIso ((Bicategory.mateEquiv c d).symm α ▷ ofHom (commaP1 K s t))) :
+    ∃ e : g ≫ r ≅ r' ≫ g', e.hom = Bicategory.mateEquiv a b α := by
+  have h := (comma_iff K s t a b c d α).mpr ⟨h₀, h₁⟩
+  exact ⟨asIso _, rfl⟩
+
 end
 
 end LeanFormalizations.TwoMatesTests

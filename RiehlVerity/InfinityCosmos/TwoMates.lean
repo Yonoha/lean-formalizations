@@ -66,22 +66,22 @@ open HomotopyTwoCategory
 
 variable {D : Type u} [Category.{v} D] [SimplicialCategory D] {X Y Z B B' A' : D}
     (K : InfinityCosmos D) (s : X ⟶ Z) (t : Y ⟶ Z)
-local notation "A" => of (comma K s t)
-variable {f : of B ⟶ A} {g : A ⟶ of B} {f' : of B' ⟶ of A'} {g' : of A' ⟶ of B'}
-    {l : of B' ⟶ of B} {r : of B ⟶ of B'} {l' : of A' ⟶ A} {r' : A ⟶ of A'}
+variable {f : of B ⟶ of (comma K s t)} {g : of (comma K s t) ⟶ of B}
+    {f' : of B' ⟶ of A'} {g' : of A' ⟶ of B'}
+    {l : of B' ⟶ of B} {r : of B ⟶ of B'}
+    {l' : of A' ⟶ of (comma K s t)} {r' : of (comma K s t) ⟶ of A'}
     (a : Bicategory.Adjunction f g) (b : Bicategory.Adjunction f' g')
     (c : Bicategory.Adjunction l r) (d : Bicategory.Adjunction l' r') (α : r ≫ f' ⟶ f ≫ r')
-
-local notation "H" => Equiv.symm (Bicategory.mateEquiv c d) α
 
 /-- The test used in the proof of Elements 5.3.6. When the horizontal mate
 lands in a comma object, its two projections detect invertibility of the
 vertical mate, even though the latter need not land in a comma object. -/
 theorem comma_iff :
     IsIso (Bicategory.mateEquiv a b α) ↔
-      IsIso (H ▷ ofHom (commaP0 K s t)) ∧ IsIso (H ▷ ofHom (commaP1 K s t)) :=
+      IsIso (((Bicategory.mateEquiv c d).symm α) ▷ ofHom (commaP0 K s t)) ∧
+      IsIso (((Bicategory.mateEquiv c d).symm α) ▷ ofHom (commaP1 K s t)) :=
   (isIso_iff a b c d α).trans
-    ⟨fun h ↦ ⟨inferInstance, inferInstance⟩,
-      fun h ↦ comma_twoCellConservativity K s t H h.1 h.2⟩
+    ⟨fun _h ↦ ⟨inferInstance, inferInstance⟩,
+      fun h ↦ comma_twoCellConservativity K s t ((Bicategory.mateEquiv c d).symm α) h.1 h.2⟩
 
 end LeanFormalizations.InfinityCosmos.TwoMates
