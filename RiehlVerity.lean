@@ -243,3 +243,4 @@ import RiehlVerity.InfinityCosmos.CommaCodomainPreservation
 import RiehlVerity.InfinityCosmos.PointwiseDiagramLimits
 import RiehlVerity.InfinityCosmos.BasedElements
 import RiehlVerity.InfinityCosmos.SpanGluing
+import RiehlVerity.InfinityCosmos.TerminalApex
