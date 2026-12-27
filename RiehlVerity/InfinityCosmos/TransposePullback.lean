@@ -78,9 +78,12 @@ private theorem test_comp (r : B ⟶ D) (s : D ⟶ E) (k b : Y ⟶ B) :
   rw [w]
   exact (Equiv.bijective _).of_comp_iff' _
 
-private theorem criterion (r : B ⟶ D) (d : T ⟶ B) :
+/-- An identity-cell lift is absolute precisely when right whiskering induces
+bijections into every reindexed lift. -/
+theorem identityLift_iff (r : B ⟶ D) (d : T ⟶ B) :
     Nonempty (RightLift.IsAbsKan (RightLift.mk d (𝟙 (d ≫ r)))) ↔
-      ∀ (Z : M) (h : Z ⟶ T) (k : Z ⟶ B), test r k (h ≫ d) := by
+      ∀ (Z : M) (h : Z ⟶ T) (k : Z ⟶ B),
+        Function.Bijective (fun β : k ⟶ h ≫ d ↦ β ▷ r) := by
   rw [isAbsKan_iff_bijective_rightFactor]
   refine forall_congr' fun Z ↦ forall_congr' fun h ↦ forall_congr' fun k ↦ ?_
   have w : rightFactor (RightLift.mk d (𝟙 (d ≫ r))) h k =
@@ -92,18 +95,19 @@ private theorem criterion (r : B ⟶ D) (d : T ⟶ B) :
     rw [whiskerLeft_id, Category.comp_id]
   rw [w]
   exact (Equiv.bijective _).of_comp_iff' _
+
 private theorem stable [Strict M] (r : B ⟶ D) (s : B ⟶ B) (t : D ⟶ D)
     (hs : s ≫ s = 𝟙 B) (w : s ≫ r = r ≫ t)
     (ps : ∀ Z : M, (postcomp Z s).FullyFaithful)
     (pt : ∀ Z : M, (postcomp Z t).FullyFaithful)
     (d : T ⟶ B) (H : Nonempty (RightLift.IsAbsKan (RightLift.mk d (𝟙 (d ≫ r))))) :
     Nonempty (RightLift.IsAbsKan (RightLift.mk (d ≫ s) (𝟙 ((d ≫ s) ≫ r)))) := by
-  apply (criterion _ _).mpr
+  apply (identityLift_iff _ _).mpr
   intro Z h k
   let x := k ≫ s
   let b := h ≫ d
   have a : test (r ≫ t) x b := (test_comp r t x b).mpr
-    (((pt Z).map_bijective (x ≫ r) (b ≫ r)).comp ((criterion _ _).mp H Z h x))
+    (((pt Z).map_bijective (x ≫ r) (b ≫ r)).comp ((identityLift_iff _ _).mp H Z h x))
   rw [← w] at a
   have q : test r (x ≫ s) (b ≫ s) :=
     (((ps Z).map_bijective x b).of_comp_iff _).mp ((test_comp s r x b).mp a)
