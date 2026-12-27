@@ -10,7 +10,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 1.1.11,Proposition,1.1,21,7,reused,CategoryTheory.nerveAdjunction,The homotopy category is left adjoint to the ordinary nerve.
 1.1.12,Lemma,1.1,21,7,reused,SSet.Truncated.instSetoidEdge | SSet.Truncated.HomotopyCategory₂.Hom | SSet.Truncated.HomotopyCategory₂.homMk_id | SSet.Truncated.Edge.CompStruct.nonempty_iff,"Quotient construction on vertices, identity edges and triangle composition iff are present in the 2-truncated model."
 1.1.13,Definition,1.1,21,7,reused,SSet.edge_invStruct_iff_isIso₂,Inverse triangles characterize isomorphisms of homotopy classes.
-1.1.14,Proposition,1.1,22,8,planned,,Partial. Relative horn fillers with inverse triangles cover higher dimensions. The dimension-one convention has not been verified.
+1.1.14,Proposition,1.1,22,8,proved,LeanFormalizations.Quasicategories.MarkedOuterHorns.fill_one | LeanFormalizations.Quasicategories.MarkedOuterHorns.fill_first | LeanFormalizations.Quasicategories.MarkedOuterHorns.fill_last,"Constant edge for both one-horns. Above dimension one only the specified edge is assumed invertible in the homotopy category."
 1.1.15,Corollary,1.1,22,8,reused,LeanFormalizations.Quasicategories.kanComplex_iff_quasicategory_and_isGroupoid,Both implications for arbitrary simplicial sets with quasicategory criterion.
 1.1.16,Corollary,1.1,23,9,proved,SSet.edge_invStruct_iff_isIso₂ | LeanFormalizations.Quasicategories.nonempty_invStruct_iff_exists_coherentIso_extension,Combines the inverse triangles with the coherent walking isomorphism extension.
 1.1.17,Definition,1.1,23,9,proved,SSet.quasicategoryIsofibrations_iff,"Inner horns and source inclusion, with the other vertex obtained by symmetry of the walking isomorphism."
@@ -948,13 +948,13 @@ C.5.19,Lemma,C.5,493,479,planned,,
 C.5.20,Example,C.5,494,480,planned,,
 C.5.i,Exercise,C.5,494,480,planned,,
 C.5.ii,Exercise,C.5,494,480,planned,,
-D.1.1,Definition,D.1,498,484,planned,,
+D.1.1,Definition,D.1,498,484,proved,LeanFormalizations.Quasicategories.MarkedOuterHorns.Marking | LeanFormalizations.Quasicategories.MarkedOuterHorns.Preserves,"Positive-dimensional markings containing all degeneracies and the condition on simplicial maps."
 D.1.2,Definition,D.1,498,484,planned,,
 D.1.3,Definition,D.1,498,484,planned,,
 D.1.4,Notation,D.1,498,484,planned,,
 D.1.5,Proposition,D.1,499,485,planned,,
 D.1.6,Lemma,D.1,499,485,planned,,
-D.1.7,Definition,D.1,499,485,planned,,
+D.1.7,Definition,D.1,499,485,proved,LeanFormalizations.Quasicategories.MarkedOuterHorns.admissible | LeanFormalizations.Quasicategories.MarkedOuterHorns.admissible_iff,"All positive dimensions and all indices with the truncated three-vertex test."
 D.1.8,Example,D.1,500,486,planned,,
 D.1.9,Definition,D.1,501,487,planned,,
 D.1.12,Example,D.1,501,487,planned,,
@@ -1012,8 +1012,8 @@ D.4.1,Definition,D.4,522,508,planned,,
 D.4.2,Lemma,D.4,522,508,planned,,
 D.4.3,Lemma,D.4,522,508,planned,,
 D.4.4,Definition,D.4,523,509,planned,,
-D.4.5,Definition,D.4,523,509,planned,,
-D.4.6,Proposition,D.4,523,509,planned,,Partial. Unmarked outer horn lifts do not by themselves give the full marked comparison.
+D.4.5,Definition,D.4,523,509,proved,LeanFormalizations.Quasicategories.MarkedOuterHorns.natural | LeanFormalizations.Quasicategories.MarkedOuterHorns.natural_edge | LeanFormalizations.Quasicategories.MarkedOuterHorns.natural_higher,"Exactly the invertible edges and every simplex of dimension at least two."
+D.4.6,Proposition,D.4,523,509,proved,LeanFormalizations.Quasicategories.MarkedOuterHorns.induced | LeanFormalizations.Quasicategories.MarkedOuterHorns.preserves_extension | LeanFormalizations.Quasicategories.MarkedOuterHorns.fill,"Both outer complicial horns in every positive dimension with marked fillers."
 D.4.7,Notation,D.4,523,509,planned,,
 D.4.8,Proposition,D.4,524,510,planned,,
 D.4.10,Corollary,D.4,526,512,planned,,
