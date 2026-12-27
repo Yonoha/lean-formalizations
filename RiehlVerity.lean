@@ -168,6 +168,7 @@ import RiehlVerity.InfinityCosmos.IconTransfiniteRestriction
 import RiehlVerity.InfinityCosmos.IconRelativeCellComplex
 import RiehlVerity.InfinityCosmos.WalkingPairReduction
 import RiehlVerity.InfinityCosmos.WalkingWordSplice
+import RiehlVerity.InfinityCosmos.WalkingHomNerve
 import RiehlVerity.InfinityCosmos.AdjunctionHornFamilies
 import RiehlVerity.InfinityCosmos.FiniteAdjunctionSpace
 import RiehlVerity.InfinityCosmos.FiniteCommonPullback
