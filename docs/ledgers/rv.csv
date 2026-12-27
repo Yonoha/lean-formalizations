@@ -836,7 +836,7 @@ B.4.3,Lemma,B.4,446,432,planned,,
 B.4.4,Definition,B.4,446,432,planned,,"Partial. Lifts in a homotopy 2-category, not an arbitrary 2-category."
 B.4.5,Lemma,B.4,446,432,planned,,Partial. Strictification in the homotopy 2-category of a cosmos only.
 B.4.i,Exercise,B.4,447,433,planned,,
-B.5.1,Lemma,B.5,447,433,planned,,
+B.5.1,Lemma,B.5,447,433,proved,LeanFormalizations.InfinityCosmos.AdjunctionUnderLifting.right | LeanFormalizations.InfinityCosmos.AdjunctionUnderLifting.map_right | LeanFormalizations.InfinityCosmos.AdjunctionUnderLifting.left | LeanFormalizations.InfinityCosmos.AdjunctionUnderLifting.map_left,"In every strict 2-category the whiskered counit gives an absolute right lifting preserved by every 2-functor. The restricted counit identity suffices. Dual statements use the restricted unit."
 B.5.2,Example,B.5,448,434,planned,,
 B.5.3,Example,B.5,449,435,planned,,
 B.5.i,Exercise,B.5,449,435,planned,,
