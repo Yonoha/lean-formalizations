@@ -151,6 +151,7 @@ import RiehlVerity.InfinityCosmos.InternalAdjunctionInitialFinal
 import RiehlVerity.InfinityCosmos.EquivalenceCreatesLimits
 import RiehlVerity.Quasicategories.SimplicialSplitFibration
 import RiehlVerity.Quasicategories.HomotopyCategoryProducts
+import RiehlVerity.Quasicategories.JoinDependentProduct
 import RiehlVerity.Quasicategories.FatJoinNormalForm
 import RiehlVerity.Quasicategories.SmotheringCalculus
 import RiehlVerity.Quasicategories.TowerHomotopyComparison
