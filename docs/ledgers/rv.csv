@@ -929,8 +929,8 @@ C.4.18,Example,C.4,485,471,planned,,
 C.4.i,Exercise,C.4,485,471,planned,,
 C.4.ii,Exercise,C.4,485,471,planned,,
 C.5.1,Lemma,C.5,486,472,planned,,
-C.5.2,Definition,C.5,486,472,planned,,
-C.5.3,Lemma,C.5,486,472,planned,,
+C.5.2,Definition,C.5,486,472,proved,LeanFormalizations.SkeletonCoskeleton.Skeletal | LeanFormalizations.SkeletonCoskeleton.simplicialTriple | LeanFormalizations.SkeletonCoskeleton.adjunction | LeanFormalizations.SkeletonCoskeleton.comonad | LeanFormalizations.SkeletonCoskeleton.monad | LeanFormalizations.SkeletonCoskeleton.skeletal_iff | LeanFormalizations.SkeletonCoskeleton.coskeletal_iff | LeanFormalizations.SkeletonCoskeleton.via_original,"For every truncation degree the actual adjunctions give the idempotent comonad and monad and the adjunction between them. The two Kan conditions are equivalent to invertibility of the canonical maps."
+C.5.3,Lemma,C.5,486,472,proved,LeanFormalizations.SkeletonCoskeleton.extensions | LeanFormalizations.SkeletonCoskeleton.left | LeanFormalizations.SkeletonCoskeleton.right | LeanFormalizations.SkeletonCoskeleton.invertible | LeanFormalizations.SkeletonCoskeleton.comparison | LeanFormalizations.SkeletonCoskeleton.square | LeanFormalizations.SkeletonCoskeleton.restricted,"Any fully faithful inclusion with target admitting limits and colimits of the required sizes. Both Kan extensions are fully faithful. Both composites agree on every diagram by the Mathlib triple comparison."
 C.5.4,Proposition,C.5,487,473,planned,,
 C.5.5,Definition,C.5,488,474,planned,,
 C.5.6,Lemma,C.5,488,474,planned,,
