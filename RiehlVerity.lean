@@ -232,3 +232,4 @@ import RiehlVerity.InfinityCosmos.CommaRightSection
 import RiehlVerity.InfinityCosmos.CommaLeftSection
 import RiehlVerity.InfinityCosmos.TerminalCones
 import RiehlVerity.InfinityCosmos.RightRepresentationFiber
+import RiehlVerity.InfinityCosmos.RepresentableInitial
