@@ -89,7 +89,9 @@ theorem generalizedHorn_preimage_delta {n : ℕ} {S : Finset (Fin (n + 2))} {i :
     exact le_iSup (fun j : {j : Fin (n + 2) // j ∉ S} ↦
       (stdSimplex.face.{u} {j.val}ᶜ).preimage (stdSimplex.δ i)) ⟨i.succAbove k, hk'⟩
 
-private theorem innerAnodyneExtensions_adjoin_range {X Y : SSet.{u}} (B : Y.Subcomplex)
+/-- Adjoining the range of a monomorphism to a subcomplex is inner anodyne
+when its pullback to the source of that monomorphism is inner anodyne. -/
+theorem innerAnodyneExtensions_adjoin_range {X Y : SSet.{u}} (B : Y.Subcomplex)
     (f : X ⟶ Y) [Mono f]
     (h : innerAnodyneExtensions (B.preimage f).ι) :
     innerAnodyneExtensions
