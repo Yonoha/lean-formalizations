@@ -228,3 +228,4 @@ import RiehlVerity.InfinityCosmos.SlicedProducts
 import RiehlVerity.InfinityCosmos.SlicedCotensors
 import RiehlVerity.InfinityCosmos.SlicedCosmos
 import RiehlVerity.InfinityCosmos.ConeRepresentability
+import RiehlVerity.InfinityCosmos.CommaRightSection
