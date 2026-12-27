@@ -155,6 +155,7 @@ import RiehlVerity.InfinityCosmos.WalkingPairReduction
 import RiehlVerity.InfinityCosmos.WalkingWordSplice
 import RiehlVerity.InfinityCosmos.AdjunctionHornFamilies
 import RiehlVerity.InfinityCosmos.FiniteAdjunctionSpace
+import RiehlVerity.InfinityCosmos.LeftAdjointSpace
 import RiehlVerity.InfinityCosmos.FiniteCommonPullback
 import RiehlVerity.InfinityCosmos.OmegaCommonLifting
 import RiehlVerity.InfinityCosmos.MovingJointLifts
