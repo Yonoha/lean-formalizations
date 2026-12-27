@@ -129,6 +129,7 @@ import RiehlVerity.InfinityCosmos.FiniteTriangleDiagonal
 import RiehlVerity.InfinityCosmos.FinitePathDiagonal
 import RiehlVerity.InfinityCosmos.CommonCounitPaths
 import RiehlVerity.InfinityCosmos.DiagramRestrictionAdjunction
+import RiehlVerity.InfinityCosmos.NerveRestriction
 import RiehlVerity.InfinityCosmos.AdjunctionInitialFinal
 import RiehlVerity.InfinityCosmos.InternalAdjunctionInitialFinal
 import RiehlVerity.InfinityCosmos.EquivalenceCreatesLimits
