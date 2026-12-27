@@ -69,6 +69,7 @@ import RiehlVerity.InfinityCosmos.RelativeJointTetrahedra
 import RiehlVerity.InfinityCosmos.AdjunctionTrianglePaths
 import RiehlVerity.InfinityCosmos.PrescribedExtensionFamilies
 import RiehlVerity.InfinityCosmos.JointTetrahedronFamilies
+import RiehlVerity.InfinityCosmos.JointFamilyProducts
 import RiehlVerity.InfinityCosmos.ImageAdjunctionTetrahedra
 import RiehlVerity.InfinityCosmos.ImageAdjunctionPrismCells
 import RiehlVerity.InfinityCosmos.ImageAdjunctionPrisms

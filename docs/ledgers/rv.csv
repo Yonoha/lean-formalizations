@@ -58,7 +58,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 1.2.26,Definition,1.2,40,26,proved,LeanFormalizations.InfinityCosmos.IsDiscrete,All representable functor spaces tested for Kan.
 1.2.27,Lemma,1.2,40,26,proved,LeanFormalizations.InfinityCosmos.isofibration_coherentRestriction | LeanFormalizations.InfinityCosmos.isDiscrete_iff_trivialFibration_coherentRestriction,Representably Kan iff the actual coherent interval restriction is both an isofibration and a representable equivalence.
 1.2.i,Exercise,1.2,41,27,planned,,Partial. Related result in the separate HTT library. No shared Lean bridge checked.
-1.2.ii,Exercise,1.2,41,27,planned,,Partial. Conical products available. All explicit explanatory comparisons of the exercise were not found.
+1.2.ii,Exercise,1.2,41,27,proved,LeanFormalizations.InfinityCosmos.FamilyProducts.compare_bijective | LeanFormalizations.InfinityCosmos.FamilyProducts.powerProduct_isIso | LeanFormalizations.InfinityCosmos.FamilyProducts.pairing | LeanFormalizations.InfinityCosmos.FamilyProducts.homProductIso | LeanFormalizations.InfinityCosmos.FamilyProducts.conical | LeanFormalizations.InfinityCosmos.FamilyProducts.exponentialIso | LeanFormalizations.InfinityCosmos.FamilyProducts.vertices | LeanFormalizations.InfinityCosmos.FamilyProducts.vertices_inv,"Chosen quasicategory products. Yoneda comparison of powers, enriched projections (1.2.8), ordinary pairing and both computations on vertices."
 1.2.iii,Exercise,1.2,41,27,planned,,Partial. Both endpoint equalities and the fibration. No standalone proof of representable equivalence of the diagonal verified.
 1.2.iv,Exercise,1.2,41,27,planned,,
 1.2.v,Exercise,1.2,41,27,planned,,
