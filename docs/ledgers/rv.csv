@@ -177,7 +177,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 3.3.2,Digression,3.3,88,74,planned,,
 3.3.3,Proposition,3.3,88,74,proved,LeanFormalizations.InfinityCosmos.isRepresentableEquivalence_of_isPullback,Equivalence base change along isofibration.
 3.3.4,Proposition,3.3,89,75,proved,LeanFormalizations.InfinityCosmos.isRepresentableEquivalence_of_pullbackMap,Pullback invariance in arbitrary cosmos.
-3.3.i,Exercise,3.3,90,76,planned,,
+3.3.i,Exercise,3.3,90,76,proved,LeanFormalizations.InfinityCosmos.exists_fiberedEquivalence_of_isomorphicBaseChange,Equivalence over A in the homotopy 2-category of the enriched slice retaining a comparison that realizes the prescribed invertible cell.
 3.3.ii,Exercise,3.3,90,76,planned,,"Partial. Tower limits for quasicategories, missing general homotopy 2-categorical universal property."
 3.3.iii,Exercise,3.3,90,76,planned,,
 3.4.1,Definition,3.4,90,76,proved,LeanFormalizations.InfinityCosmos.comma | LeanFormalizations.InfinityCosmos.comma_isPullback | LeanFormalizations.InfinityCosmos.isofibration_commaProjection,Endpoint pullback with isofibration projection.
