@@ -158,6 +158,7 @@ import RiehlVerity.InfinityCosmos.FiniteAdjunctionSpace
 import RiehlVerity.InfinityCosmos.FiniteCommonPullback
 import RiehlVerity.InfinityCosmos.OmegaCommonLifting
 import RiehlVerity.InfinityCosmos.MovingJointLifts
+import RiehlVerity.InfinityCosmos.JointRepresentativeTransport
 import RiehlVerity.InfinityCosmos.CounitTriangleChoices
 import RiehlVerity.InfinityCosmos.FixedCounitFiber
 import RiehlVerity.InfinityCosmos.StrictImageTetrahedra
