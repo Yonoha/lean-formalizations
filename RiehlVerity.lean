@@ -260,3 +260,4 @@ import RiehlVerity.InfinityCosmos.CommaReflection
 import RiehlVerity.Quasicategories.StandardJoinSection
 import RiehlVerity.InfinityCosmos.PullbackUnit
 import RiehlVerity.InfinityCosmos.RestrictionCylinder
+import RiehlVerity.InfinityCosmos.InternalConeProjection
