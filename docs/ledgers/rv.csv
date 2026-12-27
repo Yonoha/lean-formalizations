@@ -251,7 +251,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 4.3.4,Proposition,4.3,123,109,planned,,
 4.3.5,Corollary,4.3,124,110,planned,,
 4.3.6,Definition,4.3,124,110,planned,,
-4.3.7,Definition,4.3,125,111,planned,,
+4.3.7,Definition,4.3,125,111,proved,LeanFormalizations.InfinityCosmos.SpanGluing.pullback | LeanFormalizations.InfinityCosmos.SpanGluing.span | LeanFormalizations.InfinityCosmos.SpanGluing.cospan,"Actual restrictions from the two outer horn cotensors form pullbacks at domain and codomain respectively."
 4.3.8,Definition,4.3,125,111,planned,,
 4.3.9,Lemma,4.3,126,112,planned,,
 4.3.10,Lemma,4.3,127,113,planned,,
