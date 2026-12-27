@@ -265,7 +265,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 4.3.iv,Exercise,4.3,131,117,planned,,
 4.3.v,Exercise,4.3,131,117,planned,,
 4.3.vi,Exercise,4.3,132,118,planned,,
-4.3.vii,Exercise,4.3,132,118,planned,,
+4.3.vii,Exercise,4.3,132,118,proved,LeanFormalizations.InfinityCosmos.TerminalApex.section_exists | LeanFormalizations.InfinityCosmos.TerminalApex.adjunction | LeanFormalizations.InfinityCosmos.TerminalApex.diagonal | LeanFormalizations.InfinityCosmos.TerminalApex.productAdjunction | LeanFormalizations.InfinityCosmos.TerminalApex.binaryProducts,"In any infinity-cosmos the two-source restriction has a right adjoint inserting the terminal apex. Compose with the cospan limit adjunction to get the right adjoint of the actual binary diagonal."
 4.4.1,Definition,4.4,132,118,proved,LeanFormalizations.InfinityCosmos.BasedElements.IsZeroElement | LeanFormalizations.InfinityCosmos.BasedElements.IsPointed | LeanFormalizations.InfinityCosmos.BasedElements.zero_iff | LeanFormalizations.InfinityCosmos.BasedElements.families,"Both adjunctions at the same point. Invertible component criterion and representatives of the specified point and copoint families."
 4.4.2,Lemma,4.4,132,118,proved,LeanFormalizations.InfinityCosmos.BasedElements.identity | LeanFormalizations.InfinityCosmos.BasedElements.zero | LeanFormalizations.InfinityCosmos.BasedElements.based | LeanFormalizations.InfinityCosmos.BasedElements.pointed | LeanFormalizations.InfinityCosmos.BasedElements.presentation,"The based identity is zero at a terminal element. At a zero element the actual codomain projection is a trivial fibration carrying this zero to the original one."
 4.4.3,Definition,4.4,133,119,planned,,
