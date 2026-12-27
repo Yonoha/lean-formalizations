@@ -281,7 +281,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 3.7.2,Proposition,3.7,133,117,planned,,
 3.7.3,Paragraph,3.7,134,118,planned,,
 3.7.4,Proposition,3.7,134,118,planned,,
-3.7.5,Lemma,3.7,134,118,planned,,
+3.7.5,Lemma,3.7,134,118,proved,LeanFormalizations.Quasicategories.innerAnodyneExtensions_generalizedHorn | LeanFormalizations.Quasicategories.generalizedHorn_preimage_delta,"The actual union of cofaces with indices outside the omitted subset includes by an inner anodyne map when two included indices bound an omitted index. The ordered triple forces dimension at least two. Restriction to an omitted coface uses the pullback of the index set along its vertex injection."
 3.7.6,Corollary,3.7,135,119,planned,,
 3.7.7,Paragraph,3.7,136,120,planned,,
 3.8.1,Paragraph,3.8,137,121,planned,,
