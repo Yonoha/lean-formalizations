@@ -204,6 +204,7 @@ import RiehlVerity.InfinityCosmos.FixedCounitFiber
 import RiehlVerity.InfinityCosmos.StrictImageTetrahedra
 import RiehlVerity.InfinityCosmos.RowZeroAdjunctionCells
 import RiehlVerity.InfinityCosmos.PrescribedImageFibration
+import RiehlVerity.InfinityCosmos.SkeletonCoskeleton
 import RiehlVerity.InfinityCosmos.OrdinaryNerveSpheres
 import RiehlVerity.InfinityCosmos.SimplicialPresentations
 import RiehlVerity.InfinityCosmos.MarkedOuterHorns
