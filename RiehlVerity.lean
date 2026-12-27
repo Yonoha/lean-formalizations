@@ -135,6 +135,7 @@ import RiehlVerity.InfinityCosmos.AbsoluteLiftingIso
 import RiehlVerity.InfinityCosmos.FullyFaithfulLifting
 import RiehlVerity.InfinityCosmos.FullyFaithfulComma
 import RiehlVerity.InfinityCosmos.InternalPowerFullyFaithful
+import RiehlVerity.InfinityCosmos.InternalHomCosmological
 import RiehlVerity.InfinityCosmos.DiagramRestriction
 import RiehlVerity.InfinityCosmos.InternalConeRestriction
 import RiehlVerity.InfinityCosmos.InternalFullyFaithfulReflection

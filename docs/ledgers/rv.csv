@@ -65,14 +65,14 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 1.3.1,Definition,1.3,42,28,proved,LeanFormalizations.CosmologicalFunctor,Preservation of cosmological limits and distinguished maps.
 1.3.2,Lemma,1.3,42,28,planned,,"Unresolved. This is reflection under local equivalence, not the requested preservation."
 1.3.3,Remark,1.3,42,28,planned,,
-1.3.4,Proposition,1.3,42,28,planned,,
+1.3.4,Proposition,1.3,42,28,planned,LeanFormalizations.InfinityCosmos.CartesianClosed.productAdjunction | LeanFormalizations.InfinityCosmos.CartesianClosed.fixedExponent_cotensor | LeanFormalizations.InfinityCosmos.CartesianClosed.fixedExponentCosmological,"Partial. Clause (iv) for every internal exponent in a cartesian closed cosmos. Other clauses not credited here."
 1.3.5,Example,1.3,43,29,planned,,
 1.3.6,Non-Example,1.3,43,29,planned,,
 1.3.7,Non-Example,1.3,43,29,planned,,"Partial. Universal property of the core, missing full non-example about cosmological limits."
 1.3.8,Definition,1.3,43,29,proved,LeanFormalizations.CosmologicalFunctor.IsBiequivalence,Local equivalences and essential surjectivity up to representable equivalence.
 1.3.9,Example,1.3,44,30,planned,,Partial. CSS and QCat comparison but not all models in the example.
 1.3.10,Definition,1.3,44,30,planned,,
-1.3.11,Remark,1.3,44,30,planned,,
+1.3.11,Remark,1.3,44,30,proved,LeanFormalizations.InfinityCosmos.CartesianClosed.underlyingHomIso | LeanFormalizations.InfinityCosmos.CartesianClosed.underlyingHomIso_snd | LeanFormalizations.InfinityCosmos.CartesianClosed.underlyingHomIso_naturality,"Simplicial isomorphism at any terminal input. Natural on simplices in both variables."
 1.3.12,Lemma,1.3,44,30,planned,,Partial. Reflection on individual maps under local equivalence only.
 1.3.i,Exercise,1.3,46,32,planned,,
 1.3.ii,Exercise,1.3,46,32,planned,,
