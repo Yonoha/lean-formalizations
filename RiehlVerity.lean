@@ -233,3 +233,4 @@ import RiehlVerity.InfinityCosmos.CommaLeftSection
 import RiehlVerity.InfinityCosmos.TerminalCones
 import RiehlVerity.InfinityCosmos.RightRepresentationFiber
 import RiehlVerity.InfinityCosmos.RepresentationMaps
+import RiehlVerity.InfinityCosmos.IdentityPullbacks
