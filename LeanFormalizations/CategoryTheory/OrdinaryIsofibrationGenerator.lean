@@ -28,8 +28,12 @@ abbrev Point : Cat.{u, u} := Cat.of (Discrete (PUnit : Type u))
 abbrev Interval : Cat.{u, u} := Cat.of (ULiftHom.{u} WalkingIso.{u})
 
 /-- The generator picks the source of Mathlib's walking isomorphism. -/
-def source : Point.{u} ⟶ Interval.{u} :=
+@[expose] def source : Point.{u} ⟶ Interval.{u} :=
   (Discrete.functor fun _ => ULiftHom.objUp WalkingIso.zero).toCatHom
+
+@[simp]
+theorem source_obj (x : Point.{u}) :
+    source.toFunctor.obj x = ULiftHom.objUp WalkingIso.zero := rfl
 
 private abbrev point : Point.{u} := Discrete.mk PUnit.unit
 
