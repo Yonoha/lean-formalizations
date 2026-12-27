@@ -33,7 +33,7 @@ abbrev Interval : Cat.{u, u} := Cat.of (ULiftHom.{u} WalkingIso.{u})
 
 @[simp]
 theorem source_obj (x : Point.{u}) :
-    source.toFunctor.obj x = ULiftHom.objUp WalkingIso.zero := rfl
+    source.toFunctor.obj x = ULiftHom.objUp.{u, u} WalkingIso.zero.{u} := rfl
 
 private abbrev point : Point.{u} := Discrete.mk PUnit.unit
 
