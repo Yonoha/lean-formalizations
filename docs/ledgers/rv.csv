@@ -199,8 +199,8 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 3.5.6,Corollary,3.5,99,85,proved,LeanFormalizations.InfinityCosmos.fullyFaithfulCommaCriterion,All four tests.
 3.5.7,Corollary,3.5,100,86,proved,LeanFormalizations.CosmologicalFunctor.mapRightLifting_isAbsKan | LeanFormalizations.CosmologicalFunctor.mapLeftLifting_isAbsKan,Both left and right cases for arbitrary target test objects.
 3.5.8,Theorem,3.5,101,87,planned,,
-3.5.9,Lemma,3.5,101,87,planned,,
-3.5.10,Corollary,3.5,102,88,planned,,
+3.5.9,Lemma,3.5,101,87,proved,LeanFormalizations.InfinityCosmos.isofibration_rightRepresentationP1 | LeanFormalizations.InfinityCosmos.exists_rightRepresentationIdentity | LeanFormalizations.InfinityCosmos.rightRepresentationAdjunction | LeanFormalizations.InfinityCosmos.exists_rightRepresentationFiberedAdjunction,The identity section with identity counit and all three unit equations lifts to the enriched slice with the same section.
+3.5.10,Corollary,3.5,102,88,proved,LeanFormalizations.InfinityCosmos.exists_terminalIdentityOfRightRepresentation,The point classified by the identity is right adjoint to the unique projection to a terminal object.
 3.5.11,Corollary,3.5,104,90,planned,,
 3.5.12,Theorem,3.5,104,90,planned,,
 3.5.i,Exercise,3.5,106,92,planned,,
@@ -217,7 +217,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 3.6.9,Lemma,3.6,109,95,proved,LeanFormalizations.InfinityCosmos.Slice.exists_fiberedTerminal | LeanFormalizations.InfinityCosmos.Slice.hasFiberedTerminal_iff,Strictification with fibered adjunction.
 3.6.10,Corollary,3.6,110,96,planned,,"Partial. Fibered terminal criterion only, additional right representability comparison not checked."
 3.6.11,Remark,3.6,110,96,planned,,
-3.6.12,Example,3.6,110,96,planned,,
+3.6.12,Example,3.6,110,96,planned,,Partial. exists_rightRepresentationFiberedAdjunction gives the identity section over A. Pullback along arbitrary elements and identification of the fiber with the right representation of the composite remain open.
 3.6.13,Example,3.6,111,97,planned,,
 3.6.14,Proposition,3.6,111,97,planned,,Partial. The comparison criterion alone does not verify transport between the two cospans and invertibility of the new cell.
 3.6.15,Example,3.6,113,99,planned,,

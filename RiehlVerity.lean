@@ -23,6 +23,7 @@ import RiehlVerity.InfinityCosmos.CommaLegIso
 import RiehlVerity.InfinityCosmos.CommaFiberedUniqueness
 import RiehlVerity.InfinityCosmos.CommaFiberedTransport
 import RiehlVerity.InfinityCosmos.CommaRepresentation
+import RiehlVerity.InfinityCosmos.RightRepresentationSection
 import RiehlVerity.InfinityCosmos.LeftLiftingCommaMap
 import RiehlVerity.InfinityCosmos.LeftLiftingCommaEquivalence
 import RiehlVerity.InfinityCosmos.LeftLiftingCommaCriterion
