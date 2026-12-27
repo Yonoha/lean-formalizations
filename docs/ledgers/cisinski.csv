@@ -58,7 +58,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 1.6.3,Paragraph,1.6,39,23,planned,,
 1.6.4,Lemma,1.6,39,23,planned,,
 1.6.5,Paragraph,1.6,40,24,planned,,
-1.6.6,Theorem,1.6,40,24,planned,,
+1.6.6,Theorem,1.6,40,24,proved,LeanFormalizations.Quasicategories.edgeHomotopyClass_eq_iff | LeanFormalizations.Quasicategories.edgeHomotopyClass_comp | LeanFormalizations.Quasicategories.edgeHomotopyNerveMap_app_zero | LeanFormalizations.Quasicategories.edgeHomotopyNerveMap_app_edge | LeanFormalizations.Quasicategories.edgeHomotopyNerveMap_unique | LeanFormalizations.Quasicategories.edgeHomotopyNerveMap_adjunct | LeanFormalizations.Quasicategories.isIso_toEdgeHomotopyCategory,"The quotient is by source-degenerate triangular homotopy. Any composition triangle computes its composite. The unique simplicial map to its nerve is the identity on vertices and gives the actual edge classes; its adjoint is an isomorphism in Cat."
 1.6.7,Corollary,1.6,41,25,reused,LeanFormalizations.Quasicategories.kanComplex_iff_quasicategory_and_isGroupoid,Groupoid criterion restricted to quasicategories.
 1.6.8,Corollary,1.6,41,25,reused,SSet.edge_invStruct_iff_isIso₂,One inverse with both identity triangles.
 1.6.9,Example,1.6,41,25,planned,,
