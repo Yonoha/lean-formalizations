@@ -261,7 +261,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 4.3.14,Digression,4.3,131,117,planned,,
 4.3.i,Exercise,4.3,131,117,proved,LeanFormalizations.InfinityCosmos.PointwiseDiagramLimits.cotensor | LeanFormalizations.InfinityCosmos.PointwiseDiagramLimits.exponential | LeanFormalizations.InfinityCosmos.PointwiseDiagramLimits.internalCotensor | LeanFormalizations.InfinityCosmos.PointwiseDiagramLimits.internalExponential,"Pointwise limits for arbitrary families with simplicial or internal shape and simplicial or internal power. Includes the interchanges and comparison to other limiting cones."
 4.3.ii,Exercise,4.3,131,117,planned,,
-4.3.iii,Exercise,4.3,131,117,planned,,
+4.3.iii,Exercise,4.3,131,117,proved,LeanFormalizations.InfinityCosmos.AssociativePowers.flatten | LeanFormalizations.InfinityCosmos.AssociativePowers.tensorProduct | LeanFormalizations.InfinityCosmos.AssociativePowers.cotensorProduct | LeanFormalizations.InfinityCosmos.AssociativePowers.tensors | LeanFormalizations.InfinityCosmos.AssociativePowers.cotensors,"Either order of iteration has the constant-diagram universal property at the same product weight, for arbitrary parameter. Compare both vertices with any chosen product-weight tensor or cotensor by uniqueness."
 4.3.iv,Exercise,4.3,131,117,planned,,
 4.3.v,Exercise,4.3,131,117,planned,,
 4.3.vi,Exercise,4.3,132,118,planned,,
