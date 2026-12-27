@@ -2,7 +2,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 1.1.1,Notation,1.1,18,4,planned,,"Partial. Operators and factorisation checked, but a combined check of presheaf notation and all decompositions is missing."
 1.1.2,Definition,1.1,18,4,reused,SSet.Quasicategory | SSet.Quasicategory.hornFilling,Inner horn filling in every dimension.
 1.1.4,Definition,1.1,18,4,reused,CategoryTheory.nerve | CategoryTheory.nerveFunctor.fullyfaithful,Ordinary nerve and fully faithful embedding.
-1.1.5,Remark,1.1,19,5,planned,,Partial. Coskeletality is available. The dimension-two sphere criterion remains unchecked.
+1.1.5,Remark,1.1,19,5,proved,LeanFormalizations.Quasicategories.OrdinaryNerveSpheres.at_most_one | LeanFormalizations.Quasicategories.OrdinaryNerveSpheres.triangle | LeanFormalizations.Quasicategories.OrdinaryNerveSpheres.sphere | LeanFormalizations.Quasicategories.OrdinaryNerveSpheres.SpineComposite | LeanFormalizations.Quasicategories.OrdinaryNerveSpheres.spine | LeanFormalizations.Quasicategories.OrdinaryNerveSpheres.ordinal | LeanFormalizations.Quasicategories.OrdinaryNerveSpheres.nerveIso | LeanFormalizations.Quasicategories.OrdinaryNerveSpheres.unique_of_nerve,"Every boundary of dimension at least three fills uniquely. In dimension two the diagonal must be the composite in the category. Every parenthesization along a spine segment gives the actual edge."
 1.1.6,Proposition,1.1,19,5,reused,CategoryTheory.Nerve.quasicategory,"Every ordinary nerve is a quasicategory, as in HTT 1.1.2.6."
 1.1.7,Definition,1.1,20,6,planned,,"Partial. Both generating relations for arbitrary 2-truncations, no explicit generated equivalence for arbitrary simplicial sets."
 1.1.9,Lemma,1.1,20,6,reused,SSet.Truncated.HomotopicL.symm | SSet.Truncated.HomotopicR.symm | SSet.Truncated.HomotopicL.trans | SSet.Truncated.HomotopicR.trans | SSet.Truncated.homotopicL_iff_homotopicR,Both relations are equivalence relations and coincide for the 2-truncation of a quasicategory.
@@ -29,7 +29,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 1.1.i,Exercise,1.1,26,12,planned,,
 1.1.ii,Exercise,1.1,27,13,planned,,
 1.1.iii,Exercise,1.1,27,13,planned,,
-1.1.iv,Exercise,1.1,28,14,planned,,Partial. Related result in the separate HTT library. No shared Lean bridge checked.
+1.1.iv,Exercise,1.1,28,14,proved,LeanFormalizations.Quasicategories.OrdinaryNerveSpheres.comparison | LeanFormalizations.Quasicategories.OrdinaryNerveSpheres.isIso_comparison | LeanFormalizations.Quasicategories.OrdinaryNerveSpheres.nerveIso | LeanFormalizations.Quasicategories.OrdinaryNerveSpheres.nerveIso_hom | LeanFormalizations.Quasicategories.OrdinaryNerveSpheres.vertex | LeanFormalizations.Quasicategories.OrdinaryNerveSpheres.edge,"The actual nerve adjunction unit is invertible. For a quasicategory it suffices to test uniqueness at the first inner index in each dimension."
 1.1.v,Exercise,1.1,28,14,planned,,
 1.1.vi,Exercise,1.1,28,14,planned,,Partial. Absolute coherent extension without the prescribed relative base map.
 1.1.vii,Exercise,1.1,28,14,reused,LeanFormalizations.Quasicategories.quasicategoryIsofibrations_pre_of_mono | LeanFormalizations.InfinityCosmos.SimplicialCotensor.quasicategory_postcompose | LeanFormalizations.quasicategorySimplicialCotensor_map_isIsofibration | LeanFormalizations.quasicategoryInfinityCosmos,Quasicategory exponentials with restriction and postcomposition isofibrations.
