@@ -113,6 +113,16 @@ example (Y : SSet.{0}) {a b : CostructuredArrow yoneda Y} (f : a ⟶ b) :
   ⟨simplexEZ.costructuredArrow_degree b, simplexEZ.costructuredArrow_positive_iff f,
     simplexEZ.costructuredArrow_negative_iff f, simplexEZ.mem_boundary_costructuredArrow_iff f⟩
 
+/-- The product of simplex categories retains both components of the classes
+and detects its actual two-variable representable boundary. -/
+example {a b : SimplexCategory × SimplexCategory} (f : a ⟶ b) :
+    let E := simplexEZ.product simplexEZ
+    E.degree b = b.1.len + b.2.len ∧
+      (E.positive f ↔ Mono f.1 ∧ Mono f.2) ∧ (E.negative f ↔ Epi f.1 ∧ Epi f.2) ∧
+      (E.boundary b f ↔ simplexEZ.boundary b.1 f.1 ∨ simplexEZ.boundary b.2 f.2) :=
+  ⟨simplexEZ.product_degree simplexEZ b, simplexEZ.product_positive_iff simplexEZ f,
+    simplexEZ.product_negative_iff simplexEZ f, simplexEZ.mem_boundary_product_iff simplexEZ f⟩
+
 local instance : ModelCategory SSet.{0} := KanQuillen.model
 
 private theorem mono_cof {X Y : SSet.{0}} {f : X ⟶ Y} (h : Mono f) : Cofibration f :=
