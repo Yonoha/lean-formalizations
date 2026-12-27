@@ -204,6 +204,7 @@ import RiehlVerity.InfinityCosmos.FixedCounitFiber
 import RiehlVerity.InfinityCosmos.StrictImageTetrahedra
 import RiehlVerity.InfinityCosmos.RowZeroAdjunctionCells
 import RiehlVerity.InfinityCosmos.PrescribedImageFibration
+import RiehlVerity.Quasicategories.ArrowComparisonCounterexample
 import RiehlVerity.InfinityCosmos.AdjunctionComponentUniversality
 import RiehlVerity.InfinityCosmos.InitialUniversalDiagrams
 import RiehlVerity.InfinityCosmos.DiscreteDiagramProducts
