@@ -111,7 +111,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 2.1.14,Lemma,2.1,59,45,planned,,
 2.1.i,Exercise,2.1,60,46,planned,,
 2.1.ii,Exercise,2.1,61,47,reused,LeanFormalizations.InfinityCosmos.HomotopyTwoCategory.transportLeftAdjoint,Direct transport along an invertible 2-cell on the left adjoint.
-2.1.iii,Exercise,2.1,61,47,planned,,Partial. Prescribed unit correction available. The requested prescribed counit dual was not checked.
+2.1.iii,Exercise,2.1,61,47,proved,LeanFormalizations.InfinityCosmos.MinimalAdjunction.exists_adjunction_with_counit_iff | LeanFormalizations.InfinityCosmos.MinimalAdjunction.adjointEquivalenceWithCounit | LeanFormalizations.InfinityCosmos.MinimalAdjunction.adjointEquivalenceWithCounit_counit,Dual zigzag correction changes only the unit and promotes any pair of inverse equivalences with their prescribed counit.
 2.1.iv,Exercise,2.1,61,47,planned,,
 2.2.1,Definition,2.2,61,47,planned,,
 2.2.2,Lemma,2.2,61,47,planned,,
