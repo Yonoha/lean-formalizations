@@ -841,7 +841,7 @@ B.5.2,Example,B.5,448,434,planned,,
 B.5.3,Example,B.5,449,435,planned,,
 B.5.i,Exercise,B.5,449,435,planned,,
 B.6.1,Proposition,B.6,449,435,planned,,
-B.6.2,Proposition,B.6,450,436,planned,,
+B.6.2,Proposition,B.6,450,436,proved,LeanFormalizations.InfinityCosmos.RepresentableAdjointCriterion.identity_square | LeanFormalizations.InfinityCosmos.RepresentableAdjointCriterion.recover | LeanFormalizations.InfinityCosmos.RepresentableAdjointCriterion.counit_formula | LeanFormalizations.InfinityCosmos.RepresentableAdjointCriterion.exists_leftAdjoint_iff | LeanFormalizations.InfinityCosmos.RepresentableAdjointCriterion.strict_iff,"All changes of probe with invertible mates of identity squares characterize left adjoints. Reconstruction uses only components at the identity of the codomain and identifies both cells. Also bicategorical with associators."
 B.6.3,Definition,B.6,451,437,planned,,
 B.6.5,Lemma,B.6,452,438,planned,,
 B.6.6,Proposition,B.6,452,438,planned,,
