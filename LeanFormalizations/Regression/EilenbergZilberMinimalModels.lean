@@ -103,6 +103,16 @@ private noncomputable def simplexEZ : EilenbergZilber SimplexCategory where
     rw [hsi] at eq
     exact eq.symm
 
+/-- The category of elements of an arbitrary simplicial set has the projected
+degree and classes, and projection detects its actual representable boundary. -/
+example (Y : SSet.{0}) {a b : CostructuredArrow yoneda Y} (f : a ⟶ b) :
+    let E := simplexEZ.costructuredArrow yoneda Y
+    E.degree b = b.left.len ∧
+      (E.positive f ↔ Mono f.left) ∧ (E.negative f ↔ Epi f.left) ∧
+      (E.boundary b f ↔ simplexEZ.boundary b.left f.left) :=
+  ⟨simplexEZ.costructuredArrow_degree b, simplexEZ.costructuredArrow_positive_iff f,
+    simplexEZ.costructuredArrow_negative_iff f, simplexEZ.mem_boundary_costructuredArrow_iff f⟩
+
 local instance : ModelCategory SSet.{0} := KanQuillen.model
 
 private theorem mono_cof {X Y : SSet.{0}} {f : X ⟶ Y} (h : Mono f) : Cofibration f :=
