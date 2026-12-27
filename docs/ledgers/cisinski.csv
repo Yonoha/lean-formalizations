@@ -214,9 +214,9 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 3.2.8,Corollary,3.2,108,92,planned,,Partial. The direct inner anodyne restriction implication alone does not give every equivalence.
 3.2.9,Corollary,3.2,108,92,planned,,
 3.2.10,Corollary,3.2,108,92,reused,SSet.instQuasicategoryObjIhom,Internal hom quasicategory for arbitrary simplicial source.
-3.3.1,Paragraph,3.3,108,92,planned,,
-3.3.2,Proposition,3.3,109,93,planned,,
-3.3.3,Definition,3.3,110,94,planned,,
+3.3.1,Paragraph,3.3,108,92,proved,LeanFormalizations.Quasicategories.CisinskiFreeInverse.inclusion | LeanFormalizations.Quasicategories.CisinskiFreeInverse.leftTriangle_faces | LeanFormalizations.Quasicategories.CisinskiFreeInverse.rightTriangle_faces | LeanFormalizations.Quasicategories.CisinskiFreeInverse.existsUnique_extension,Two outer horn attachments realize the free left and right inverse triangles on an arbitrary edge. The original map and both given triangle maps are preserved by the unique extension.
+3.3.2,Proposition,3.3,109,93,proved,LeanFormalizations.Quasicategories.CisinskiFreeInverse.anodyneExtensions_inclusion,The inclusion for the full free inverse attachment is Kan–Quillen anodyne by the two outer horn pushouts.
+3.3.3,Definition,3.3,110,94,planned,LeanFormalizations.Quasicategories.CisinskiFreeInverse.interval | LeanFormalizations.Quasicategories.CisinskiFreeInverse.intervalEdge,Partial: the freely inverted standard edge and its original forward edge. The categorical anodyne class generated using this interval remains open.
 3.3.4,Remark,3.3,110,94,planned,,
 3.3.5,Proposition,3.3,110,94,planned,,
 3.3.6,Proposition,3.3,111,95,planned,,
