@@ -24,7 +24,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 1.1.27,Remark,1.1,25,11,reused,SSet.rlp_monomorphisms | SSet.exists_coherentSection_of_rlp_monomorphisms | SSet.categoricalFibrations_iff_quasicategoryIsofibrations | SSet.categoricalFibrations_inf_categoricalEquivalences,The RLP proof uses the cellular decomposition. A section and the characterization between quasicategories are available.
 1.1.28,Proposition,1.1,25,11,planned,,Partial. No full three-way comparison verified including the converse from the specified split homotopy.
 1.1.29,Proposition,1.1,25,11,planned,,Partial. Trivial fibration branch only checked.
-1.1.30,Lemma,1.1,26,12,planned,,
+1.1.30,Lemma,1.1,26,12,proved,LeanFormalizations.InfinityCosmos.kanComplex_iff_coherentRestriction,Kan iff restriction to the forward edge of the walking isomorphism lifts against all simplicial monomorphisms.
 1.1.31,Digression,1.1,26,12,planned,,"Partial. Lifting classes and their intersection, not all the stated model category properties."
 1.1.i,Exercise,1.1,26,12,planned,,
 1.1.ii,Exercise,1.1,27,13,planned,,
@@ -56,7 +56,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 1.2.24,Example,1.2,39,25,planned,,Partial. Cartesian closure of QCat and CSS cosmos structure are relevant. No full collection of examples.
 1.2.25,Definition,1.2,40,26,planned,,
 1.2.26,Definition,1.2,40,26,proved,LeanFormalizations.InfinityCosmos.IsDiscrete,All representable functor spaces tested for Kan.
-1.2.27,Lemma,1.2,40,26,planned,,
+1.2.27,Lemma,1.2,40,26,proved,LeanFormalizations.InfinityCosmos.isofibration_coherentRestriction | LeanFormalizations.InfinityCosmos.isDiscrete_iff_trivialFibration_coherentRestriction,Representably Kan iff the actual coherent interval restriction is both an isofibration and a representable equivalence.
 1.2.i,Exercise,1.2,41,27,planned,,Partial. Related result in the separate HTT library. No shared Lean bridge checked.
 1.2.ii,Exercise,1.2,41,27,planned,,Partial. Conical products available. All explicit explanatory comparisons of the exercise were not found.
 1.2.iii,Exercise,1.2,41,27,planned,,Partial. Both endpoint equalities and the fibration. No standalone proof of representable equivalence of the diagonal verified.

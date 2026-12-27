@@ -35,6 +35,7 @@ import RiehlVerity.InfinityCosmos.StrictCommaComparison
 import RiehlVerity.InfinityCosmos.CommaRectification
 import RiehlVerity.InfinityCosmos.OplaxCommaEquivalence
 import RiehlVerity.InfinityCosmos.MappingSpace
+import RiehlVerity.InfinityCosmos.DiscreteRestriction
 import RiehlVerity.InfinityCosmos.ArrowPastingFactorization
 import RiehlVerity.InfinityCosmos.UnitSectionComponents
 import RiehlVerity.InfinityCosmos.VaryingCounitProjection
