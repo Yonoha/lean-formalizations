@@ -209,6 +209,21 @@ example (X : SSet.{0}) [IsFibrant X] :
   exact simplexEZ.minimality_tfae I (fun f => cofibration_iff f) X
 
 
+/-- Over an arbitrary simplicial set the induced cylinder uses the original
+projection followed by the given structural map. -/
+example (Y : SSet.{0}) (X : Over Y) :
+    (I.slice Y).cylinder.obj X = Over.mk (I.projection.app X.left ≫ X.hom) :=
+  I.slice_obj Y X
+
+/-- The identity fibration is a minimal complex in the actual induced
+Kan–Quillen slice model, because its corresponding presheaf is terminal. -/
+example (Y : SSet.{0}) : simplexEZ.IsMinimalFibration I (𝟙 Y) := by
+  refine ⟨(EilenbergZilber.isFibrant_slicePresheaf_iff (𝟙 Y)).2 inferInstance, ?_⟩
+  intro a x y _
+  let e := overEquivPresheafCostructuredArrow Y
+  exact (Over.mkIdTerminal.isTerminalObj e.functor).hom_ext x y
+
+
 private abbrev j := vertex.{0} false
 
 private instance : Mono j := by
