@@ -137,7 +137,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 2.3.i,Exercise,2.3,71,57,planned,,
 2.3.ii,Exercise,2.3,71,57,reused,LeanFormalizations.InfinityCosmos.AbsoluteLifting.restrictLeft | LeanFormalizations.InfinityCosmos.AbsoluteLifting.restrictRight,"Same proof as 2.3.6, separately numbered exercise."
 2.3.iii,Exercise,2.3,71,57,planned,,"Partial. Result obtained by transposition, exact specified pasting method unchecked."
-2.3.iv,Exercise,2.3,71,57,planned,,"Partial. CospanCollapses supplies both indexing diagrams of B.5.i. The absolute right lift through the actual constant diagram map in an arbitrary cosmos is outstanding."
+2.3.iv,Exercise,2.3,71,57,proved,LeanFormalizations.InfinityCosmos.IdentityPullbacks.hasLimit,"For either surjection of the walking cospan and more generally a wide cospan retaining one arm, the whole restriction family lifts absolutely through the actual diagonal in every infinity-cosmos."
 2.3.v,Exercise,2.3,71,57,proved,LeanFormalizations.InfinityCosmos.FullyFaithfulLifting.isAbsKan_identityRightLift_iff_fullyFaithful | LeanFormalizations.InfinityCosmos.FullyFaithfulLifting.isAbsKan_identityLeftLift_iff_fullyFaithful,Both identities equivalent to full faithfulness.
 2.3.vi,Exercise,2.3,71,57,proved,LeanFormalizations.InfinityCosmos.AbsoluteLifting.isAbsKan_transportRight_iff,Transport of all three sides by isomorphism.
 2.4.1,Lemma,2.4,72,58,proved,LeanFormalizations.InfinityCosmos.AbsoluteLifting.isAbsKan_iff_pasteRight,Pasting equivalence under first absolute lifting.
