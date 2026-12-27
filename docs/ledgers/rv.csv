@@ -157,7 +157,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 3.1.4,Lemma,3.1,80,66,planned,,
 3.1.5,Lemma,3.1,80,66,proved,LeanFormalizations.Quasicategories.pullbackComparison_hoFunctor_isSmothering,Pullback comparison under isofibration hypothesis.
 3.1.6,Lemma,3.1,81,67,planned,,Partial. Existence of the limit only. Smothering comparison for towers not found.
-3.1.7,Lemma,3.1,81,67,planned,,
+3.1.7,Lemma,3.1,81,67,proved,LeanFormalizations.Quasicategories.CommaHomotopyComparison.comparison | LeanFormalizations.Quasicategories.CommaHomotopyComparison.comparison_hom | LeanFormalizations.Quasicategories.CommaHomotopyComparison.comma_quasicategory | LeanFormalizations.Quasicategories.CommaHomotopyComparison.comparison_isSmothering,Canonical comparison from the simultaneous endpoint pullback to the ordinary comma category. Both products use source then target.
 3.1.i,Exercise,3.1,82,68,planned,,
 3.1.ii,Exercise,3.1,82,68,planned,,
 3.1.iii,Exercise,3.1,82,68,planned,,
