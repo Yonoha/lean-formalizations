@@ -101,7 +101,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 2.1.4,Example,2.1,55,41,planned,,
 2.1.5,Example,2.1,55,41,planned,,
 2.1.6,Example,2.1,55,41,planned,,
-2.1.7,Proposition,2.1,55,41,planned,,"Partial. Cotensor action only, both representable actions not checked."
+2.1.7,Proposition,2.1,55,41,planned,,"Partial. HomotopyTwoCategory.representableAdjunction proves (i) on the actual functor quasicategories and SimplicialCotensor.adjunction proves (iii). This base lacks (ii) and (iv)."
 2.1.8,Remark,2.1,56,42,planned,,
 2.1.9,Proposition,2.1,56,42,reused,CategoryTheory.Bicategory.Adjunction.compUnit | CategoryTheory.Bicategory.Adjunction.compCounit | CategoryTheory.Bicategory.Adjunction.comp,Composite adjunction with both triangles.
 2.1.10,Proposition,2.1,57,43,reused,CategoryTheory.Bicategory.conjugateIsoEquiv | LeanFormalizations.InfinityCosmos.HomotopyTwoCategory.transportLeftAdjoint,Conjugation carries the identity of the common right adjoint to the desired isomorphism. Transport across the isomorphism supplies the converse.
