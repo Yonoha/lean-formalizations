@@ -75,15 +75,23 @@ private theorem transfer {W : SSet.{v}} {B : C}
     (K.cotensor L A).restrict (K.cotensor J A) (i ≫ k)
   rw [Category.assoc, ← h, Iso.inv_hom_id_assoc, ← SimplicialCotensor.restrict_comp]
 
+/-- The cone comparison commutes strictly with diagram restriction. -/
+theorem coneComparison (e : simplicialJoin Δ[0] J ≅ L) :
+    ∃ u : Bicategory.Equivalence (diagrams K L A) (of (comma K (K.cotensor J A).diagonal (𝟙 _))),
+      u.hom ≫ ofHom (commaP1 K (K.cotensor J A).diagonal (𝟙 _)) =
+        restriction K A (simplicialJoinInr Δ[0] J ≫ e.hom) := by
+  obtain ⟨k, hk, w⟩ := FatConeComparison.cone J
+  obtain ⟨u, hu⟩ := transfer K A _ _ _ (FatJoinCones.coneIso_right K J A) (k ≫ e.hom)
+    (categoricalEquivalences.comp_mem _ _ hk (categoricalEquivalences.of_isIso _))
+  rw [← Category.assoc, w] at hu
+  exact ⟨u, hu⟩
+
 /-- When the diagonal has a right adjoint, restriction to the diagram
 from any presentation of the ordinary cone has a strict right adjoint section. -/
 theorem cone (e : simplicialJoin Δ[0] J ≅ L) (h : HasLimitsOfShape K J A) :
     Nonempty (StrictRightAdjointRightInverse
       (restriction K A (simplicialJoinInr Δ[0] J ≫ e.hom))) := by
-  obtain ⟨k, hk, w⟩ := FatConeComparison.cone J
-  obtain ⟨u, hu⟩ := transfer K A _ _ _ (FatJoinCones.coneIso_right K J A) (k ≫ e.hom)
-    (categoricalEquivalences.comp_mem _ _ hk (categoricalEquivalences.of_isIso _))
-  rw [← Category.assoc, w] at hu
+  obtain ⟨u, hu⟩ := coneComparison K A e
   have t := (hasLimit_iff_fiberedTerminal K J A (𝟙 _)).mp ((hasLimitsOfShape_iff_id K J A).mp h)
   have l := right u _ (Slice.hasFiberedTerminal_iff _ |>.mp t)
   change HasRightAdjointRightInverse
@@ -96,15 +104,23 @@ theorem cone (e : simplicialJoin Δ[0] J ≅ L) (h : HasLimitsOfShape K J A) :
     (isofibration_cotensor_restrict K A (simplicialJoinInr Δ[0] J ≫ e.hom)) a
   exact ⟨s⟩
 
+/-- The cocone comparison commutes strictly with diagram restriction. -/
+theorem coconeComparison (e : simplicialJoin J Δ[0] ≅ L) :
+    ∃ u : Bicategory.Equivalence (diagrams K L A) (of (comma K (𝟙 _) (K.cotensor J A).diagonal)),
+      u.hom ≫ ofHom (commaP0 K (𝟙 _) (K.cotensor J A).diagonal) =
+        restriction K A (simplicialJoinInl J Δ[0] ≫ e.hom) := by
+  obtain ⟨k, hk, w⟩ := FatConeComparison.cocone J
+  obtain ⟨u, hu⟩ := transfer K A _ _ _ (FatJoinCones.coconeIso_left K J A) (k ≫ e.hom)
+    (categoricalEquivalences.comp_mem _ _ hk (categoricalEquivalences.of_isIso _))
+  rw [← Category.assoc, w] at hu
+  exact ⟨u, hu⟩
+
 /-- When the diagonal has a left adjoint, restriction to the diagram
 from any presentation of the ordinary cocone has a strict left adjoint section. -/
 theorem cocone (e : simplicialJoin J Δ[0] ≅ L) (h : HasColimitsOfShape K J A) :
     Nonempty (StrictLeftAdjointRightInverse
       (restriction K A (simplicialJoinInl J Δ[0] ≫ e.hom))) := by
-  obtain ⟨k, hk, w⟩ := FatConeComparison.cocone J
-  obtain ⟨u, hu⟩ := transfer K A _ _ _ (FatJoinCones.coconeIso_left K J A) (k ≫ e.hom)
-    (categoricalEquivalences.comp_mem _ _ hk (categoricalEquivalences.of_isIso _))
-  rw [← Category.assoc, w] at hu
+  obtain ⟨u, hu⟩ := coconeComparison K A e
   have t := (hasColimit_iff_fiberedInitial K J A (𝟙 _)).mp ((hasColimitsOfShape_iff_id K J A).mp h)
   have l := left u _ (Slice.hasFiberedInitial_iff _ |>.mp t)
   change HasLeftAdjointRightInverse
