@@ -77,6 +77,30 @@ def triangleHornRetraction {n : ℕ} (k : Fin (n + 1)) :
     ((clamp k).comp (OrderHom.prod (stdSimplex.asOrderHom x.1) (stdSimplex.asOrderHom x.2)))
   naturality _ _ _ := rfl
 
+/-- The section chooses a row of the triangle according to the input vertex. -/
+theorem triangleHornSection_app_fst {n d : ℕ} (k : Fin (n + 1)) (x : (Δ[n] : SSet.{u}) _⦋d⦌)
+    (j : Fin (d + 1)) :
+    ((triangleHornSection k).app (op ⦋d⦌) x).1 j =
+      if x j < k then 0 else if x j = k then 1 else 2 := by
+  unfold triangleHornSection sectionCoordinate
+  rfl
+
+/-- The section preserves the simplex in the second factor. -/
+@[simp]
+theorem triangleHornSection_app_snd {n d : ℕ} (k : Fin (n + 1)) (x : (Δ[n] : SSet.{u}) _⦋d⦌) :
+    ((triangleHornSection k).app (op ⦋d⦌) x).2 = x := by
+  unfold triangleHornSection
+  rfl
+
+/-- On each vertex of a product simplex, the retraction clamps the column
+towards the chosen middle vertex according to the triangle row. -/
+theorem triangleHornRetraction_app_apply {n d : ℕ} (k : Fin (n + 1))
+    (x : (Δ[2] ⊗ Δ[n] : SSet.{u}) _⦋d⦌) (j : Fin (d + 1)) :
+    ((triangleHornRetraction k).app (op ⦋d⦌) x) j =
+      if x.1 j = 0 then min (x.2 j) k else if x.1 j = 1 then k else max (x.2 j) k := by
+  unfold triangleHornRetraction clamp
+  rfl
+
 @[simp]
 theorem triangleHornSection_retraction {n : ℕ} (k : Fin (n + 1)) :
     triangleHornSection.{u} k ≫ triangleHornRetraction k = 𝟙 Δ[n] := by
@@ -174,10 +198,37 @@ noncomputable def innerHornRetractTriangleHornProduct {n : ℕ} (k : Fin (n + 1)
     simp [s, r]
   · exact triangleHornSection_retraction k
 
+/-- The forward square of the arrow retract uses the actual ordinal section. -/
+@[simp]
+theorem innerHornRetractTriangleHornProduct_i_right {n : ℕ} (k : Fin (n + 1))
+    (h₀ : 0 < k) (hn : k < Fin.last n) :
+    (innerHornRetractTriangleHornProduct.{u} k h₀ hn).i.right = triangleHornSection k := by
+  unfold innerHornRetractTriangleHornProduct
+  rfl
+
+/-- The backward square of the arrow retract uses the actual ordinal retraction. -/
+@[simp]
+theorem innerHornRetractTriangleHornProduct_r_right {n : ℕ} (k : Fin (n + 1))
+    (h₀ : 0 < k) (hn : k < Fin.last n) :
+    (innerHornRetractTriangleHornProduct.{u} k h₀ hn).r.right = triangleHornRetraction k := by
+  unfold innerHornRetractTriangleHornProduct
+  rfl
+
 /-- The pushout products of the two-dimensional inner horn with all
 boundary inclusions. -/
 def triangleHornBoundaryProducts : MorphismProperty SSet.{u} :=
   ofHoms fun n : ℕ => (triangleHorn.unionProd ∂Δ[n]).ι
+
+/-- Identify a boundary-product generator by its actual arrow. -/
+theorem triangleHornBoundaryProducts_iff {X Y : SSet.{u}} (f : X ⟶ Y) :
+    triangleHornBoundaryProducts f ↔
+      ∃ n : ℕ, Arrow.mk f = Arrow.mk (triangleHorn.unionProd ∂Δ[n]).ι := by
+  rw [triangleHornBoundaryProducts, ofHoms_iff]
+
+/-- The literal triangle-horn product with a boundary is a generator. -/
+theorem mem_triangleHornBoundaryProducts (n : ℕ) :
+    triangleHornBoundaryProducts (triangleHorn.unionProd.{u} ∂Δ[n]).ι :=
+  (triangleHornBoundaryProducts_iff _).2 ⟨n, rfl⟩
 
 private abbrev TriangleHornMonoBox :=
   Σ i : {i : Arrow SSet.{u} // Mono i.hom},
@@ -188,11 +239,25 @@ monomorphisms, allowing any representative of the pushout. -/
 def triangleHornMonoProducts : MorphismProperty SSet.{u} :=
   ofHoms fun d : TriangleHornMonoBox.{u} => d.2.ι
 
-private theorem mem_triangleHornMonoProducts {A B : SSet.{u}} {i : A ⟶ B} [Mono i]
+/-- Identify a monomorphism-product generator by the original monomorphism
+and its chosen pushout product. -/
+theorem triangleHornMonoProducts_iff {X Y : SSet.{u}} (f : X ⟶ Y) :
+    triangleHornMonoProducts f ↔
+      ∃ (i : Arrow SSet.{u}) (_ : Mono i.hom)
+        (square : (curriedTensor SSet.{u}).PushoutObjObj triangleHorn.ι i.hom),
+        Arrow.mk f = Arrow.mk square.ι := by
+  rw [triangleHornMonoProducts, ofHoms_iff]
+  constructor
+  · rintro ⟨⟨⟨i, hi⟩, square⟩, h⟩
+    exact ⟨i, hi, square, h⟩
+  · rintro ⟨i, hi, square, h⟩
+    exact ⟨⟨⟨i, hi⟩, square⟩, h⟩
+
+/-- Any chosen pushout product with a monomorphism is a generator. -/
+theorem mem_triangleHornMonoProducts {A B : SSet.{u}} {i : A ⟶ B} [Mono i]
     (square : (curriedTensor SSet.{u}).PushoutObjObj triangleHorn.ι i) :
-    triangleHornMonoProducts square.ι := by
-  let d : TriangleHornMonoBox.{u} := ⟨⟨Arrow.mk i, ‹Mono i›⟩, square⟩
-  exact ofHoms.mk (f := fun d : TriangleHornMonoBox.{u} => d.2.ι) d
+    triangleHornMonoProducts square.ι :=
+  (triangleHornMonoProducts_iff _).2 ⟨Arrow.mk i, ‹Mono i›, square, rfl⟩
 
 private theorem boundaryProducts_le_monoProducts :
     triangleHornBoundaryProducts.{u} ≤ triangleHornMonoProducts := by
@@ -223,7 +288,7 @@ theorem rlp_triangleHornBoundaryProducts_eq :
   rw [← MonoidalClosed.internalHomAdjunction₂.hasLiftingProperty_iff
     (Subcomplex.unionProd.pushoutObjObj triangleHorn ∂Δ[n]) box,
     Subcomplex.unionProd.pushoutObjObj_ι]
-  exact hp _ (ofHoms.mk n)
+  exact hp _ (mem_triangleHornBoundaryProducts n)
 
 /-- The two-dimensional horn tested against all monomorphisms detects
 exactly the inner fibrations. -/
