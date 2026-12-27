@@ -213,7 +213,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 3.6.5,Definition,3.6,108,94,reused,LeanFormalizations.InfinityCosmos.Slice.exists_fiberedAdjunction,Reuse bicategorical adjunction in homotopy 2-category of enriched slice.
 3.6.6,Lemma,3.6,108,94,planned,,
 3.6.7,Lemma,3.6,109,95,proved,LeanFormalizations.InfinityCosmos.IsSmotheringTwoFunctor.createsAdjunction | LeanFormalizations.InfinityCosmos.Slice.exists_fiberedAdjunction,General and fibered variants.
-3.6.8,Definition,3.6,109,95,planned,,Partial. Only terminal direction implemented.
+3.6.8,Definition,3.6,109,95,proved,LeanFormalizations.InfinityCosmos.Slice.HasFiberedInitial | LeanFormalizations.InfinityCosmos.Slice.HasFiberedTerminal | LeanFormalizations.InfinityCosmos.Slice.hasFiberedInitial_iff | LeanFormalizations.InfinityCosmos.Slice.hasFiberedTerminal_iff,Left and right adjoints to the unique map into the identity in the enriched slice with both ambient criteria.
 3.6.9,Lemma,3.6,109,95,proved,LeanFormalizations.InfinityCosmos.Slice.exists_fiberedTerminal | LeanFormalizations.InfinityCosmos.Slice.hasFiberedTerminal_iff,Strictification with fibered adjunction.
 3.6.10,Corollary,3.6,110,96,planned,,"Partial. Fibered terminal criterion only, additional right representability comparison not checked."
 3.6.11,Remark,3.6,110,96,planned,,

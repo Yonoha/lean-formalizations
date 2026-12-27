@@ -105,6 +105,7 @@ import RiehlVerity.InfinityCosmos.MinimalAdjunction
 import RiehlVerity.InfinityCosmos.FixedCounitEquivalence
 import RiehlVerity.InfinityCosmos.SmotheringAdjunctions
 import RiehlVerity.InfinityCosmos.FiberedTerminal
+import RiehlVerity.InfinityCosmos.FiberedInitial
 import RiehlVerity.InfinityCosmos.AbsoluteLiftingAdjunction
 import RiehlVerity.InfinityCosmos.PrescribedTranspose
 import RiehlVerity.InfinityCosmos.AbsoluteLiftingRestriction
