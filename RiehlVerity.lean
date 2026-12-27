@@ -144,6 +144,7 @@ import RiehlVerity.InfinityCosmos.InternalAdjunctionInitialFinal
 import RiehlVerity.InfinityCosmos.EquivalenceCreatesLimits
 import RiehlVerity.Quasicategories.SimplicialSplitFibration
 import RiehlVerity.Quasicategories.HomotopyCategoryProducts
+import RiehlVerity.InfinityCosmos.EnrichedSkeletonExtension
 import RiehlVerity.Quasicategories.CellularLeibniz
 import RiehlVerity.InfinityCosmos.WalkingSquiggleCategory
 import RiehlVerity.InfinityCosmos.WalkingAtomicCuts
