@@ -261,3 +261,7 @@ import RiehlVerity.Quasicategories.StandardJoinSection
 import RiehlVerity.InfinityCosmos.PullbackUnit
 import RiehlVerity.InfinityCosmos.RestrictionCylinder
 import RiehlVerity.InfinityCosmos.InternalConeProjection
+import RiehlVerity.Quasicategories.FatConeComparison
+import RiehlVerity.InfinityCosmos.ConeAdjunction
+import RiehlVerity.InfinityCosmos.PushoutCounit
+import RiehlVerity.InfinityCosmos.FiberedConeAdjunction
