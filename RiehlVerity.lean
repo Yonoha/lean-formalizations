@@ -204,6 +204,7 @@ import RiehlVerity.InfinityCosmos.FixedCounitFiber
 import RiehlVerity.InfinityCosmos.StrictImageTetrahedra
 import RiehlVerity.InfinityCosmos.RowZeroAdjunctionCells
 import RiehlVerity.InfinityCosmos.PrescribedImageFibration
+import RiehlVerity.InfinityCosmos.JointProjectionFibers
 import RiehlVerity.InfinityCosmos.CospanCollapses
 import RiehlVerity.InfinityCosmos.InvertibleMates
 import RiehlVerity.InfinityCosmos.RightExactLifts
