@@ -162,6 +162,7 @@ import RiehlVerity.InfinityCosmos.WalkingAdjunctionTetrahedra
 import RiehlVerity.InfinityCosmos.WalkingTriangleComparison
 import RiehlVerity.InfinityCosmos.CoherentJointRestriction
 import RiehlVerity.InfinityCosmos.WalkingTetrahedronComparison
+import RiehlVerity.Quasicategories.IconParameters
 import RiehlVerity.InfinityCosmos.PoweredTetrahedra
 import RiehlVerity.InfinityCosmos.IconCellRestriction
 import RiehlVerity.InfinityCosmos.WalkingIntervalRepresentation
