@@ -259,7 +259,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 4.3.12,Remark,4.3,130,116,planned,,
 4.3.13,Proposition,4.3,130,116,proved,LeanFormalizations.InfinityCosmos.CommaPointCriterion.terminal_iff | LeanFormalizations.InfinityCosmos.CommaPointCriterion.initial_iff,"The point is terminal exactly when the actual domain projection of A ↓ a is a trivial fibration, and initial exactly when the codomain projection of a ↓ A is one."
 4.3.14,Digression,4.3,131,117,planned,,
-4.3.i,Exercise,4.3,131,117,planned,,
+4.3.i,Exercise,4.3,131,117,proved,LeanFormalizations.InfinityCosmos.PointwiseDiagramLimits.cotensor | LeanFormalizations.InfinityCosmos.PointwiseDiagramLimits.exponential | LeanFormalizations.InfinityCosmos.PointwiseDiagramLimits.internalCotensor | LeanFormalizations.InfinityCosmos.PointwiseDiagramLimits.internalExponential,"Pointwise limits for arbitrary families with simplicial or internal shape and simplicial or internal power. Includes the interchanges and comparison to other limiting cones."
 4.3.ii,Exercise,4.3,131,117,planned,,
 4.3.iii,Exercise,4.3,131,117,planned,,
 4.3.iv,Exercise,4.3,131,117,planned,,
