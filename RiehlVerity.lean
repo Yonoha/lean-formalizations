@@ -11,6 +11,7 @@ import RiehlVerity.InfinityCosmos.BrownFactorization
 import RiehlVerity.InfinityCosmos.CommaConstruction
 import RiehlVerity.InfinityCosmos.RightKanCounitComparison
 import RiehlVerity.InfinityCosmos.CommaMap
+import RiehlVerity.InfinityCosmos.FatJoinCones
 import RiehlVerity.InfinityCosmos.CommaEquivalence
 import RiehlVerity.InfinityCosmos.CommaFibration
 import RiehlVerity.InfinityCosmos.CommaWeakUniversalProperty
