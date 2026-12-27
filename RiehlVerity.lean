@@ -253,3 +253,4 @@ import RiehlVerity.InfinityCosmos.TowerWeakUniversalProperty
 import RiehlVerity.InfinityCosmos.TowerInvariance
 import RiehlVerity.InfinityCosmos.TerminalMappingSpace
 import RiehlVerity.InfinityCosmos.UnderlyingQuasicategory
+import RiehlVerity.InfinityCosmos.TransposeMateSquare
