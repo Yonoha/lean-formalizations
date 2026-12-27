@@ -90,7 +90,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 1.4.11,Definition,1.4,51,37,planned,,
 1.4.i,Exercise,1.4,51,37,planned,,
 1.4.ii,Exercise,1.4,51,37,planned,,
-1.4.iii,Exercise,1.4,52,38,planned,,
+1.4.iii,Exercise,1.4,52,38,proved,LeanFormalizations.InfinityCosmos.ChangeAdjointArrows.byInverse | LeanFormalizations.InfinityCosmos.ChangeAdjointArrows.byInterval,"Both proofs for arbitrary naturally isomorphic arrows. Transport an inverse in the homotopy 2-category, or apply the represented coherent interval to each probe and cancel both endpoints."
 1.4.iv,Exercise,1.4,52,38,planned,,
 1.4.v,Exercise,1.4,52,38,reused,LeanFormalizations.CosmologicalFunctor.IsBiequivalence.toHomotopyTwoCategory,Essential surjectivity up to equivalence and local categorical equivalences for arbitrary cosmological biequivalences.
 1.4.vi,Exercise,1.4,52,38,planned,,
