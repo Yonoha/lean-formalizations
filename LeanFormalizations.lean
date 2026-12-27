@@ -821,3 +821,4 @@ import LeanFormalizations.Topology.PathCoverCompression
 import LeanFormalizations.Topology.DiskAttachmentConnectivity
 import LeanFormalizations.Quasicategories.SectionSpaceFunctorOver
 import LeanFormalizations.Quasicategories.FixedVertexCorePullbacks
+import LeanFormalizations.Quasicategories.FixedVertexLongEdge
