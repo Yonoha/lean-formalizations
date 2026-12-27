@@ -63,10 +63,12 @@ section Test
 
 variable {M : Type*} [Bicategory M] {B D E Y T : M}
 
-private def test (r : B ⟶ D) (k b : Y ⟶ B) :=
+/-- Right whiskering gives a bijection on the indicated hom-set. -/
+def test (r : B ⟶ D) (k b : Y ⟶ B) :=
   Function.Bijective (fun β : k ⟶ b ↦ β ▷ r)
 
-private theorem test_comp (r : B ⟶ D) (s : D ⟶ E) (k b : Y ⟶ B) :
+/-- Test a composite by successive whiskering, up to associators. -/
+theorem test_comp (r : B ⟶ D) (s : D ⟶ E) (k b : Y ⟶ B) :
     test (r ≫ s) k b ↔
     Function.Bijective ((fun γ : k ≫ r ⟶ b ≫ r ↦ γ ▷ s) ∘ (fun β : k ⟶ b ↦ β ▷ r)) := by
   have w : (fun β : k ⟶ b ↦ β ▷ (r ≫ s)) =
