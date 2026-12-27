@@ -22,7 +22,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 1.1.24,Remark,1.1,25,11,proved,SSet.homotopyCategoryEquivalenceOfCoherentInverse | SSet.isEquivalence_hoFunctor_map_of_categoricalEquivalences,Induced equivalence and coherent inverse construction.
 1.1.25,Definition,1.1,25,11,reused,SSet.modelCategoryQuillen.I | SSet.modelCategoryQuillen.boundary_ι_mem_I | SSet.rlp_monomorphisms,Boundary right-lifting class I.rlp equals lifting against all monomorphisms.
 1.1.27,Remark,1.1,25,11,reused,SSet.rlp_monomorphisms | SSet.exists_coherentSection_of_rlp_monomorphisms | SSet.categoricalFibrations_iff_quasicategoryIsofibrations | SSet.categoricalFibrations_inf_categoricalEquivalences,The RLP proof uses the cellular decomposition. A section and the characterization between quasicategories are available.
-1.1.28,Proposition,1.1,25,11,planned,,Partial. No full three-way comparison verified including the converse from the specified split homotopy.
+1.1.28,Proposition,1.1,25,11,proved,SSet.trivialFibration_iff_splitCylinder | SSet.exists_splitCylinder_of_section | SSet.coherentInverse_of_splitCylinder,Boundary lifting in every degree iff isofibration and coherent equivalence iff isofibration with a strict section and the relative cylinder from the identity to the composite.
 1.1.29,Proposition,1.1,25,11,proved,SSet.rlp_monomorphisms_leibnizCotensor_of_trivial_or_cells,Either triviality of the isofibration or a cellular weight gives lifting against all monomorphisms.
 1.1.30,Lemma,1.1,26,12,proved,LeanFormalizations.InfinityCosmos.kanComplex_iff_coherentRestriction,Kan iff restriction to the forward edge of the walking isomorphism lifts against all simplicial monomorphisms.
 1.1.31,Digression,1.1,26,12,planned,,"Partial. Lifting classes and their intersection, not all the stated model category properties."
@@ -1034,7 +1034,7 @@ D.5.2,Proposition,D.5,534,520,proved,SSet.hasLiftingProperty_pushoutProduct_cohe
 D.5.3,Lemma,D.5,535,521,planned,,Reference. Endpoint pushout product does not establish the Reedy assertion.
 D.5.4,Proposition,D.5,536,522,planned,,
 D.5.5,Example,D.5,536,522,planned,,
-D.5.6,Proposition,D.5,536,522,planned,,
+D.5.6,Proposition,D.5,536,522,reused,SSet.trivialFibration_iff_splitCylinder,Specialize the three-way equivalence of 1.1.28 to an isofibration of quasicategories.
 D.5.7,Lemma,D.5,538,524,planned,,
 D.5.i,Exercise,D.5,540,526,planned,,
 D.5.ii,Exercise,D.5,540,526,planned,,
