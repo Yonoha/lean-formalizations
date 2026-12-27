@@ -13,6 +13,7 @@ import Mathlib.AlgebraicTopology.SimplicialSet.Monomorphisms
 import Mathlib.CategoryTheory.Limits.Preserves.FunctorCategory
 import Mathlib.CategoryTheory.Limits.Preserves.Shapes.Pullbacks
 import Mathlib.CategoryTheory.Limits.Preserves.SigmaConst
+import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Kernels
 
 /-!
 # Pushout gluing for simplicial homology
@@ -141,52 +142,30 @@ private lemma isIso_sSetPair_chainComplexMap_of_isPushout
   let P : SSetPair.{u} := SSetPair.of f
   let P' : SSetPair.{u} := SSetPair.of f'
   let φP : P ⟶ P' := SSetPair.homMk g g' sq.w
-  have hPush : IsPushout (SSet.chainComplexMap φP.left R) (SSet.chainComplexMap P.hom R)
-      (SSet.chainComplexMap P'.hom R) (SSet.chainComplexMap φP.right R) :=
-    isPushout_chainComplexMap_of_isPushout R sq
-  let desc0 : P'.right.chainComplex R ⟶ P.chainComplex R :=
-    hPush.desc 0 (P.chainComplexπ R) (by
-      rw [comp_zero]
-      exact (P.chainComplex_condition R).symm)
-  let desc : P'.chainComplex R ⟶ P.chainComplex R :=
-    (P'.isColimitCokernelCoforkChainComplex R).desc
-      (CokernelCofork.ofπ desc0 (hPush.inl_desc 0 (P.chainComplexπ R) _))
-  have hdesc : P'.chainComplexπ R ≫ desc = desc0 :=
-    (P'.isColimitCokernelCoforkChainComplex R).fac _ WalkingParallelPair.one
+  have hPush : IsPushout (SSet.chainComplexMap P.hom R) (SSet.chainComplexMap φP.left R)
+      (SSet.chainComplexMap φP.right R) (SSet.chainComplexMap P'.hom R) :=
+    (isPushout_chainComplexMap_of_isPushout R sq).flip
+  have : IsIso (cokernel.map _ _ _ _ hPush.w) := isIso_cokernel_map_of_isPushout hPush
+  let e : P.chainComplex R ≅ cokernel (SSet.chainComplexMap P.hom R) :=
+    (P.isColimitCokernelCoforkChainComplex R).coconePointUniqueUpToIso (colimit.isColimit _)
+  let e' : P'.chainComplex R ≅ cokernel (SSet.chainComplexMap P'.hom R) :=
+    (P'.isColimitCokernelCoforkChainComplex R).coconePointUniqueUpToIso (colimit.isColimit _)
+  have he : P.chainComplexπ R ≫ e.hom = cokernel.π (SSet.chainComplexMap P.hom R) :=
+    (P.isColimitCokernelCoforkChainComplex R).comp_coconePointUniqueUpToIso_hom
+      (colimit.isColimit _) WalkingParallelPair.one
+  have he' : P'.chainComplexπ R ≫ e'.hom = cokernel.π (SSet.chainComplexMap P'.hom R) :=
+    (P'.isColimitCokernelCoforkChainComplex R).comp_coconePointUniqueUpToIso_hom
+      (colimit.isColimit _) WalkingParallelPair.one
   have hnat : P.chainComplexπ R ≫ SSetPair.chainComplexMap φP R =
       SSet.chainComplexMap φP.right R ≫ P'.chainComplexπ R :=
     (((SSetPair.chainComplexFunctorπ C).app R).naturality φP).symm
-  have h1 : SSetPair.chainComplexMap φP R ≫ desc = 𝟙 (P.chainComplex R) := by
-    apply (P.isColimitCokernelCoforkChainComplex R).hom_ext
-    intro j
-    cases j with
-    | zero =>
-      change (SSet.chainComplexMap P.hom R ≫ P.chainComplexπ R) ≫
-          SSetPair.chainComplexMap φP R ≫ desc =
-        (SSet.chainComplexMap P.hom R ≫ P.chainComplexπ R) ≫ 𝟙 _
-      simp
-    | one =>
-      change P.chainComplexπ R ≫ SSetPair.chainComplexMap φP R ≫ desc = P.chainComplexπ R ≫ 𝟙 _
-      rw [← Category.assoc, hnat, Category.assoc, hdesc]
-      exact (hPush.inr_desc 0 (P.chainComplexπ R) _).trans (Category.comp_id _).symm
-  have h2 : desc ≫ SSetPair.chainComplexMap φP R = 𝟙 (P'.chainComplex R) := by
-    apply (P'.isColimitCokernelCoforkChainComplex R).hom_ext
-    intro j
-    cases j with
-    | zero =>
-      change (SSet.chainComplexMap P'.hom R ≫ P'.chainComplexπ R) ≫
-          desc ≫ SSetPair.chainComplexMap φP R =
-        (SSet.chainComplexMap P'.hom R ≫ P'.chainComplexπ R) ≫ 𝟙 _
-      simp
-    | one =>
-      change P'.chainComplexπ R ≫ desc ≫ SSetPair.chainComplexMap φP R = P'.chainComplexπ R ≫ 𝟙 _
-      rw [← Category.assoc, hdesc, Category.comp_id]
-      apply hPush.hom_ext
-      · rw [← Category.assoc, hPush.inl_desc, zero_comp]
-        exact (P'.chainComplex_condition R).symm
-      · rw [← Category.assoc, hPush.inr_desc]
-        exact hnat
-  exact ⟨⟨desc, h1, h2⟩⟩
+  have hcomm : SSetPair.chainComplexMap φP R ≫ e'.hom = e.hom ≫ cokernel.map _ _ _ _ hPush.w := by
+    apply (cancel_epi (P.chainComplexπ R)).1
+    rw [← Category.assoc, hnat, Category.assoc, he', ← Category.assoc, he, cokernel.π_desc]
+  have hfac : SSetPair.chainComplexMap φP R = e.hom ≫ cokernel.map _ _ _ _ hPush.w ≫ e'.inv := by
+    rw [← Category.assoc, ← hcomm, Category.assoc, Iso.hom_inv_id, Category.comp_id]
+  rw [hfac]
+  infer_instance
 
 end Excision
 
