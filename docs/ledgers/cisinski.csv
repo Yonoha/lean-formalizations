@@ -278,7 +278,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 3.6.8,Theorem,3.6,131,115,planned,,
 3.6.9,Theorem,3.6,132,116,planned,,
 3.7.1,Paragraph,3.7,132,116,planned,,
-3.7.2,Proposition,3.7,133,117,planned,,
+3.7.2,Proposition,3.7,133,117,proved,LeanFormalizations.Quasicategories.cylinderMappingFiberComponentsEquiv | LeanFormalizations.Quasicategories.cylinderMappingFiberComponentsEquiv_mk | LeanFormalizations.Quasicategories.cylinderMappingFiberComponentsEquiv_nerveUnit,"The component bijection sends a fiber vertex to its represented homotopy-category arrow. It agrees with the actual fiber map induced by the nerve unit and the ordinary nerve counit, with both endpoints identified by the triangle identity."
 3.7.3,Paragraph,3.7,134,118,planned,,
 3.7.4,Proposition,3.7,134,118,planned,,
 3.7.5,Lemma,3.7,134,118,planned,,
