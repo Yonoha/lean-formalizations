@@ -831,7 +831,7 @@ B.3.ii,Exercise,B.3,444,430,planned,,
 B.3.iii,Exercise,B.3,444,430,planned,,
 B.3.iv,Exercise,B.3,444,430,planned,,
 B.4.1,Definition,B.4,444,430,proved,LeanFormalizations.InfinityCosmos.HomotopyTwoCategory.HasRightAdjointRightInverse,"General bicategory, counit required invertible."
-B.4.2,Lemma,B.4,445,431,planned,,
+B.4.2,Lemma,B.4,445,431,proved,LeanFormalizations.InfinityCosmos.InvertibleCounit.prescribed | LeanFormalizations.InfinityCosmos.InvertibleCounit.section_counit | LeanFormalizations.InfinityCosmos.InvertibleCounit.strict,"Invertibility of both whiskerings of a candidate unit suffices for the prescribed invertible counit. A section gives the identity counit with both arrows fixed."
 B.4.3,Lemma,B.4,446,432,planned,,
 B.4.4,Definition,B.4,446,432,planned,,"Partial. Lifts in a homotopy 2-category, not an arbitrary 2-category."
 B.4.5,Lemma,B.4,446,432,planned,,Partial. Strictification in the homotopy 2-category of a cosmos only.
