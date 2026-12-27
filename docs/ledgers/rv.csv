@@ -101,7 +101,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 2.1.4,Example,2.1,55,41,planned,,
 2.1.5,Example,2.1,55,41,planned,,
 2.1.6,Example,2.1,55,41,planned,,
-2.1.7,Proposition,2.1,55,41,planned,,"Partial. HomotopyTwoCategory.homotopyCategoryAdjunction proves (ii), SimplicialCotensor.adjunction (iii) and InternalDiagramRestriction.powerAdjunction (iv). The quasicategory action (i) remains."
+2.1.7,Proposition,2.1,55,41,proved,LeanFormalizations.InfinityCosmos.HomotopyTwoCategory.representableAdjunction | LeanFormalizations.InfinityCosmos.HomotopyTwoCategory.homotopyCategoryAdjunction | LeanFormalizations.InfinityCosmos.SimplicialCotensor.adjunction | LeanFormalizations.InfinityCosmos.InternalDiagramRestriction.powerAdjunction,"Postcomposition on Fun and hFun for every probe, simplicial cotensors for every weight and internal powers in a cartesian closed cosmos."
 2.1.8,Remark,2.1,56,42,planned,,
 2.1.9,Proposition,2.1,56,42,reused,CategoryTheory.Bicategory.Adjunction.compUnit | CategoryTheory.Bicategory.Adjunction.compCounit | CategoryTheory.Bicategory.Adjunction.comp,Composite adjunction with both triangles.
 2.1.10,Proposition,2.1,57,43,reused,CategoryTheory.Bicategory.conjugateIsoEquiv | LeanFormalizations.InfinityCosmos.HomotopyTwoCategory.transportLeftAdjoint,Conjugation carries the identity of the common right adjoint to the desired isomorphism. Transport across the isomorphism supplies the converse.
