@@ -28,6 +28,7 @@ import RiehlVerity.InfinityCosmos.RightRepresentationSection
 import RiehlVerity.InfinityCosmos.LeftLiftingCommaMap
 import RiehlVerity.InfinityCosmos.LeftLiftingCommaEquivalence
 import RiehlVerity.InfinityCosmos.LeftLiftingCommaCriterion
+import RiehlVerity.InfinityCosmos.LeftCommaClassification
 import RiehlVerity.InfinityCosmos.RightLiftingCommaMap
 import RiehlVerity.InfinityCosmos.RightLiftingCommaEquivalence
 import RiehlVerity.InfinityCosmos.RightLiftingCommaCriterion
