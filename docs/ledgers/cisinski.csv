@@ -271,7 +271,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 3.6.1,Theorem,3.6,128,112,reused,SSet.quasicategory_iff_categoricalFibrations_terminal_from | SSet.categoricalFibrations_iff_innerFibration_and_liftsEquivalenceEdges,"Both object and morphism criteria in Joyal RLP presentation, with isofibration expressed by invertible edge lifts."
 3.6.2,Proposition,3.6,129,113,planned,,
 3.6.3,Corollary,3.6,129,113,reused,SSet.categoricalEquivalences.tensorHom,"Closure under binary cartesian products for arbitrary maps. Empty product is an identity, as in the source reduction to binary products."
-3.6.4,Corollary,3.6,130,114,planned,,
+3.6.4,Corollary,3.6,130,114,proved,SSet.categoricalAnodyneExtensions_pushoutObjObjι | SSet.categoricalAnodyneExtensions.rlp_pullbackObjObjπ | SSet.categoricalFibrations.pullbackObjObjπ,"The actual pushout product of two simplicial monomorphisms is a categorical equivalence when either factor is one. The actual Leibniz cotensor of a categorical fibration is a trivial fibration for a categorical-anodyne weight and a categorical fibration for any monomorphic weight. No fibrancy assumption is imposed on the objects."
 3.6.5,Remark,3.6,130,114,planned,,
 3.6.6,Corollary,3.6,130,114,reused,SSet.categoricalEquivalences_iff_exists_inverse,"For arbitrary quasicategories, Joyal test equivalence iff two-sided inverse up to natural isomorphism in the function-space homotopy categories, matching 1.6.10."
 3.6.7,Corollary,3.6,131,115,planned,,
