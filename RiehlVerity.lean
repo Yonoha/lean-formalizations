@@ -248,3 +248,15 @@ import RiehlVerity.InfinityCosmos.NonemptyProducts
 import RiehlVerity.InfinityCosmos.LoopsSuspension
 import RiehlVerity.InfinityCosmos.TensorCotensorAdjunction
 import RiehlVerity.InfinityCosmos.AssociativePowers
+import RiehlVerity.InfinityCosmos.PostcompositionSpan
+import RiehlVerity.InfinityCosmos.TowerWeakUniversalProperty
+import RiehlVerity.InfinityCosmos.TowerInvariance
+import RiehlVerity.InfinityCosmos.TerminalMappingSpace
+import RiehlVerity.InfinityCosmos.UnderlyingQuasicategory
+import RiehlVerity.InfinityCosmos.TransposeMateSquare
+import RiehlVerity.Quasicategories.StrictConeFiber
+import RiehlVerity.InfinityCosmos.TransposePullback
+import RiehlVerity.InfinityCosmos.CommaReflection
+import RiehlVerity.Quasicategories.StandardJoinSection
+import RiehlVerity.InfinityCosmos.PullbackUnit
+import RiehlVerity.InfinityCosmos.RestrictionCylinder

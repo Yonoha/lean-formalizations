@@ -48,11 +48,14 @@ variable (K : InfinityCosmos D) {A B X Y : D} {I J L : SSet.{v}}
 
 namespace FatJoinCones
 
-private def cylinder (T : SimplicialCotensor J A) (e : I ⊗ L ≅ J)
-    (p : (Δ[1] : SSet.{v}) ⟶ sHom X T.obj) : (I ⊗ L) ⊗ Δ[1] ⟶ sHom X A :=
+variable {W : SSet.{v}}
+
+/-- Uncurry an arrow in a cotensor and change its weight along an isomorphism. -/
+def cylinder (T : SimplicialCotensor J A) (e : W ≅ J)
+    (p : (Δ[1] : SSet.{v}) ⟶ sHom X T.obj) : W ⊗ Δ[1] ⟶ sHom X A :=
   e.hom ▷ _ ≫ uncurry (p ≫ (T.homIso X).hom)
 
-private theorem cylinder_bijective (T : SimplicialCotensor J A) (e : I ⊗ L ≅ J) (X : D) :
+theorem cylinder_bijective (T : SimplicialCotensor J A) (e : W ≅ J) (X : D) :
     Function.Bijective (cylinder (X := X) T e) := by
   constructor
   · intro p q h
@@ -64,13 +67,13 @@ private theorem cylinder_bijective (T : SimplicialCotensor J A) (e : I ⊗ L ≅
     rw [cylinder, Category.assoc, Iso.inv_hom_id, Category.comp_id, uncurry_curry,
       ← Category.assoc, ← comp_whiskerRight, Iso.hom_inv_id, id_whiskerRight, Category.id_comp]
 
-private theorem endpoint (T : SimplicialCotensor J A) (e : I ⊗ L ≅ J)
+theorem endpoint (T : SimplicialCotensor J A) (e : W ≅ J)
     (p : (Δ[1] : SSet.{v}) ⟶ sHom X T.obj) (i : Fin 2) (b : X ⟶ T.obj) :
-    CartesianMonoidalCategory.lift (𝟙 (I ⊗ L)) (SSet.const (stdSimplex.obj₀Equiv.symm i)) ≫
+    CartesianMonoidalCategory.lift (𝟙 W) (SSet.const (stdSimplex.obj₀Equiv.symm i)) ≫
         cylinder T e p = e.hom ≫ T.homEquiv X b ↔
       p.app _ (stdSimplex.obj₀Equiv.symm i) = homEquiv' X T.obj b := by
   let v : 𝟙_ SSet.{v} ⟶ Δ[1] := SSet.const (stdSimplex.obj₀Equiv.symm i)
-  have hv : CartesianMonoidalCategory.lift (𝟙 (I ⊗ L))
+  have hv : CartesianMonoidalCategory.lift (𝟙 W)
       (SSet.const (stdSimplex.obj₀Equiv.symm i)) ≫ e.hom ▷ Δ[1] =
       e.hom ≫ (ρ_ J).inv ≫ J ◁ v := rfl
   rw [cylinder, ← Category.assoc, hv, Category.assoc, Category.assoc,
@@ -84,6 +87,16 @@ private theorem endpoint (T : SimplicialCotensor J A) (e : I ⊗ L ≅ J)
   rw [Equiv.apply_symm_apply] at k
   rw [← k, Equiv.apply_eq_iff_eq, Equiv.symm_apply_eq]
   exact (SSet.unitHomEquiv _).apply_eq_iff_eq.symm
+
+theorem cylinder_pre (T : SimplicialCotensor J A) (e : W ≅ J)
+    (p : (Δ[1] : SSet.{v}) ⟶ sHom X T.obj) (h : Y ⟶ X) :
+    cylinder T e (p ≫ eHomWhiskerRight SSet.{v} h T.obj) =
+      cylinder T e p ≫ eHomWhiskerRight SSet.{v} h A := by
+  rw [cylinder, cylinder, uncurry_homIso, uncurry_homIso, Category.assoc]
+  congr 1
+  ext n w
+  obtain ⟨j, t⟩ := w
+  exact assoc_app ((eHomEquiv SSet.{v} h).app n PUnit.unit) (p.app n t) (T.eval.app n j)
 
 section Glue
 
@@ -135,15 +148,6 @@ private theorem glue_bijective (X : D) :
     · rw [hc, hp, ι₁_fatJoinCylinder_assoc]
     · apply fatJoin.hom_ext <;> simp only [glue, fatJoin.inl_desc, fatJoin.cylinder_desc,
         fatJoin.inr_desc, hb, hc, hp]
-
-private theorem cylinder_pre (p : (Δ[1] : SSet.{v}) ⟶ sHom X T.obj) (h : Y ⟶ X) :
-    cylinder T e (p ≫ eHomWhiskerRight SSet.{v} h T.obj) =
-      cylinder T e p ≫ eHomWhiskerRight SSet.{v} h A := by
-  rw [cylinder, cylinder, uncurry_homIso, uncurry_homIso, Category.assoc]
-  congr 1
-  ext n w
-  obtain ⟨j, t⟩ := w
-  exact assoc_app ((eHomEquiv SSet.{v} h).app n PUnit.unit) (p.app n t) (T.eval.app n j)
 
 private def family : fatJoin I L ⟶ sHom (comma K f g) A :=
   glue U V T e f g hf hg (commaHomEquiv K f g _ (𝟙 _))
