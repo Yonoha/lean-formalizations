@@ -48,7 +48,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 1.2.14,Lemma,1.2,34,20,planned,,"Partial. Pullbacks only, remaining product and tower closure not established by this module."
 1.2.15,Lemma,1.2,34,20,planned,,
 1.2.17,Lemma,1.2,35,21,planned,,Partial. Retracts and two-of-three for the test class. Did not locate closure on arbitrary cosmos maps.
-1.2.18,Lemma,1.2,36,22,planned,,
+1.2.18,Lemma,1.2,36,22,proved,LeanFormalizations.InfinityCosmos.SplitFiberHomotopy | LeanFormalizations.InfinityCosmos.exists_section_of_trivialFibration | LeanFormalizations.InfinityCosmos.splitFiberHomotopy_of_section | LeanFormalizations.InfinityCosmos.SplitFiberHomotopy.inverseIso | LeanFormalizations.InfinityCosmos.trivialFibration_iff_splitFiberHomotopy,"A trivial fibration admits a strict section and each such section extends to a coherent homotopy from the identity over the base. Conversely a split fiber homotopy equivalence that is an isofibration is trivial."
 1.2.19,Lemma,1.2,37,23,proved,LeanFormalizations.InfinityCosmos.brownSection_projection | LeanFormalizations.InfinityCosmos.brownSection_retraction | LeanFormalizations.InfinityCosmos.trivialFibration_brownRetraction | LeanFormalizations.InfinityCosmos.isofibration_brownProjection | LeanFormalizations.InfinityCosmos.representableEquivalence_brownSection | LeanFormalizations.InfinityCosmos.representableEquivalence_iff_trivialFibration_brownProjection,Includes final equivalence criterion.
 1.2.21,Remark,1.2,37,23,planned,,
 1.2.22,Proposition,1.2,38,24,planned,,Partial. Slice mapping objects do not alone construct the slice cosmos.

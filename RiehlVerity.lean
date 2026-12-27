@@ -80,6 +80,7 @@ import RiehlVerity.InfinityCosmos.ArrowFiberedUniqueness
 import RiehlVerity.InfinityCosmos.ArrowFiberedTransport
 import RiehlVerity.InfinityCosmos.PullbackWeakUniversalProperty
 import RiehlVerity.InfinityCosmos.TrivialFibrationPullback
+import RiehlVerity.InfinityCosmos.SplitTrivialFibration
 import RiehlVerity.InfinityCosmos.RightProperness
 import RiehlVerity.InfinityCosmos.QuasicategoryPullbackInvariance
 import RiehlVerity.InfinityCosmos.PullbackInvariance
