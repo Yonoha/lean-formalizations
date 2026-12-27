@@ -150,7 +150,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 2.4.24,Lemma,2.4,74,58,planned,,
 2.4.25,Proposition,2.4,75,59,planned,,
 2.4.26,Proposition,2.4,75,59,planned,,
-2.4.27,Lemma,2.4,75,59,planned,,
+2.4.27,Lemma,2.4,75,59,proved,LeanFormalizations.PresheafCylinder.monomorphisms_rlp_iff_isDualStrongDeformationRetract,"A naive fibration has the right lifting property against all monomorphisms exactly when it has a section and a cylinder homotopy over the base. The proof uses the actual terminal endpoint union from An1."
 2.4.28,Lemma,2.4,76,60,planned,,
 2.4.29,Corollary,2.4,77,61,planned,LeanFormalizations.Quasicategories.RightFibrationCategory.Contravariant.trivialCof_iff_anodyne,"Partial. For a map over a simplicial set with right-fibrant target, being a mono inverted by the component localization is equivalent to being right anodyne."
 2.4.30,Proposition,2.4,77,61,planned,LeanFormalizations.Quasicategories.weakEquivalence_of_lifts_fibrantTargets | LeanFormalizations.Quasicategories.RightFibrationCategory.Contravariant.trivialCofs_eq_llp,Partial. Lifting against fibrations with fibrant target suffices in a supplied model. On simplicial slices the monos inverted by the component localization are exactly the left class against right fibrations with right-fibrant target. No general presheaf comparison.
