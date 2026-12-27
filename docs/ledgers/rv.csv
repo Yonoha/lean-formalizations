@@ -828,7 +828,7 @@ B.3.8,Proposition,B.3,443,429,planned,,
 B.3.9,Lemma,B.3,443,429,planned,,
 B.3.i,Exercise,B.3,444,430,planned,,
 B.3.ii,Exercise,B.3,444,430,planned,,
-B.3.iii,Exercise,B.3,444,430,planned,,
+B.3.iii,Exercise,B.3,444,430,proved,LeanFormalizations.InfinityCosmos.TwoMates.conjugate | LeanFormalizations.InfinityCosmos.TwoMates.isIso_iff | LeanFormalizations.InfinityCosmos.TwoMates.conjugate_iso | LeanFormalizations.InfinityCosmos.TwoMates.comma_iff,"Both mates are invertible simultaneously. Their isomorphisms are conjugate under the composite adjunctions. Comma projections detect the condition when the horizontal mate lands in a comma object."
 B.3.iv,Exercise,B.3,444,430,planned,,
 B.4.1,Definition,B.4,444,430,proved,LeanFormalizations.InfinityCosmos.HomotopyTwoCategory.HasRightAdjointRightInverse,"General bicategory, counit required invertible."
 B.4.2,Lemma,B.4,445,431,planned,,
