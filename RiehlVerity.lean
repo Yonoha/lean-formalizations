@@ -121,6 +121,7 @@ import RiehlVerity.InfinityCosmos.InternalPowerFullyFaithful
 import RiehlVerity.InfinityCosmos.DiagramRestriction
 import RiehlVerity.InfinityCosmos.InternalConeRestriction
 import RiehlVerity.InfinityCosmos.InternalFullyFaithfulReflection
+import RiehlVerity.InfinityCosmos.ExternalFullyFaithfulReflection
 import RiehlVerity.InfinityCosmos.CotensorWeightAction
 import RiehlVerity.InfinityCosmos.HomotopyOppositeAdjunction
 import RiehlVerity.InfinityCosmos.OppositeAdjunctionFamilies
