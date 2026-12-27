@@ -137,7 +137,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 2.3.i,Exercise,2.3,71,57,planned,,
 2.3.ii,Exercise,2.3,71,57,reused,LeanFormalizations.InfinityCosmos.AbsoluteLifting.restrictLeft | LeanFormalizations.InfinityCosmos.AbsoluteLifting.restrictRight,"Same proof as 2.3.6, separately numbered exercise."
 2.3.iii,Exercise,2.3,71,57,planned,,"Partial. Result obtained by transposition, exact specified pasting method unchecked."
-2.3.iv,Exercise,2.3,71,57,planned,,
+2.3.iv,Exercise,2.3,71,57,planned,,"Partial. CospanCollapses supplies both indexing diagrams of B.5.i. The absolute right lift through the actual constant diagram map in an arbitrary cosmos is outstanding."
 2.3.v,Exercise,2.3,71,57,proved,LeanFormalizations.InfinityCosmos.FullyFaithfulLifting.isAbsKan_identityRightLift_iff_fullyFaithful | LeanFormalizations.InfinityCosmos.FullyFaithfulLifting.isAbsKan_identityLeftLift_iff_fullyFaithful,Both identities equivalent to full faithfulness.
 2.3.vi,Exercise,2.3,71,57,proved,LeanFormalizations.InfinityCosmos.AbsoluteLifting.isAbsKan_transportRight_iff,Transport of all three sides by isomorphism.
 2.4.1,Lemma,2.4,72,58,proved,LeanFormalizations.InfinityCosmos.AbsoluteLifting.isAbsKan_iff_pasteRight,Pasting equivalence under first absolute lifting.
@@ -839,7 +839,7 @@ B.4.i,Exercise,B.4,447,433,planned,,
 B.5.1,Lemma,B.5,447,433,planned,,
 B.5.2,Example,B.5,448,434,planned,,
 B.5.3,Example,B.5,449,435,planned,,
-B.5.i,Exercise,B.5,449,435,planned,,
+B.5.i,Exercise,B.5,449,435,proved,LeanFormalizations.InfinityCosmos.CospanCollapses.collapseAdjunction | LeanFormalizations.InfinityCosmos.CospanCollapses.pointAdjunction | LeanFormalizations.InfinityCosmos.CospanCollapses.triangles | LeanFormalizations.InfinityCosmos.CospanCollapses.unit_under | LeanFormalizations.InfinityCosmos.CospanCollapses.counit_under | LeanFormalizations.InfinityCosmos.CospanCollapses.section_collapse | LeanFormalizations.InfinityCosmos.CospanCollapses.keeps | LeanFormalizations.InfinityCosmos.CospanCollapses.collapses,"For either retained arm of a cospan, and more generally for a wide cospan, the two adjunctions in the 1-opposite of Cat satisfy all hypotheses of B.5.1."
 B.6.1,Proposition,B.6,449,435,planned,,
 B.6.2,Proposition,B.6,450,436,planned,,
 B.6.3,Definition,B.6,451,437,planned,,
