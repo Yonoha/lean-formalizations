@@ -157,6 +157,7 @@ import RiehlVerity.InfinityCosmos.WalkingAdjunctionRestriction
 import RiehlVerity.InfinityCosmos.WalkingAdjunctionTriangles
 import RiehlVerity.InfinityCosmos.WalkingAdjunctionTetrahedra
 import RiehlVerity.InfinityCosmos.WalkingTriangleComparison
+import RiehlVerity.InfinityCosmos.CoherentJointRestriction
 import RiehlVerity.InfinityCosmos.WalkingTetrahedronComparison
 import RiehlVerity.InfinityCosmos.PoweredTetrahedra
 import RiehlVerity.InfinityCosmos.IconCellRestriction
