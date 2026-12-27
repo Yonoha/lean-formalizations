@@ -248,3 +248,4 @@ import RiehlVerity.InfinityCosmos.NonemptyProducts
 import RiehlVerity.InfinityCosmos.LoopsSuspension
 import RiehlVerity.InfinityCosmos.TensorCotensorAdjunction
 import RiehlVerity.InfinityCosmos.AssociativePowers
+import RiehlVerity.InfinityCosmos.PostcompositionSpan
