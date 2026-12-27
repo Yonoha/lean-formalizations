@@ -261,7 +261,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 3.5.4,Corollary,3.5,123,107,proved,SSet.quasicategoryIsofibrations_equivalenceCore_ι | SSet.reflectsIsomorphisms_mapHomotopyCategory_equivalenceCore_ι,"For every quasicategory the actual equivalence-core inclusion lifts inner horns and the source of the walking isomorphism. Its functor on homotopy categories reflects isomorphisms because the Kan core has a groupoid as its homotopy category."
 3.5.5,Proposition,3.5,123,107,reused,LeanFormalizations.Quasicategories.fibration_of_rightFibrations_of_kanComplex | LeanFormalizations.Quasicategories.fibration_of_leftFibrations_of_kanComplex,"Both one-sided conditions imply Kan fibration over a Kan base, hence a fibrant total space by composition."
 3.5.6,Corollary,3.5,123,107,reused,LeanFormalizations.Quasicategories.rightFibrations_iff_cartesianFibrations_and_kanFibers | LeanFormalizations.Quasicategories.leftFibrations_iff_cocartesianFibrations_and_kanFibers,"Forward implications give Kan fibers at every vertex for both handednesses, without a base hypothesis."
-3.5.7,Paragraph,3.5,123,107,planned,,
+3.5.7,Paragraph,3.5,123,107,planned,LeanFormalizations.Quasicategories.preimage_equivalenceCore_ihom_pre_of_surjective_vertices | LeanFormalizations.Quasicategories.isPullback_equivalenceCore_ihom_pre_of_surjective_vertices,"Partial. For any map surjective on vertices, the actual internal-Hom core is the preimage of the restricted core and the square of the actual restrictions and inclusions is a pullback. The constant vertex restriction, product presentation and h transposition remain to be recorded here."
 3.5.8,Paragraph,3.5,124,108,planned,,
 3.5.9,Theorem,3.5,125,109,planned,,
 3.5.10,Corollary,3.5,126,110,planned,,
