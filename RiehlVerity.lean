@@ -239,3 +239,4 @@ import RiehlVerity.InfinityCosmos.FiberedAdjointCriterion
 import RiehlVerity.InfinityCosmos.GeneralizedAdjunction
 import RiehlVerity.InfinityCosmos.RepresentableInitial
 import RiehlVerity.InfinityCosmos.CommaPointCriterion
+import RiehlVerity.InfinityCosmos.CommaCodomainPreservation
