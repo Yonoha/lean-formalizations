@@ -238,9 +238,9 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 3.4.3,Proposition,3.4,115,99,reused,LeanFormalizations.Quasicategories.leftAnodyneExtensions_cartesianPushoutProduct | LeanFormalizations.Quasicategories.rightAnodyneExtensions_cartesianPushoutProduct,"Both pushout products for arbitrary monos, with factors interchanged by cartesian symmetry."
 3.4.4,Proposition,3.4,115,99,reused,LeanFormalizations.Quasicategories.leftFibrations_internalHomComparison | LeanFormalizations.Quasicategories.rlp_monomorphisms_internalHomComparison_of_leftAnodyne | LeanFormalizations.Quasicategories.rightFibrations_internalHomComparison | LeanFormalizations.Quasicategories.rlp_monomorphisms_internalHomComparison_of_rightAnodyne,Both handednesses for arbitrary monos and one-sided anodyne maps. Trivial fibrations expressed by lifting against all monos.
 3.4.5,Proposition,3.4,115,99,planned,,Partial. Only right-hand comparison identified. Source endpoint convention needs reconciliation.
-3.4.6,Definition,3.4,115,99,planned,,
-3.4.7,Remark,3.4,115,99,planned,,
-3.4.8,Proposition,3.4,115,99,planned,,
+3.4.6,Definition,3.4,115,99,proved,LeanFormalizations.Quasicategories.EdgeHasInverses | LeanFormalizations.Quasicategories.Conservative,Conservativity reflects left and right inverse triangles on each actual simplicial edge.
+3.4.7,Remark,3.4,115,99,proved,LeanFormalizations.Quasicategories.edgeHasInverses_iff_isIso_homMk | LeanFormalizations.Quasicategories.conservative_iff_reflectsIsomorphisms,Single-edge representatives in quasicategories make edgewise reflection equivalent to reflection of isomorphisms by the actual fundamental-category functor.
+3.4.8,Proposition,3.4,115,99,proved,LeanFormalizations.Quasicategories.conservative_isofibration_of_leftFibrations | LeanFormalizations.Quasicategories.conservative_isofibration_of_rightFibrations,Both one-sided fibrations over a quasicategory are conservative isofibrations. The right case reflects inverse triangles by outer horn lifting and the left case transports the reflection through the opposite.
 3.4.9,Paragraph,3.4,116,100,planned,,
 3.4.10,Paragraph,3.4,117,101,planned,,
 3.4.11,Proposition,3.4,117,101,planned,,
