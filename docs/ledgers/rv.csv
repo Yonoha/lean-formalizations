@@ -221,7 +221,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 3.6.13,Example,3.6,111,97,planned,,
 3.6.14,Proposition,3.6,111,97,planned,,Partial. The comparison criterion alone does not verify transport between the two cospans and invertibility of the new cell.
 3.6.15,Example,3.6,113,99,planned,,
-3.6.i,Exercise,3.6,114,100,planned,,"Partial. Final reflection specialized to cosmos, general strict 2-category lift unconfirmed."
+3.6.i,Exercise,3.6,114,100,proved,LeanFormalizations.InfinityCosmos.StrictSlice.rectifyInverse | LeanFormalizations.InfinityCosmos.StrictSlice.reflectsEquivalence | LeanFormalizations.InfinityCosmos.StrictSlice.equivalence_iff,"Any strict 2-category and class of projections. Only the instance of the source isofibration lifting condition at the target domain and projection is needed. Retains the forward triangle and corrects the ambient inverse."
 3.6.ii,Exercise,3.6,114,100,planned,,
 3.6.iii,Exercise,3.6,114,100,proved,LeanFormalizations.InfinityCosmos.IsSmotheringTwoFunctor.liftAdjunctionWithUnit | LeanFormalizations.InfinityCosmos.IsSmotheringTwoFunctor.liftAdjunctionWithCounit | LeanFormalizations.InfinityCosmos.IsSmotheringTwoFunctor.createsAdjunction,Prescribed unit and counit variants.
 3.6.iv,Exercise,3.6,114,100,planned,,
