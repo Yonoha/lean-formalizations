@@ -257,3 +257,4 @@ import RiehlVerity.InfinityCosmos.TransposeMateSquare
 import RiehlVerity.Quasicategories.StrictConeFiber
 import RiehlVerity.InfinityCosmos.TransposePullback
 import RiehlVerity.InfinityCosmos.CommaReflection
+import RiehlVerity.Quasicategories.StandardJoinSection
