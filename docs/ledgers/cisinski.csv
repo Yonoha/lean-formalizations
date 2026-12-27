@@ -227,7 +227,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 3.3.11,Definition,3.3,112,96,planned,,
 3.3.12,Lemma,3.3,112,96,planned,,
 3.3.13,Lemma,3.3,112,96,reused,CategoryTheory.hoFunctor.preservesFiniteProducts,The fundamental category left adjoint preserves finite products.
-3.3.14,Proposition,3.3,113,97,planned,,
+3.3.14,Proposition,3.3,113,97,planned,SSet.injective_hoFunctor_map_obj_iff | SSet.injective_hoFunctor_map_obj_of_mono,Partial: the fundamental category sends every simplicial monomorphism to a functor injective on objects. Preservation of all trivial cofibrations and the full Quillen adjunction remain open.
 3.3.15,Definition,3.3,113,97,planned,,
 3.3.16,Remark,3.3,113,97,planned,,
 3.3.17,Remark,3.3,113,97,planned,,
