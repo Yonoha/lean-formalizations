@@ -1075,7 +1075,7 @@ E.3.iii,Exercise,E.3,563,549,planned,,
 F.1.1,Proposition,F.1,565,551,proved,LeanFormalizations.InfinityCosmos.TerminalCriteria.fiber | LeanFormalizations.InfinityCosmos.TerminalCriteria.withUnit | LeanFormalizations.InfinityCosmos.TerminalCriteria.tfae,Six criteria for one fixed vertex in a quasicategory. The unit test retains the given unit and the internal mapping spaces are compared to the simultaneous endpoint fibers.
 F.1.2,Lemma,F.1,567,553,reused,LeanFormalizations.Quasicategories.relative_terminal_lift | LeanFormalizations.InfinityCosmos.RelativeTerminal.lift,The existing relative lift prescribes both triangles in all positive dimensions. Terminality of the last vertex and preservation supply both terminal points. The native application uses right adjoints.
 F.1.i,Exercise,F.1,567,553,planned,,
-F.1.ii,Exercise,F.1,567,553,planned,,
+F.1.ii,Exercise,F.1,567,553,proved,LeanFormalizations.InfinityCosmos.InitialCriteria.comparison | LeanFormalizations.InfinityCosmos.InitialCriteria.initial_iff | LeanFormalizations.InfinityCosmos.InitialCriteria.tfae,Six dual criteria for an initial element. Compare the native comma over its free target to the join undercategory and use outgoing mapping spaces and first-vertex boundaries.
 F.2.1,Proposition,F.2,568,554,planned,,
 F.2.i,Exercise,F.2,569,555,planned,,
 F.3.1,Lemma,F.3,569,555,planned,,
