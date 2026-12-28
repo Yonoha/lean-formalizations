@@ -273,3 +273,4 @@ import RiehlVerity.InfinityCosmos.TerminalSlice
 import RiehlVerity.InfinityCosmos.TerminalCriteria
 import RiehlVerity.InfinityCosmos.RelativeTerminalFiber
 import RiehlVerity.InfinityCosmos.InitialCriteria
+import RiehlVerity.Quasicategories.VerticalUnit

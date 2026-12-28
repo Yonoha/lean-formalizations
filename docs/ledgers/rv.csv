@@ -1079,7 +1079,7 @@ F.1.ii,Exercise,F.1,567,553,proved,LeanFormalizations.InfinityCosmos.InitialCrit
 F.2.1,Proposition,F.2,568,554,planned,,
 F.2.i,Exercise,F.2,569,555,planned,,
 F.3.1,Lemma,F.3,569,555,planned,,
-F.3.i,Exercise,F.3,570,556,planned,,
+F.3.i,Exercise,F.3,570,556,proved,LeanFormalizations.Quasicategories.VerticalUnit.inverse | LeanFormalizations.Quasicategories.VerticalUnit.whisker,Dimension two of F.3.2 gives both inverse triangles in B for each component of the vertical cylinder restricted along the section. Its image in A is degenerate. D.4.19 gives invertibility in the functor quasicategory.
 F.3.ii,Exercise,F.3,570,556,planned,,
 F.4.1,Proposition,F.4,571,557,planned,,
 F.4.5,Proposition,F.4,573,559,planned,,
