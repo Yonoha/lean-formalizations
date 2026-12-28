@@ -1041,7 +1041,7 @@ D.5.ii,Exercise,D.5,540,526,planned,,
 D.6.1,Lemma,D.6,541,527,planned,,
 D.6.3,Proposition,D.6,542,528,planned,,
 D.6.4,Proposition,D.6,542,528,planned,,
-D.6.6,Corollary,D.6,544,530,planned,,
+D.6.6,Corollary,D.6,544,530,proved,LeanFormalizations.Quasicategories.PointSlice.under | LeanFormalizations.Quasicategories.PointSlice.under_projection | LeanFormalizations.Quasicategories.PointSlice.under_equivalence | LeanFormalizations.Quasicategories.PointSlice.over | LeanFormalizations.Quasicategories.PointSlice.over_projection | LeanFormalizations.Quasicategories.PointSlice.over_equivalence,The two point slices map by categorical equivalences over the base to the endpoint comma pullbacks. Duality reverses the interval and transports the point.
 D.6.i,Exercise,D.6,544,530,planned,,
 E.1.1,Proposition,E.1,545,531,planned,,
 E.1.2,Corollary,E.1,546,532,planned,,"Reference. Concrete coherent nerve result, not every enriched Quillen adjoint."
