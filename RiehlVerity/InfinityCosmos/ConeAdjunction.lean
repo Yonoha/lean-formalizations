@@ -13,6 +13,8 @@ public import RiehlVerity.Quasicategories.FatConeComparison
 # From diagonal adjoints to strict adjoint sections for cone restriction
 
 [Elements, 4.3.5 and 4.3.8](https://raw.githubusercontent.com/emilyriehl/emilyriehl.github.io/6465dc10f67e79a6025fd2508d0a6a3b32c830a2/files/elements.pdf#page=124), pp. 110–111.
+For [Elements 4.2.6](https://raw.githubusercontent.com/emilyriehl/emilyriehl.github.io/6465dc10f67e79a6025fd2508d0a6a3b32c830a2/files/elements.pdf#page=120)
+we keep both the restriction and vertex equations of the same comparison.
 The forward directions used in the square criteria. Apply the identity family
 in the comma object, compose along a representable equivalence over the diagram
 object and rectify using the actual monic inclusion. The isomorphism of
@@ -60,30 +62,45 @@ private theorem left (e : Bicategory.Equivalence X Y) (p : Y ⟶ Z)
 end Transport
 
 private theorem transfer {W : SSet.{v}} {B : C}
-    (i : J ⟶ W) (e : B ≅ (K.cotensor W A).obj) (q : B ⟶ (K.cotensor J A).obj)
-    (h : e.hom ≫ (K.cotensor W A).restrict (K.cotensor J A) i = q)
-    (k : W ⟶ L) (hk : categoricalEquivalences k) :
+    (e : B ≅ (K.cotensor W A).obj) (k : W ⟶ L) (hk : categoricalEquivalences k) :
     ∃ u : Bicategory.Equivalence (diagrams K L A) (of B),
-      u.hom ≫ ofHom q = restriction K A (i ≫ k) := by
+      ∀ {I : SSet.{v}} (T : SimplicialCotensor I A) (i : I ⟶ W) (q : B ⟶ T.obj),
+        e.hom ≫ (K.cotensor W A).restrict T i = q →
+          u.hom ≫ ofHom q = ofHom ((K.cotensor L A).restrict T (i ≫ k)) := by
   have he : IsRepresentableEquivalence
       ((K.cotensor L A).restrict (K.cotensor W A) k ≫ e.inv) :=
     (representableEquivalences C).comp_mem _ _ (representableEquivalence_cotensor_restrict K A k hk)
       (IsRepresentableEquivalence.of_isIso _)
   refine ⟨equivalenceOfRepresentableEquivalence K he, ?_⟩
+  intro I T i q h
   rw [equivalenceOfRepresentableEquivalence_hom]
   change ((K.cotensor L A).restrict (K.cotensor W A) k ≫ e.inv) ≫ q =
-    (K.cotensor L A).restrict (K.cotensor J A) (i ≫ k)
+    (K.cotensor L A).restrict T (i ≫ k)
   rw [Category.assoc, ← h, Iso.inv_hom_id_assoc, ← SimplicialCotensor.restrict_comp]
+
+/-- The cone comparison preserves both diagram and vertex. -/
+theorem coneEndpoints (e : simplicialJoin Δ[0] J ≅ L) :
+    ∃ u : Bicategory.Equivalence (diagrams K L A) (of (comma K (K.cotensor J A).diagonal (𝟙 _))),
+      u.hom ≫ ofHom (commaP1 K (K.cotensor J A).diagonal (𝟙 _)) =
+        restriction K A (simplicialJoinInr Δ[0] J ≫ e.hom) ∧
+      u.hom ≫ ofHom (commaP0 K (K.cotensor J A).diagonal (𝟙 _)) =
+        ofHom ((K.cotensor L A).restrict (SimplicialCotensor.unit A)
+          (FatConeComparison.coneVertex J ≫ e.hom)) := by
+  obtain ⟨k, hk, w, v⟩ := FatConeComparison.coneEndpoints J
+  obtain ⟨u, hu⟩ := transfer K A (FatJoinCones.coneIso K J A) (k ≫ e.hom)
+    (categoricalEquivalences.comp_mem _ _ hk (categoricalEquivalences.of_isIso _))
+  have p := hu _ _ _ (FatJoinCones.coneIso_right K J A)
+  have q := hu _ _ _ (FatJoinCones.coneIso_left K J A)
+  rw [← Category.assoc, w] at p
+  rw [← Category.assoc, v] at q
+  exact ⟨u, p, q⟩
 
 /-- The cone comparison commutes strictly with diagram restriction. -/
 theorem coneComparison (e : simplicialJoin Δ[0] J ≅ L) :
     ∃ u : Bicategory.Equivalence (diagrams K L A) (of (comma K (K.cotensor J A).diagonal (𝟙 _))),
       u.hom ≫ ofHom (commaP1 K (K.cotensor J A).diagonal (𝟙 _)) =
         restriction K A (simplicialJoinInr Δ[0] J ≫ e.hom) := by
-  obtain ⟨k, hk, w⟩ := FatConeComparison.cone J
-  obtain ⟨u, hu⟩ := transfer K A _ _ _ (FatJoinCones.coneIso_right K J A) (k ≫ e.hom)
-    (categoricalEquivalences.comp_mem _ _ hk (categoricalEquivalences.of_isIso _))
-  rw [← Category.assoc, w] at hu
+  obtain ⟨u, hu, _⟩ := coneEndpoints K A e
   exact ⟨u, hu⟩
 
 /-- When the diagonal has a right adjoint, restriction to the diagram
@@ -104,15 +121,29 @@ theorem cone (e : simplicialJoin Δ[0] J ≅ L) (h : HasLimitsOfShape K J A) :
     (isofibration_cotensor_restrict K A (simplicialJoinInr Δ[0] J ≫ e.hom)) a
   exact ⟨s⟩
 
+/-- The cocone comparison preserves both diagram and vertex. -/
+theorem coconeEndpoints (e : simplicialJoin J Δ[0] ≅ L) :
+    ∃ u : Bicategory.Equivalence (diagrams K L A) (of (comma K (𝟙 _) (K.cotensor J A).diagonal)),
+      u.hom ≫ ofHom (commaP0 K (𝟙 _) (K.cotensor J A).diagonal) =
+        restriction K A (simplicialJoinInl J Δ[0] ≫ e.hom) ∧
+      u.hom ≫ ofHom (commaP1 K (𝟙 _) (K.cotensor J A).diagonal) =
+        ofHom ((K.cotensor L A).restrict (SimplicialCotensor.unit A)
+          (FatConeComparison.coconeVertex J ≫ e.hom)) := by
+  obtain ⟨k, hk, w, v⟩ := FatConeComparison.coconeEndpoints J
+  obtain ⟨u, hu⟩ := transfer K A (FatJoinCones.coconeIso K J A) (k ≫ e.hom)
+    (categoricalEquivalences.comp_mem _ _ hk (categoricalEquivalences.of_isIso _))
+  have p := hu _ _ _ (FatJoinCones.coconeIso_left K J A)
+  have q := hu _ _ _ (FatJoinCones.coconeIso_right K J A)
+  rw [← Category.assoc, w] at p
+  rw [← Category.assoc, v] at q
+  exact ⟨u, p, q⟩
+
 /-- The cocone comparison commutes strictly with diagram restriction. -/
 theorem coconeComparison (e : simplicialJoin J Δ[0] ≅ L) :
     ∃ u : Bicategory.Equivalence (diagrams K L A) (of (comma K (𝟙 _) (K.cotensor J A).diagonal)),
       u.hom ≫ ofHom (commaP0 K (𝟙 _) (K.cotensor J A).diagonal) =
         restriction K A (simplicialJoinInl J Δ[0] ≫ e.hom) := by
-  obtain ⟨k, hk, w⟩ := FatConeComparison.cocone J
-  obtain ⟨u, hu⟩ := transfer K A _ _ _ (FatJoinCones.coconeIso_left K J A) (k ≫ e.hom)
-    (categoricalEquivalences.comp_mem _ _ hk (categoricalEquivalences.of_isIso _))
-  rw [← Category.assoc, w] at hu
+  obtain ⟨u, hu, _⟩ := coconeEndpoints K A e
   exact ⟨u, hu⟩
 
 /-- When the diagonal has a left adjoint, restriction to the diagram
