@@ -265,3 +265,4 @@ import RiehlVerity.Quasicategories.FatConeComparison
 import RiehlVerity.InfinityCosmos.ConeAdjunction
 import RiehlVerity.InfinityCosmos.PushoutCounit
 import RiehlVerity.InfinityCosmos.FiberedConeAdjunction
+import RiehlVerity.InfinityCosmos.ConeProjectionLifting
