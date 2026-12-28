@@ -15,11 +15,13 @@ we need the two cone shapes over the span and cospan. The general
 `fatJoin` uses two pushouts and a monoidal unit, while the existing
 categorical equivalence for `pointFatJoin` uses one pushout and Δ[0].
 Identify the pushouts, and reverse the cylinder in the cocone case.
-Both comparisons commute strictly with the inclusion of the diagram.
+Both comparisons preserve the diagram and vertex of
+[Elements, Notation 4.2.6](https://raw.githubusercontent.com/emilyriehl/emilyriehl.github.io/6465dc10f67e79a6025fd2508d0a6a3b32c830a2/files/elements.pdf#page=120), pp. 106–107.
 This concerns joins with one point only.
 
 Mathlib [simplicial opposite](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/AlgebraicTopology/SimplicialSet/Op.lean#L83-L98)
-by Joël Riou (copyright 2025) and [pushout criteria](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.lean#L458-L757)
+by Joël Riou (copyright 2025), [pushout criteria](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Basic.lean#L458-L757)
+and [pushout isomorphisms](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/CategoryTheory/Limits/Shapes/Pullback/IsPullback/Defs.lean#L303-L314)
 by Kim Morrison, Joël Riou and Calle Sönne (copyright 2022 Kim Morrison).
 Apache-2.0, see `LICENSES/Mathlib-Apache-2.0.txt`.
 -/
@@ -162,25 +164,52 @@ private theorem joinReverse_end :
   change _ ≫ simplicialJoinBifunctor.map (Prod.mkHom (stdSimplex.opIso ⦋0⦌).inv (𝟙 J.op)) = _
   rw [simplicialJoinInr_naturality, Category.id_comp]
 
-/-- Compare the two cone shapes, fixing the diagram. -/
-theorem cone :
+private theorem joinReverse_vertex :
+    simplicialJoinInl Δ[0] J.op ≫ (joinReverse J).hom =
+      (stdSimplex.opIso ⦋0⦌).inv ≫ opFunctor.map (simplicialJoinInr J Δ[0]) := by
+  rw [joinReverse, Iso.trans_hom, Iso.symm_hom, ← Category.assoc, Iso.comp_inv_eq,
+    Category.assoc, simplicialJoinOpIso_inr]
+  change _ ≫ simplicialJoinBifunctor.map (Prod.mkHom (stdSimplex.opIso ⦋0⦌).inv (𝟙 J.op)) = _
+  rw [simplicialJoinInl_naturality]
+
+/-- Elements 4.2.6, ⊤ in the left cone, with source the tensor unit. -/
+abbrev coneVertex : pt ⟶ simplicialJoin Δ[0] J :=
+  stdSimplex.isTerminalObj₀.from pt ≫ simplicialJoinInl Δ[0] J
+
+/-- Elements 4.2.6, ⊥ in the right cone, with source the tensor unit. -/
+abbrev coconeVertex : pt ⟶ simplicialJoin J Δ[0] :=
+  stdSimplex.isTerminalObj₀.from pt ≫ simplicialJoinInr J Δ[0]
+
+private theorem point_cancel :
+    ptIso.inv ≫ stdSimplex.isTerminalObj₀.from pt = 𝟙 _ :=
+  stdSimplex.isTerminalObj₀.hom_ext _ _
+
+/-- Compare the two cone shapes, fixing the diagram and ⊤. -/
+theorem coneEndpoints :
     ∃ f : fatJoin pt J ⟶ simplicialJoin Δ[0] J,
-      categoricalEquivalences f ∧ fatJoinInr pt J ≫ f = simplicialJoinInr Δ[0] J := by
+      categoricalEquivalences f ∧ fatJoinInr pt J ≫ f = simplicialJoinInr Δ[0] J ∧
+        fatJoinInl pt J ≫ f = coneVertex J := by
   let e := (front_square J).isoIsPushout _ _ (point_square J)
   refine ⟨e.hom ≫ pointFatJoinComparison J, categoricalEquivalences.comp_mem _ _
-    (categoricalEquivalences.of_isIso _) (categoricalEquivalences_pointFatJoinComparison J), ?_⟩
-  have h : front J ≫ e.hom = pointFatJoinCylinder J :=
-    (front_square J).inl_isoIsPushout_hom _ _ (point_square J)
-  rw [← front_one, Category.assoc, ← Category.assoc (front J), h, point_end]
+    (categoricalEquivalences.of_isIso _) (categoricalEquivalences_pointFatJoinComparison J), ?_, ?_⟩
+  · have h : front J ≫ e.hom = pointFatJoinCylinder J :=
+      (front_square J).inl_isoIsPushout_hom _ _ (point_square J)
+    rw [← front_one, Category.assoc, ← Category.assoc (front J), h, point_end]
+  · have h : (ptIso.inv ≫ fatJoinInl pt J) ≫ e.hom = pointFatJoinPoint J :=
+      (front_square J).inr_isoIsPushout_hom _ _ (point_square J)
+    apply (cancel_epi ptIso.inv).mp
+    rw [← Category.assoc, ← Category.assoc, h, pointFatJoinComparison_onPoint, coneVertex,
+      ← Category.assoc, point_cancel, Category.id_comp]
 
 /-- The dual comparison is obtained by reversing the interval and
-taking simplicial opposites. It also fixes the diagram. -/
-theorem cocone :
+taking simplicial opposites. It also fixes the diagram and ⊥. -/
+theorem coconeEndpoints :
     ∃ f : fatJoin J pt ⟶ simplicialJoin J Δ[0],
-      categoricalEquivalences f ∧ fatJoinInl J pt ≫ f = simplicialJoinInl J Δ[0] := by
+      categoricalEquivalences f ∧ fatJoinInl J pt ≫ f = simplicialJoinInl J Δ[0] ∧
+        fatJoinInr J pt ≫ f = coconeVertex J := by
   let e := (reversed_square J).isoIsPushout _ _ (point_square J.op)
   let g := e.hom ≫ pointFatJoinComparison J.op ≫ (joinReverse J).hom
-  refine ⟨opFunctor.preimage g, ?_, ?_⟩
+  refine ⟨opFunctor.preimage g, ?_, ?_, ?_⟩
   · rw [← categoricalEquivalences_op_iff, Functor.map_preimage]
     exact categoricalEquivalences.comp_mem _ _ (categoricalEquivalences.of_isIso e.hom)
       (categoricalEquivalences.comp_mem _ _
@@ -198,6 +227,31 @@ theorem cocone :
     unfold g
     rw [← w, Category.assoc, ← Category.assoc _ e.hom, h, ← Category.assoc _ (pointFatJoinComparison _),
       ← Category.assoc _ (pointFatJoinCylinder _ ≫ _), point_end, joinReverse_end]
+  · apply (cancel_epi ptIso.inv).mp
+    rw [coconeVertex, ← Category.assoc, ← Category.assoc, point_cancel, Category.id_comp]
+    apply opFunctor.map_injective
+    apply (cancel_epi (stdSimplex.opIso ⦋0⦌).inv).mp
+    have h : ((stdSimplex.opIso ⦋0⦌).inv ≫ opFunctor.map (ptIso.inv ≫ fatJoinInr J pt)) ≫
+        e.hom = pointFatJoinPoint J.op :=
+      (reversed_square J).inr_isoIsPushout_hom _ _ (point_square J.op)
+    rw [Functor.map_comp, Functor.map_preimage, ← Category.assoc]
+    unfold g
+    rw [← Category.assoc, h, ← Category.assoc, pointFatJoinComparison_onPoint, joinReverse_vertex]
+
+/-- Compare the two cone shapes, fixing the diagram. -/
+theorem cone :
+    ∃ f : fatJoin pt J ⟶ simplicialJoin Δ[0] J,
+      categoricalEquivalences f ∧ fatJoinInr pt J ≫ f = simplicialJoinInr Δ[0] J := by
+  obtain ⟨f, hf, h, _⟩ := coneEndpoints J
+  exact ⟨f, hf, h⟩
+
+/-- The dual comparison is obtained by reversing the interval and
+taking simplicial opposites. It also fixes the diagram. -/
+theorem cocone :
+    ∃ f : fatJoin J pt ⟶ simplicialJoin J Δ[0],
+      categoricalEquivalences f ∧ fatJoinInl J pt ≫ f = simplicialJoinInl J Δ[0] := by
+  obtain ⟨f, hf, h, _⟩ := coconeEndpoints J
+  exact ⟨f, hf, h⟩
 
 end
 end LeanFormalizations.Quasicategories.FatConeComparison
