@@ -266,3 +266,4 @@ import RiehlVerity.InfinityCosmos.ConeAdjunction
 import RiehlVerity.InfinityCosmos.PushoutCounit
 import RiehlVerity.InfinityCosmos.FiberedConeAdjunction
 import RiehlVerity.InfinityCosmos.ConeProjectionLifting
+import RiehlVerity.InfinityCosmos.ConeComma
