@@ -271,3 +271,4 @@ import RiehlVerity.Quasicategories.PointSliceComma
 import RiehlVerity.Quasicategories.PointMappingComma
 import RiehlVerity.InfinityCosmos.TerminalSlice
 import RiehlVerity.InfinityCosmos.TerminalCriteria
+import RiehlVerity.InfinityCosmos.RelativeTerminalFiber
