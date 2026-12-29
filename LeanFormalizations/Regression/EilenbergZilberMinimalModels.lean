@@ -103,6 +103,32 @@ private noncomputable def simplexEZ : EilenbergZilber SimplexCategory where
     rw [hsi] at eq
     exact eq.symm
 
+/-- The category of elements of an arbitrary simplicial set has the projected
+degree and classes, and projection detects its actual representable boundary. -/
+example (Y : SSet.{0}) {a b : CostructuredArrow yoneda Y} (f : a ⟶ b) :
+    let E := simplexEZ.costructuredArrow yoneda Y
+    E.degree b = b.left.len ∧
+      (E.positive f ↔ Mono f.left) ∧ (E.negative f ↔ Epi f.left) ∧
+      (E.boundary b f ↔ simplexEZ.boundary b.left f.left) :=
+  ⟨simplexEZ.costructuredArrow_degree b, simplexEZ.costructuredArrow_positive_iff f,
+    simplexEZ.costructuredArrow_negative_iff f, simplexEZ.mem_boundary_costructuredArrow_iff f⟩
+
+/-- The product of simplex categories retains both components of the classes
+and detects its actual two-variable representable boundary. -/
+example {a b : SimplexCategory × SimplexCategory} (f : a ⟶ b) :
+    let E := simplexEZ.product simplexEZ
+    E.degree b = b.1.len + b.2.len ∧
+      (E.positive f ↔ Mono f.1 ∧ Mono f.2) ∧ (E.negative f ↔ Epi f.1 ∧ Epi f.2) ∧
+      (E.boundary b f ↔ simplexEZ.boundary b.1 f.1 ∨ simplexEZ.boundary b.2 f.2) :=
+  ⟨simplexEZ.product_degree simplexEZ b, simplexEZ.product_positive_iff simplexEZ f,
+    simplexEZ.product_negative_iff simplexEZ f, simplexEZ.mem_boundary_product_iff simplexEZ f⟩
+
+/-- The general skeletal induction principle uses the original object-class
+closure properties on the presheaves of the simplex category. -/
+example (P : SSet.{0} → Prop) (h : EilenbergZilber.SaturatedByMonomorphisms P)
+    (hΔ : ∀ a : SimplexCategory, P (uliftYoneda.{0}.obj a)) (X : SSet.{0}) : P X :=
+  simplexEZ.skeletalInduction h hΔ X
+
 local instance : ModelCategory SSet.{0} := KanQuillen.model
 
 private theorem mono_cof {X Y : SSet.{0}} {f : X ⟶ Y} (h : Mono f) : Cofibration f :=
@@ -169,6 +195,50 @@ example (X : SSet.{0}) [IsFibrant X] :
   let : IsFibrant S'.toFunctor := hf
   exact ⟨S', hf, hi, fun f =>
     simplexEZ.isIso_of_homotopy_from_id_of_minimal f I (fun h => mono_cof h) hmin⟩
+
+
+/-- Any weak equivalence between the actual Kan–Quillen minimal models is an
+isomorphism. Both models use the same interval and representable boundaries. -/
+example (X Y : SSet.{0}) [IsFibrant X] [IsFibrant Y] :
+    ∃ (S : Subfunctor X) (T : Subfunctor Y),
+      trivialCofibrations SSet S.ι ∧ trivialCofibrations SSet T.ι ∧
+      ∀ f : S.toFunctor ⟶ T.toFunctor, WeakEquivalence f → IsIso f := by
+  have : PreservesColimitsOfSize.{0, 0} I.cylinder := preserves.{0}.1
+  obtain ⟨S, hfS, hS, hminS⟩ := simplexEZ.exists_minimalModel I (F := X) (fun hf => mono_cof hf)
+  obtain ⟨T, hfT, hT, hminT⟩ := simplexEZ.exists_minimalModel I (F := Y) (fun hf => mono_cof hf)
+  let : IsFibrant S.toFunctor := hfS
+  let : IsFibrant T.toFunctor := hfT
+  exact ⟨S, T, hS, hT, fun f hf =>
+    let : WeakEquivalence f := hf
+    simplexEZ.isIso_of_weakEquivalence_between_minimal I (fun hg => mono_cof hg) hminS hminT f⟩
+
+/-- All five numbered criteria use the Kan–Quillen model and its actual cylinder. -/
+example (X : SSet.{0}) [IsFibrant X] :
+    List.TFAE
+      [IsFibrant X ∧ ∀ (a : SimplexCategory) (x y : uliftYoneda.{0}.obj a ⟶ X),
+         I.BoundaryHomotopic (simplexEZ.boundary a).uliftFunctorInclusion x y → x = y,
+       ∀ (S : SSet.{0}) (p : X ⟶ S), trivialFibrations SSet p → IsIso p,
+       ∀ (S : SSet.{0}) (i : S ⟶ X), IsFibrant S → trivialCofibrations SSet i → IsIso i,
+       ∀ (S : SSet.{0}) (p : X ⟶ S), simplexEZ.IsMinimalComplex I S → WeakEquivalence p → IsIso p,
+       ∀ (S : SSet.{0}) (i : S ⟶ X), simplexEZ.IsMinimalComplex I S → WeakEquivalence i → IsIso i] := by
+  have : PreservesColimitsOfSize.{0, 0} I.cylinder := preserves.{0}.1
+  exact simplexEZ.minimality_tfae I (fun f => cofibration_iff f) X
+
+
+/-- Over an arbitrary simplicial set the induced cylinder uses the original
+projection followed by the given structural map. -/
+example (Y : SSet.{0}) (X : Over Y) :
+    (I.slice Y).cylinder.obj X = Over.mk (I.projection.app X.left ≫ X.hom) :=
+  I.slice_obj Y X
+
+/-- The identity fibration is a minimal complex in the actual induced
+Kan–Quillen slice model, because its corresponding presheaf is terminal. -/
+example (Y : SSet.{0}) : simplexEZ.IsMinimalFibration I (𝟙 Y) := by
+  refine ⟨(EilenbergZilber.isFibrant_slicePresheaf_iff (𝟙 Y)).2 inferInstance, ?_⟩
+  intro a x y _
+  let e := overEquivPresheafCostructuredArrow Y
+  exact (Over.mkIdTerminal.isTerminalObj e.functor).hom_ext x y
+
 
 private abbrev j := vertex.{0} false
 
