@@ -14,6 +14,11 @@ noncomputable example {S T X : SSet.{u}} (r : simplicialJoin S T ⟶ X) :
   joinExtensionsJoinIso r
 
 example {S T X : SSet.{u}} (r : simplicialJoin S T ⟶ X) :
+    joinExtensionsJoinTranspose r ≫ joinExtensionsProjection (simplicialJoinInl S T ≫ r) =
+      simplicialJoinInr S T ≫ r :=
+  joinExtensionsJoinTranspose_projection r
+
+example {S T X : SSet.{u}} (r : simplicialJoin S T ⟶ X) :
     (joinExtensionsJoinIso r).inv ≫ joinExtensionsRestrict (simplicialJoinInl S T) r =
       joinExtensionsProjection (joinExtensionsJoinTranspose r) :=
   joinExtensionsJoinIso_inv_restrict r
