@@ -1,5 +1,6 @@
 import LeanFormalizations
 import RiehlVerity.CategoryTheory.GenericBrownPathFactorization
+import RiehlVerity.CategoryTheory.FibrantSliceBaseChange
 import RiehlVerity.InfinityCosmos.CotensorRestrictionIsofibration
 import RiehlVerity.InfinityCosmos.CotensorRestrictionEquivalence
 import RiehlVerity.InfinityCosmos.PrescribedExtensionTowers
