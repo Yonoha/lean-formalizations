@@ -63,7 +63,7 @@ ref,kind,subsection,pdf_page,printed_page,status,lean_declarations,notes
 1.2.iv,Exercise,1.2,41,27,planned,,
 1.2.v,Exercise,1.2,41,27,planned,,
 1.3.1,Definition,1.3,42,28,proved,LeanFormalizations.CosmologicalFunctor,Preservation of cosmological limits and distinguished maps.
-1.3.2,Lemma,1.3,42,28,planned,,"Unresolved. This is reflection under local equivalence, not the requested preservation."
+1.3.2,Lemma,1.3,42,28,proved,LeanFormalizations.CosmologicalFunctor.preservesRepresentableEquivalence | LeanFormalizations.CosmologicalFunctor.preservesTrivialFibration,Every cosmological functor preserves equivalences and trivial fibrations on its actual underlying maps. The induced homotopy 2-functor carries both invertible inverse comparisons to those of the image maps. Preservation of isofibrations proves the trivial fibration clause.
 1.3.3,Remark,1.3,42,28,planned,,
 1.3.4,Proposition,1.3,42,28,planned,LeanFormalizations.InfinityCosmos.CartesianClosed.productAdjunction | LeanFormalizations.InfinityCosmos.CartesianClosed.fixedExponent_cotensor | LeanFormalizations.InfinityCosmos.CartesianClosed.fixedExponentCosmological | LeanFormalizations.InfinityCosmos.representableCosmological | LeanFormalizations.InfinityCosmos.cotensorCosmological,"Partial. Clauses (i)–(iv) for representables including terminal probes, cotensors and internal exponents. Sliced functors (v) and (vi) remain open."
 1.3.5,Example,1.3,43,29,planned,,
